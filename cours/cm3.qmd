@@ -321,6 +321,29 @@ On applique les trois outils, dans l'ordre :
 
 **L'Assurance maladie** rembourse un pourcentage du prix : un prix fixe contient sa dépense par boîte. En contrepartie, il faut organiser le rationnement, avec l'ANSM et les médecins.
 
+### Le fabricant vend davantage, les nouveaux patients supportent la pénurie
+
+Au-delà des ménages, un laboratoire, un pays, des pharmacies françaises et des préparateurs américains de copies du médicament gagnent ou perdent à la pénurie (@tbl-gagnants-perdants-cm3).
+
+| Agent ou secteur | Gagne ou perd | Par quel mécanisme |
+|---|---|---|
+| Patients déjà traités | Gagne (face à une file d'attente) | Le critère de l'ANSM garde leur traitement (@exm-rationnement) |
+| Nouveaux patients sans maladie des artères, demandes pour maigrir | Perd | Orientés vers une autre classe d'antidiabétiques, ou non servis |
+| Pharmacies d'officine | Perd (ventes plafonnées ; raisonnement, non chiffré) | Le quota limite leurs livraisons sans dire qui servir au comptoir |
+| Assurance maladie | Ambigu | Le prix fixé contient la dépense par boîte ; il faut organiser le rationnement |
+| Novo Nordisk, fabricant d'Ozempic | Ambigu : ventes en hausse, pas de rente en France | Ventes mondiales d'Ozempic en hausse de 60 % en 2023 (en couronnes) ; en France, le prix fixé le prive de la rente de pénurie |
+| Économie danoise (pays du fabricant) | Gagne | L'industrie pharmaceutique apporte 1,2 point des 2,5 % de croissance de 2023 |
+| Chartres et Fegersheim | Gagne | Investissements des laboratoires pour produire plus (O → O′) |
+| Préparateurs de copies aux États-Unis | Gagne tant que dure la pénurie | Autorisés à vendre des copies tant que le médicament figure sur la liste officielle des pénuries |
+
+: Qui gagne et qui perd au choc de demande et à la pénurie d'Ozempic (2022-2025). Lecture : le fabricant vend davantage dans le monde, mais le prix fixé le prive en France de la rente de pénurie ; la pénurie retombe sur les nouveaux patients et sur les demandes hors indication. Source : synthèse de cette section ([ANSM, 14/03/2024](https://ansm.sante.fr/uploads/2024/07/05/20240314-cr-cst-aglp1.pdf) ; [Novo Nordisk, résultats 2023, 31/01/2024](https://www.sec.gov/Archives/edgar/data/353278/000162828024002639/caq42023.htm) ; [Danmarks Statistik, 28/06/2024](https://www.dst.dk/da/Statistik/nyheder-analyser-publ/nyt/NytHtml?cid=47502) ; [FDA, mise à jour du 21/02/2025](https://www.fda.gov/drugs/drug-alerts-and-statements/fda-clarifies-policies-compounders-national-glp-1-supply-begins-stabilize)). {#tbl-gagnants-perdants-cm3}
+
+**Le levier politique.** Trois instruments déplacent la charge d'une pénurie : une hausse ciblée du prix, payée par l'Assurance maladie et les patients ; une obligation de stocks, à la charge des laboratoires ; de nouvelles usines, qui déplacent l'offre. Depuis le 1^er^ septembre 2021, les laboratoires doivent détenir au moins deux mois de stock de sécurité pour les médicaments d'intérêt thérapeutique majeur ([ANSM, 02/09/2021](https://ansm.sante.fr/actualites/disponibilite-des-medicaments-les-medicaments-dinteret-therapeutique-majeur-doivent-desormais-disposer-dun-stock-de-securite-de-deux-mois)). Le gain d'une hausse de prix revient à quelques laboratoires ; son coût se dilue entre des millions d'assurés. Selon un député, les laboratoires invoquent leur faible rentabilité ; pharmaciens et associations de patients réclament la transparence des coûts de production ([JO du 12/09/2023](https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE11271.pdf)).
+
+**L'amoxicilline, 2022-2024.** Cet antibiotique, l'un des plus prescrits chez l'enfant, manque « dans toute l'Europe » l'hiver 2022-2023 ([JO du 04/04/2023](https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE4297.pdf)). L'État prévoit des « hausses de prix ciblées sur certains génériques stratégiques produits en Europe », « en contrepartie d'engagements des industriels » sur l'approvisionnement français ([JO du 18/07/2023](https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE8063.pdf)). Son prix monte de 10 % le 1^er^ octobre 2023, puis retrouve son niveau initial le 1^er^ mai 2024 ([*Le Quotidien du pharmacien*, 30/04/2024](https://www.lequotidiendupharmacien.fr/medicament-parapharmacie/medicament/baisse-du-prix-de-lamoxicilline-cest-officiel)). L'Allemagne et le Portugal ayant relevé leurs prix dès l'hiver 2022, un député craignait « une concurrence pour se répartir des quantités de médicaments en pénurie » ([JO du 12/09/2023](https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE11271.pdf)) : la pénurie se déplacerait d'un pays à l'autre, comme le modèle le suggère pour Ozempic.
+
+**Les copies américaines, 2022-2025.** Aux États-Unis aussi, le sémaglutide, molécule d'Ozempic, est en pénurie de 2022 au 21/02/2025 : des pharmacies peuvent alors en vendre légalement des copies, droit que leur retire la fin de la pénurie, déclarée par l'agence américaine du médicament ([FDA](https://www.fda.gov/drugs/drug-alerts-and-statements/fda-clarifies-policies-compounders-national-glp-1-supply-begins-stabilize)).
+
 ## La controverse
 
 ### Faut-il payer les médicaments plus cher pour éviter les pénuries ?
@@ -401,4 +424,12 @@ RTBF, *#Investigation* · « Pénurie d'Ozempic, un médicament contre le diab�
 - Assurance Maladie, Medic'AM, fichiers mensuels de janvier 2022 à août 2026 (téléchargés le 22/10/2026). [Lien](https://www.assurance-maladie.ameli.fr/etudes-et-donnees/medicaments-type-prescripteur-medicam)
 - Assurance Maladie, Open Medic, consommation de médicaments par substance, 2020-2024 (téléchargé le 22/10/2026). [Lien](https://www.data.gouv.fr/datasets/566e964188ee3875beaf0bf5)
 - CMS (Centers for Medicare & Medicaid Services), *Medicare Part D Spending by Drug*, édition 2024 (téléchargé le 22/10/2026). [Lien](https://data.cms.gov/summary-statistics-on-use-and-payments/medicare-medicaid-spending-by-drug/medicare-part-d-spending-by-drug)
+- Novo Nordisk, « Financial report for the period 1 January 2023 to 31 December 2023 » (formulaire 6-K déposé auprès de la SEC), 31/01/2024. [Lien](https://www.sec.gov/Archives/edgar/data/353278/000162828024002639/caq42023.htm)
+- Danmarks Statistik, « Dansk økonomi især drevet af medicinalindustri », 28/06/2024 (mis à jour le 02/07/2024). [Lien](https://www.dst.dk/da/Statistik/nyheder-analyser-publ/nyt/NytHtml?cid=47502)
+- FDA, « FDA clarifies policies for compounders as national GLP-1 supply begins to stabilize », mise à jour du 21/02/2025 (consultée le 25/11/2026). [Lien](https://www.fda.gov/drugs/drug-alerts-and-statements/fda-clarifies-policies-compounders-national-glp-1-supply-begins-stabilize)
+- ANSM, « Disponibilité des médicaments : les médicaments d'intérêt thérapeutique majeur doivent désormais disposer d'un stock de sécurité de deux mois », 02/09/2021, mis à jour le 19/12/2024. [Lien](https://ansm.sante.fr/actualites/disponibilite-des-medicaments-les-medicaments-dinteret-therapeutique-majeur-doivent-desormais-disposer-dun-stock-de-securite-de-deux-mois)
+- Assemblée nationale, question écrite n° 4297, « Les pénuries de médicaments menacent la santé des Français », JO du 20/12/2022, réponse au JO du 04/04/2023. [Lien](https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE4297.pdf)
+- Assemblée nationale, question écrite n° 8063, « Fixation des prix et pénurie de médicaments », JO du 16/05/2023, réponse au JO du 18/07/2023. [Lien](https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE8063.pdf)
+- Assemblée nationale, question écrite n° 11271, « Pénuries de médicaments », JO du 12/09/2023, réponse au JO du 07/11/2023. [Lien](https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE11271.pdf)
+- *Le Quotidien du pharmacien*, C. Demarti, « Baisse du prix de l'amoxicilline : c'est officiel », 30/04/2024. [Lien](https://www.lequotidiendupharmacien.fr/medicament-parapharmacie/medicament/baisse-du-prix-de-lamoxicilline-cest-officiel)
 - K. J. Arrow, « Uncertainty and the Welfare Economics of Medical Care », *American Economic Review*, 53(5), p. 941-973, 1963. [Lien](https://www.jstor.org/stable/1812044)

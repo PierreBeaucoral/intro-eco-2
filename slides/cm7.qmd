@@ -830,41 +830,16 @@ graphe_inflation_diffusion(base_size = 24)
 2 h 18 – 2 h 20. Le bouclier tarifaire est une aide publique : il réapparaîtra dans la controverse. Question : un bouclier fait-il disparaître le coût de l'énergie, ou le déplace-t-il ? (Il le déplace vers le contribuable.) Transition : qui paie l'inflation et la hausse des taux ?
 :::
 
-## Effets de répartition par revenu : énergie et épargne réglementée
+## Effets de répartition : énergie, épargne et nouveaux emprunteurs
 
 ::: {.incremental}
-- **Énergie** : de mi-2021 à mi-2022, même avec le bouclier, +3,3 points d'inflation pour les 10 % les plus modestes, +2,7 pour les 10 % les plus aisés ([Insee Analyses n° 75](https://www.insee.fr/fr/statistiques/6524161)).
-- **Épargne** : la hausse des taux rémunère celle des ménages qui en ont ; les 30 % les moins dotés possèdent moins de 40 000 €, presque uniquement en livrets réglementés ([Picault et Burietz, *The Conversation*, 04/10/2026](https://theconversation.com/quel-est-limpact-des-decisions-de-la-banque-centrale-europeenne-sur-les-menages-modestes-284478)).
-- **Livret A** : 1,7 % depuis le 01/08/2026, soit un taux réel ≈ 1,7 − 3,1 = **−1,4 %**.
+- **Énergie** : de mi-2021 à mi-2022, +3,3 points d'inflation pour les 10 % les plus modestes, +2,7 pour les 10 % les plus aisés ([Insee Analyses n° 75](https://www.insee.fr/fr/statistiques/6524161)).
+- **Épargne** : les 30 % les moins dotés ont moins de 40 000 € ([Picault et Burietz, *The Conversation*, 04/10/2026](https://theconversation.com/quel-est-limpact-des-decisions-de-la-banque-centrale-europeenne-sur-les-menages-modestes-284478)) ; livret A à 1,7 %, taux réel ≈ 1,7 − 3,1 = **−1,4 %** ([Service-public.fr](https://www.service-public.fr/particuliers/vosdroits/F2365) ; [IPC, Insee](https://www.insee.fr/fr/statistiques/9080209)).
+- **Emprunteurs** : l'inflation surprise profite à l'emprunteur à taux fixe ; la hausse des taux fait payer les **nouveaux** (entreprises : 1,08 % puis 4,42 %).
 :::
 
 ::: {.notes}
-2 h 20 – 2 h 23. Le taux des livrets réglementés est fixé par l'État et ne suit les taux de la BCE qu'en partie et avec retard (Service-public.fr). 3,1 % : inflation française de septembre 2026 (IPC, Insee). Question : qui, dans l'amphi, a un livret A ? Transition : emprunteurs, prêteurs et générations.
-:::
-
-## Emprunteurs, prêteurs et générations : les nouveaux emprunteurs paient
-
-:::: {.columns}
-::: {.column width="60%"}
-```{r}
-#| fig-width: 8
-#| fig-height: 5.4
-#| fig-alt: "Taux de dépôt de la BCE et taux des nouveaux crédits à l'habitat en France, de 2021 à fin 2026 : le taux des crédits passe d'environ 1,1 % en 2021 à 3,6 % en décembre 2023."
-graphe_credit_habitat(base_size = 24)
-```
-:::
-
-::: {.column width="40%"}
-::: {.incremental}
-- Inflation surprise : l'emprunteur à taux fixe gagne, son prêteur perd.
-- Hausse des taux : les **nouveaux** emprunteurs paient ; entreprises françaises, 1,08 % (juil. 2021), 4,42 % (juil. 2023).
-- Un jeune ménage paie le nouveau taux.
-:::
-:::
-::::
-
-::: {.notes}
-2 h 23 – 2 h 26. Source des taux des entreprises : Picault et Burietz, The Conversation, 04/10/2026. Génération : un jeune ménage qui emprunte pour acheter un premier logement paie le nouveau taux ; un ménage qui a fini de rembourser et place son épargne en profite, tant que l'inflation ne dépasse pas ce taux. Question : qui, dans l'amphi, est dans quelle situation ? Transition : un taux unique pour des pays différents.
+2 h 20 – 2 h 24. Énergie : chiffres calculés même avec le bouclier tarifaire (Insee). Épargne : presque uniquement en livrets réglementés ; livret A à 1,7 % depuis le 01/08/2026 ; la hausse des taux rémunère l'épargne des ménages qui en ont (Picault et Burietz, aussi source des taux des entreprises : 1,08 % en juillet 2021, 4,42 % en juillet 2023) ; le taux des livrets réglementés est fixé par l'État et ne suit les taux de la BCE qu'en partie et avec retard (Service-public.fr) ; 3,1 % : inflation française de septembre 2026 (IPC, Insee). Emprunteurs : avec une inflation surprise, l'emprunteur à taux fixe rembourse en euros qui valent moins, son prêteur perd. Les taux des crédits à l'habitat ont été vus à l'étape 1 de la transmission. Génération : un jeune ménage qui emprunte pour acheter un premier logement paie le nouveau taux ; un ménage qui a fini de rembourser et place son épargne en profite, tant que l'inflation ne dépasse pas ce taux. Question : qui, dans l'amphi, a un livret A, et qui est dans quelle situation ? Transition : un taux unique pour des pays différents.
 :::
 
 ## Un seul taux pour vingt et un pays : taux réel négatif dans vingt
@@ -894,7 +869,27 @@ graphe_inflation_pays(base_size = 24)
 ::::
 
 ::: {.notes}
-2 h 26 – 2 h 30. Depuis l'entrée de la Bulgarie (01/01/2026), 21 pays (Eurostat). Taux réel ex post : taux de dépôt moins l'inflation observée de septembre 2026 (Eurostat, mis à jour le 16/10/2026) ; Italie −1,7 % (4,2 %), Bulgarie environ −3,1 % (5,6 %), Malte environ +0,1 %. Plus la barre dépasse le trait, moins la hausse des taux freine la dépense dans le pays. Question : quel pays aurait voulu un taux plus élevé ? (La Lituanie, la Bulgarie, puis l'Espagne.) Pourquoi Malte et la Lituanie ne souhaiteraient-elles pas le même taux ? Transition : fallait-il relever les taux ?
+2 h 24 – 2 h 27. Depuis l'entrée de la Bulgarie (01/01/2026), 21 pays (Eurostat). Taux réel ex post : taux de dépôt moins l'inflation observée de septembre 2026 (Eurostat, mis à jour le 16/10/2026) ; Italie −1,7 % (4,2 %), Bulgarie environ −3,1 % (5,6 %), Malte environ +0,1 %. Plus la barre dépasse le trait, moins la hausse des taux freine la dépense dans le pays. Question : quel pays aurait voulu un taux plus élevé ? (La Lituanie, la Bulgarie, puis l'Espagne.) Pourquoi Malte et la Lituanie ne souhaiteraient-elles pas le même taux ? Transition : au-delà des ménages et des pays, quels agents et quels secteurs gagnent ou perdent ?
+:::
+
+## Hausse des taux : les emprunteurs perdent, les banques à taux variable gagnent {.smaller}
+
+| Agent ou secteur | Effet | Mécanisme |
+|---|---|---|
+| Emprunteurs à taux variable | Perd, vite | Intérêts révisés dès la hausse |
+| Immobilier, bâtiment | Perd | 2023 : 24 % de logements commencés en moins |
+| Banques | Ambigu | Gagnent si prêts à taux variable ; françaises : marge d'intérêt −8,6 % en 2023 |
+| États endettés | Perd | France : +6,8 Md€ d'intérêts, 2022-2023 |
+| La BCE | Perd | 2023 : perte de 1,3 Md€ |
+
+: Sources : [Insee](https://www.insee.fr/fr/statistiques/7936031) ; [ACPR](https://acpr.banque-france.fr/sites/default/files/medias/documents/20240716_as161_grands_groupes_bancaires_fr_2023.pdf) ; [Sénat](https://www.senat.fr/fileadmin/Commissions/Finances/2023-2024/Notes_de_presentation/NP_PLF2024_EFE.pdf) ; [BCE](https://www.ecb.europa.eu/press/pr/date/2024/html/ecb.pr240222~2e8045adc3.fr.html).
+
+. . .
+
+- **Volcker, 1979-1982** : taux directeur proche de 20 % ; inflation de 11 % à 5 %, mais chômage à près de 11 % ; en août 1982, le Mexique ne peut plus payer sa dette ([Federal Reserve History, récession](https://www.federalreservehistory.org/essays/recession-of-1981-82) ; [crise de la dette](https://www.federalreservehistory.org/essays/latin-american-debt-crisis)).
+
+::: {.notes}
+2 h 27 – 2 h 30. Taux variable : le taux du crédit suit les taux du marché ; il est traditionnellement plus répandu en Espagne et, dans une moindre mesure, en Italie qu'en France et en Allemagne (BCE, Bulletin économique n° 4/2025). Banques : leurs voisines de la zone euro, plus souvent à taux variable, profitent de la hausse (ACPR). Autres lignes du tableau de la page : épargnants (gagnent en nominal, peu en réel), start-up (8,3 Md€ levés en 2023, 38 % de moins qu'en 2022, EY). Levier politique : instrument de protection de la transmission (BCE, 21/07/2022), qui peut acheter la dette publique d'un pays dont le financement se dégrade sans raison propre ; taxes sur la marge des banques en Espagne et en Italie (2023). Volcker : chômage à 22 % dans la construction de logements fin 1982 ; Mexique, 80 milliards de dollars de dette (Federal Reserve History). Question : une banque espagnole ou une banque française, laquelle gagne le plus à une hausse des taux ? Pourquoi ? Transition : fallait-il relever les taux ?
 :::
 
 ## Controverse : relever les taux face à un choc d'énergie

@@ -296,6 +296,26 @@ La @fig-financement-climat situe ces montants. Selon [l'OCDE](https://www.oecd.o
 
 **À l'intérieur d'un pays**, la question se pose comme pour toute taxe : qui supporte le prix du carbone dépend de la part de l'énergie dans le budget et des possibilités de s'en passer (CM 2 et 5).
 
+### Le prix du carbone pénalise les fossiles, un taux élevé les projets à coût initial lourd
+
+Deux taux se croisent. Le taux d'actualisation δ, choisi par la collectivité, pèse les générations entre elles. Le **taux de financement** est le taux d'intérêt auquel une entreprise emprunte pour construire ; c'est aussi le taux avec lequel elle actualise ses recettes. Quand il monte, une centrale payée aujourd'hui, aux recettes étalées sur des décennies, vaut moins (@exm-projet). Le tableau croise ces deux taux avec le prix du carbone (@tbl-gagnants-perdants-cm10).
+
+| Agent ou secteur | Gagne ou perd | Par quel mécanisme |
+|---|---|---|
+| Producteurs de charbon, de pétrole et de gaz | Perd si l'objectif de 2 °C est tenu | Pour le tenir, un tiers des réserves de pétrole, la moitié de celles de gaz et plus de 80 % de celles de charbon devraient rester inutilisées de 2010 à 2050 : des « actifs échoués », qui perdent leur valeur avant d'avoir servi |
+| Éolien, solaire, nucléaire | Ambigu : gagne avec un prix du carbone, perd quand le taux de financement monte | L'essentiel du coût est payé à la construction, avant la première recette. Une centrale au gaz paie surtout son combustible, année après année : elle dépend moins du taux |
+| Projets d'énergie propre dans les grands pays émergents | Perd | Pour une grande centrale solaire, le coût du capital (ce que coûte l'argent emprunté ou apporté) peut y être deux ou trois fois plus élevé que dans les pays avancés ou en Chine, à cause des risques liés au pays, au secteur et au projet |
+| Pays du Sud | Perd | Ils ont peu émis par le passé (@fig-parts-co2), mais comptent parmi ceux qui subissent le plus |
+| Assureurs et assurés | Ambigu pour les assureurs, perd pour les assurés | Les fissures des maisons dues à la sécheresse coûtent plus de 1 milliard d'euros par an en moyenne de 2015 à 2023, contre 445 millions en moyenne depuis 1982. La surprime « catastrophes naturelles » passe de 12 % à 20 % le 1^er^ janvier 2025 : la charge est reportée sur tous les assurés |
+| Ménages dont l'énergie pèse lourd dans le budget | Perd avec un prix du carbone | Ils peuvent difficilement se passer d'énergie (paragraphe précédent) |
+| Génération actuelle et générations futures | Avec un taux δ élevé, la première gagne, les suivantes perdent | L'effort est reporté, sauf si on leur transmet plus de capital |
+
+: Qui gagne et qui perd selon le prix du carbone et le taux. Lecture : les producteurs d'énergies fossiles perdent si l'objectif de 2 °C est tenu ; les projets à coût initial lourd perdent quand le taux de financement monte, même s'ils gagnent avec le prix du carbone. Source : synthèse de cette section ([McGlade et Ekins, *Nature*, 2015](https://www.nature.com/articles/nature14016) ; [AIE et SFI, *Accroître les financements privés pour assurer la transition énergétique*, résumé, juin 2023](https://www.ifc.org/content/dam/ifc/doc/2023-delta/scaling-up-private-finance-for-clean-energy-in-edmes-summary-fr.pdf) ; [Sénat, rapport d'information n° 603, 15/05/2024](https://www.senat.fr/rap/r23-603/r23-6033.html)), consulté le 25/11/2026. {#tbl-gagnants-perdants-cm10}
+
+**Le levier politique.** Deux instruments déplacent gains et pertes. Un **prêt bonifié** (dont l'État paie une partie des intérêts), une garantie publique ou un prix de vente garanti abaissent le taux de financement, aux frais du contribuable. Pour l'EPR2, l'État prévoit ainsi en mars 2026 un prêt bonifié couvrant 60 % du programme et un prix garanti d'au plus 100 € par mégawattheure, en euros de 2024 ([AFP, *Connaissance des Énergies*, 13/03/2026](https://www.connaissancedesenergies.org/afp/le-livret-va-financer-en-partie-la-relance-du-nucleaire-en-france-260312)). Le Fonds social pour le climat de l'UE, financé surtout par les recettes du prix du carbone, mobilise au moins 86,7 milliards d'euros de 2026 à 2032, cofinancement national de 25 % compris, pour les ménages et microentreprises vulnérables ([Commission européenne](https://climate.ec.europa.eu/eu-action/carbon-markets/ets2-buildings-road-transport-and-additional-sectors_en), consulté le 25/11/2026). Les pertes des producteurs fossiles sont concentrées et organisées ; les gains d'un climat moins chaud sont diffus et en partie futurs : ceux qui naîtront en 2100 ne votent pas.
+
+**Ørsted renonce à deux parcs éoliens en mer (fin octobre 2023).** Le groupe danois arrête deux projets au large du New Jersey ([*Utility Dive*, 01/11/2023](https://www.utilitydive.com/news/orsted-cancel-ocean-wind-offshore-project-development-new-jersey/698464/)). Il invoque notamment des retards de fournisseurs et la hausse des taux d'intérêt américains à long terme, et enregistre 28,4 milliards de couronnes danoises de pertes de valeur sur neuf mois ([Ørsted, 31/10/2023](https://orsted.com/en/company-announcement-list/2023/10/oersted-ceases-development-of-its-us-offshore-wind-73751)). À un taux plus élevé, des recettes lointaines ne couvrent plus un coût payé d'avance.
+
 ## La controverse
 
 ### Le désaccord porte sur un chiffre qui n'est pas seulement technique

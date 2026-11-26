@@ -752,33 +752,20 @@ graphe_parc_critair(base_size = 24)
 2 h 09 – 2 h 11. Ce n'est pas un contrefactuel : les agglomérations à ZFE sont comprises. Vignette attribuée après coup, y compris avant la création de Crit'Air en 2016 ; données 2026 provisoires. Les Crit'Air 3 et plus sont celles que le panneau de Lyon n'autorise pas. Le parc verdit fortement même sans ZFE : on y reviendra avec l'effet d'aubaine du leasing social. Question : qui possède encore ces 24,3 % de voitures ? Transition : qui supporte l'effort ?
 :::
 
-## Par revenu : l'effort pèse sur les ménages modestes, qui polluent peu
+## Revenu et territoire : les modestes paient, les vieilles voitures partent loin
 
 ::: {.incremental}
-- L'effet de la ZFE est « plus marqué dans les communes à revenu intermédiaire ou modeste », où les voitures sont plus anciennes ([Insee, 27/08/2026](https://www.insee.fr/fr/statistiques/9031856)).
-- Sur huit villes étudiées, employés et ouvriers sont les plus touchés dans six ([C. Liotta, *The Conversation*, 27/11/2024](https://theconversation.com/les-zones-a-faibles-emissions-sont-elles-inequitables-243994)).
+- L'effet de la ZFE est « plus marqué dans les communes à revenu intermédiaire ou modeste », où les voitures sont plus anciennes ([Insee, 27/08/2026](https://www.insee.fr/fr/statistiques/9031856)).
 - En Île-de-France, les déplacements des 20 % les plus pauvres ne représentent que 9 % de la pollution automobile ([A. Poulhès, *The Conversation*, 23/06/2025](https://theconversation.com/faut-il-supprimer-les-zones-a-faibles-emissions-au-nom-de-la-justice-sociale-259516)).
+- Une partie des voitures polluantes est revendue d'occasion dans des territoires sans restriction, non voisins de la zone.
 :::
-
-::: {.notes}
-2 h 11 – 2 h 15. C'est l'exemple chiffré 3/4 (étape 7 de l'exemple de la page) : la norme demande l'effort selon l'âge de la voiture, pas selon la pollution émise. Liotta : une ZFE visant les Crit'Air 3 à 5 ferait perdre à certaines catégories plus de 20 % des emplois accessibles dans quatre villes sur huit. Gains de santé : surtout aux plus riches à Paris, l'inverse à Bruxelles, selon Liotta ; « également répartis » en région parisienne, selon une étude citée par Poulhès ; la question reste ouverte. Transition : et selon le territoire ?
-:::
-
-## Par territoire : les vieilles voitures partent vers des territoires éloignés
-
-- Une partie des voitures polluantes est revendue d'occasion dans des territoires sans restriction, et non voisins de la zone.
-- Dans les communes proches, le parc verdit comme ailleurs ([Insee, 27/08/2026](https://www.insee.fr/fr/statistiques/9031856)).
 
 . . .
 
-- Une taxe sur le carburant ou au kilomètre frapperait d'autres ménages que la ZFE.
-
-. . .
-
-**Changer d'instrument, c'est changer de perdants.**
+**Changer d'instrument, c'est changer de perdants** : une taxe sur le carburant ou au kilomètre frapperait d'autres ménages.
 
 ::: {.notes}
-2 h 15 – 2 h 17. Le centre respire, des territoires éloignés héritent des vieilles voitures. Question : quels ménages une taxe sur le carburant toucherait-elle ? Transition : les données de l'Insee sur le carburant.
+2 h 11 – 2 h 17. C'est l'exemple chiffré 3/4 (étape 7 de l'exemple de la page) : la norme demande l'effort selon l'âge de la voiture, pas selon la pollution émise. Sur huit villes étudiées, employés et ouvriers sont les plus touchés dans six (C. Liotta, *The Conversation*, 27/11/2024) ; une ZFE visant les Crit'Air 3 à 5 ferait perdre à certaines catégories plus de 20 % des emplois accessibles dans quatre villes sur huit. Gains de santé : surtout aux plus riches à Paris, l'inverse à Bruxelles, selon Liotta ; « également répartis » en région parisienne, selon une étude citée par Poulhès ; la question reste ouverte. Par territoire : dans les communes proches, le parc verdit comme ailleurs (Insee, 27/08/2026) ; le centre respire, des territoires éloignés héritent des vieilles voitures. Question : quels ménages une taxe sur le carburant toucherait-elle ? Transition : les données de l'Insee sur le carburant.
 :::
 
 ## Exposition au carburant : ruraux plus touchés, part doublée au printemps 2026
@@ -867,7 +854,7 @@ La charge tomberait surtout sur les actifs qui roulent loin pour travailler.
 Le coût d'adaptation tombe à l'étape 2, le bénéfice sanitaire à l'étape 4 : ce ne sont pas toujours les mêmes personnes.
 
 ::: {.notes}
-2 h 24 – 2 h 27. Question : à quelle étape une aide publique devrait-elle intervenir ? Transition : l'accompagnement existant, le leasing social.
+2 h 24 – 2 h 26. Question : à quelle étape une aide publique devrait-elle intervenir ? Transition : l'accompagnement existant, le leasing social.
 :::
 
 ## Leasing social : une subvention financée par les certificats d'économies d'énergie
@@ -879,7 +866,27 @@ Le coût d'adaptation tombe à l'étape 2, le bénéfice sanitaire à l'étape 4
 :::
 
 ::: {.notes}
-2 h 27 – 2 h 30. Chiffres d'après le ministère de la Transition écologique. Pour ses bénéficiaires, c'est une subvention ; mais ce n'est pas l'impôt qui la finance. Effet d'aubaine : une partie des aides finance des achats qui auraient eu lieu de toute façon. Les chiffres de l'Insee ne permettent pas de le mesurer : leur contrefactuel est « sans ZFE », pas « sans aide », et les intercommunalités témoins reçoivent elles aussi les aides nationales. Transition : faut-il garder les ZFE ?
+2 h 26 – 2 h 28. Chiffres d'après le ministère de la Transition écologique. Pour ses bénéficiaires, c'est une subvention ; mais ce n'est pas l'impôt qui la finance. Effet d'aubaine : une partie des aides finance des achats qui auraient eu lieu de toute façon. Les chiffres de l'Insee ne permettent pas de le mesurer : leur contrefactuel est « sans ZFE », pas « sans aide », et les intercommunalités témoins reçoivent elles aussi les aides nationales. Transition : au-delà des ménages, quels secteurs et quels agents gagnent ou perdent ?
+:::
+
+## Par agent et par secteur : la zone gagne, les vieux véhicules perdent {.smaller}
+
+| Agent ou secteur | Gagne ou perd | Mécanisme |
+|---|---|---|
+| Habitants de la zone | Gagne | Moins d'émissions |
+| Ménages modestes, voiture ancienne | Perd | Changer de voiture ou ne plus entrer |
+| Artisans, bâtiment (utilitaires) | Perd | 33,0 % d'utilitaires Crit'Air 3 à 5 ou non classés, contre 24,3 % des voitures |
+| Vendeurs de voitures récentes | Gagne | Passage accéléré aux Crit'Air 1 et électriques |
+| Transports en commun | Ambigu | Trajets domicile-travail en voiture : pas de baisse |
+
+: Source : [Insee, 27/08/2026](https://www.insee.fr/fr/statistiques/9031856) ; [SDES, 10/07/2026](https://www.statistiques.developpement-durable.gouv.fr/66-millions-de-vehicules-utilitaires-legers-en-circulation-au-1er-janvier-2026).
+
+. . .
+
+Londres, 2023 : la ULEZ fait payer 12,50 £ par jour aux vieux véhicules ; cinq collectivités périphériques perdent leur recours ([Transport for London](https://tfl.gov.uk/modes/driving/ultra-low-emission-zone) ; [Mairie de Londres, 28/07/2023](https://www.london.gov.uk/landmark-high-court-win-mayor-means-ulez-expansion-will-go-ahead)).
+
+::: {.notes}
+2 h 28 – 2 h 30. Au 1er janvier 2026, chiffres du SDES (10/07/2026) : 33,0 % = 16,6 % de Crit'Air 3 + 16,4 % de Crit'Air 4, 5 ou non classés. Le levier politique : la norme fait payer les propriétaires de vieux véhicules, la taxe tous les conducteurs, la subvention le contribuable ou, avec les CEE, les consommateurs d'énergie. Les pertes sont concentrées et visibles, les gains de santé diffus : les perdants s'organisent plus facilement (la CAPEB réclame des dérogations pour les professionnels ; l'Académie nationale de médecine défend le maintien des ZFE). Londres : un prix plutôt qu'une interdiction ; recours rejeté en juillet 2023, extension le 29 août ; prime à la casse de 110 millions de livres. Décembre 2018 : la hausse de la taxe carbone prévue pour 2019 est annulée face aux « gilets jaunes ». Question à l'amphi : qui s'organise le plus facilement, ceux qui perdent beaucoup chacun ou ceux qui gagnent un peu chacun ? Transition : faut-il garder les ZFE ?
 :::
 
 ## Controverse : garder les ZFE, et qui doit en payer le coût

@@ -813,28 +813,17 @@ Si une partie des fumeurs achète en Belgique ou au marché noir, les ventes des
 2 h 21 – 2 h 23. Question : avec quelles données mesurerait-on la consommation ? (Enquêtes auprès des fumeurs.) Transition : qui gagne, qui perd ?
 :::
 
-## Par génération : les jeunes sont plus sensibles au prix
+## Génération et revenu : jeunes plus sensibles, taxe régressive
 
 ::: {.incremental}
-- Plus sensibles que leurs aînés ([Hill, 2026, § 4.3](https://www.gustaveroussy.fr/sites/default/files/impact_prix_consommation_tabac_2026.pdf)) : budget plus petit, dépendance moins installée. Lycéens fumeurs quotidiens : 30,8 % en 2010, **5,6 %** en 2024 ([AFP, 28/05/2026](https://www.cbnews.fr/node/101206)).
-- Écart entre filières à 17 ans (ESCAPAD, mars 2022, cité par [*The Conversation*, 25/07/2026](https://theconversation.com/alcool-tabac-cannabis-les-jeunes-se-sont-ils-vraiment-detournes-des-drogues-286189)) : lycée professionnel 22,1 %, général ou technologique 10,1 %, apprentis 38,4 %.
-:::
-
-::: {.notes}
-2 h 23 – 2 h 25. Ce sont sans doute les jeunes qui gagnent le plus en santé. Les chiffres ESCAPAD ne se comparent pas aux 5,6 % : autre enquête, autre année, un seul âge au lieu de tous les lycéens. Transition : par revenu.
-:::
-
-## Par revenu : une taxe régressive, une réaction non démontrée
-
-::: {.incremental}
+- **Jeunes** : plus sensibles que leurs aînés (budget plus petit, dépendance moins installée). Lycéens fumeurs quotidiens : 30,8 % en 2010, **5,6 %** en 2024 ([AFP, 28/05/2026](https://www.cbnews.fr/node/101206)).
 - Taxe **régressive** : un paquet à 13,50 € pèse plus lourd dans un petit budget.
-- En théorie, les modestes devraient réagir davantage et gagner le plus en santé ; les données françaises ne le montrent pas ([Hill, 2026, § 4.3](https://www.gustaveroussy.fr/sites/default/files/impact_prix_consommation_tabac_2026.pdf)).
-- Part de fumeurs chez les chômeurs : en hausse jusqu'en 2016, quand elle baissait chez les actifs occupés et les étudiants.
+- En théorie, les modestes devraient réagir davantage ; les données françaises ne le montrent pas ([Hill, 2026, § 4.3](https://www.gustaveroussy.fr/sites/default/files/impact_prix_consommation_tabac_2026.pdf)).
 - Pour qui n'arrive pas à arrêter : une **perte de pouvoir d'achat**.
 :::
 
 ::: {.notes}
-2 h 25 – 2 h 27. Chômeurs : Hill, 2026, § 2.4. Question : régressive veut-elle dire injuste ? (Non : c'est un constat positif ; le jugement vient dans la controverse.) Transition : par territoire, les ventes près des frontières.
+2 h 23 – 2 h 27. Jeunes : Hill, 2026, § 4.3 ; ce sont sans doute eux qui gagnent le plus en santé. Écart entre filières à 17 ans (ESCAPAD, mars 2022, cité par *The Conversation*, 25/07/2026) : lycée professionnel 22,1 %, général ou technologique 10,1 %, apprentis 38,4 % ; ces chiffres ne se comparent pas aux 5,6 % (autre enquête, autre année, un seul âge). En théorie, les modestes gagneraient aussi le plus en santé. Part de fumeurs chez les chômeurs : en hausse jusqu'en 2016, quand elle baissait chez les actifs occupés et les étudiants (Hill, 2026, § 2.4). Question : régressive veut-elle dire injuste ? (Non : c'est un constat positif ; le jugement vient dans la controverse.) Transition : par territoire, les ventes près des frontières.
 :::
 
 ## Ventes frontalières : baisse plus forte depuis 2017, sauf en 2020
@@ -891,28 +880,32 @@ graphe_fumeurs_sexe(base_size = 24)
 [Source : sondages SEITA, Insee, Inpes puis Santé publique France, compilés par [C. Hill (2026), tableau 2.1](https://www.gustaveroussy.fr/sites/default/files/impact_prix_consommation_tabac_2026.pdf) (consulté le 22/10/2026).]{.wp-source}
 
 ::: {.notes}
-2 h 29 – 2 h 31. Sondages Seita, Insee, Inpes puis Santé publique France. Chaque point est une enquête ; aucune entre 1953 et 1980 (tirets). Le champ change : depuis 2017 (trait vertical), tabagisme quotidien des 18-75 ans. 2023 → 2024 : 25,4 → 20,4 % chez les hommes, 20,9 → 16,2 % chez les femmes. Question : pourquoi les femmes ont-elles commencé à fumer plus tard ? Transition : l'État et les vendeurs.
+2 h 29 – 2 h 30. Sondages Seita, Insee, Inpes puis Santé publique France. Chaque point est une enquête ; aucune entre 1953 et 1980 (tirets). Le champ change : depuis 2017 (trait vertical), tabagisme quotidien des 18-75 ans. 2023 → 2024 : 25,4 → 20,4 % chez les hommes, 20,9 → 16,2 % chez les femmes. Question : pourquoi les femmes ont-elles commencé à fumer plus tard ? Transition : qui gagne et qui perd, agent par agent.
 :::
 
-## Vendeurs et État : des gains qui s'effritent
+## Fumeurs et buralistes perdent, État et substituts gagnent {.smaller}
 
 :::: {.columns}
-::: {.column width="60%"}
+::: {.column width="30%"}
 ![Kiosque Relay, Paris, 2026. Photo : Jacques Jeorges Anton, CC0, Wikimedia Commons.](../cours/img/cm2/paquets-neutres-paris-2026.jpg){fig-alt="Photographie du rayon tabac d'un kiosque Relay à Paris : sous des enseignes rouges Tabac et E-cigarettes, des rangées de paquets de cigarettes neutres et de tabac à rouler, et un comptoir en bois au premier plan."}
 :::
 
-::: {.column width="40%"}
-::: {.incremental}
-- **État** : 82,5 % du prix ; 12,74 Md€ de droit de consommation en 2025.
-- **Buralistes** : 32 850 en 2002, 22 800 en 2025.
-- **Fabricants** : moins de 1 € par paquet, mais ils fixent les prix.
-- **Non-fumeurs** : moins de tabagisme passif.
-:::
+::: {.column width="70%"}
+| Agent ou secteur | Gagne ou perd, et pourquoi |
+|---|---|
+| Fumeurs qui continuent | Perd : moins élastiques, ils paient l'essentiel |
+| État | Gagne : 82,5 % du prix, 12,74 Md€ en 2025 ; l'avantage s'effrite |
+| Assurance maladie | Gagne à long terme : 16,5 Md€ de soins en 2019, contre 13 Md€ de taxes |
+| Buralistes | Ambigu : 32 850 en 2002, 22 800 en 2025 ; perd près des frontières |
+| Vendeurs étrangers, contrebande | Gagne : écart de prix |
+| Aide à l'arrêt, vapotage | Gagne : substituts nicotiniques +7 % en 2025 |
+
+: Source : synthèse de la page ([Kopp, OFDT, 2023](https://en.ofdt.fr/sites/ofdt/files/2023-08/field_media_document-3235-doc_num--explnum_id-34082-.pdf) ; [Douchet, OFDT, 2026](https://www.ofdt.fr/sites/ofdt/files/2026-05/note-bilan-tabac-2026.pdf)).
 :::
 ::::
 
 ::: {.notes}
-2 h 31 – 2 h 33. 4 999 références au catalogue des douanes en 2026 ; la remise du buraliste suit le prix (environ 1,39 € sur 13,50 €), la taxe part à l'État. OMS : plus de 7 millions de morts par an dans le monde, dont 1,6 million de non-fumeurs exposés (*La finance pour tous*, 24/07/2026). Transition : faut-il continuer ?
+2 h 30 – 2 h 33. État : 12,74 Md€ de droit de consommation, hors TVA. Buralistes : Hill, 2026, tableau 6 ; 4 999 références au catalogue des douanes en 2026 ; la remise du buraliste suit le prix (environ 1,39 € sur 13,50 €), la taxe part à l'État. Fabricants : moins de 1 € par paquet, mais ils fixent les prix. Non-fumeurs : moins de tabagisme passif ; OMS : plus de 7 millions de morts par an dans le monde, dont 1,6 million de non-fumeurs exposés (*La finance pour tous*, 24/07/2026). Protocole du 2 février 2018 : fonds de transformation des buralistes d'environ 20 millions d'euros par an (*JO* AN, 31/07/2018). Pertes concentrées sur un réseau organisé en confédération, gains de santé diffus et lointains : les buralistes négocient des compensations (protocoles de 2018 et du 19 janvier 2023 ; aide à la transformation plafonnée à 33 000 € par bureau, jusqu'à fin 2027). Contre les fuites, le levier est européen : refonte de la directive sur les accises proposée le 16 juillet 2025, que le Conseil doit adopter à l'unanimité. Question : pourquoi les buralistes obtiennent-ils des compensations, et pas les fumeurs ? Transition : faut-il continuer ?
 :::
 
 ## Controverse : continuer ou non à augmenter le prix du tabac

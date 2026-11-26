@@ -304,6 +304,30 @@ graphe_inflation_pays()
 
 La @fig-inflation-pays montre les 21 pays : le taux de dépôt est inférieur à l'inflation dans vingt d'entre eux. Seule Malte (2,4 % d'inflation) a un taux réel ex post positif, d'environ +0,1 % ; à l'autre extrême, la Lituanie (6,1 %) a un taux réel d'environ −3,6 % et la Bulgarie (5,6 %) d'environ −3,1 % ([Eurostat, consulté le 22/10/2026](https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table)).
 
+### Une hausse des taux pèse sur ceux qui empruntent et profite à ceux qui prêtent à taux variable
+
+Par agent et par secteur (@tbl-gagnants-perdants-cm7), l'effet dépend de qui emprunte ou prête, et à quel taux : un crédit à **taux variable** suit les taux du marché, un crédit à **taux fixe** garde le taux signé.
+
+| Agent ou secteur | Gagne ou perd | Par quel mécanisme |
+|---|---|---|
+| Épargnants (livrets, comptes rémunérés) | Gagne en nominal ; en réel, selon l'inflation | Leur rémunération monte, en partie et avec retard (voir « Par revenu ») ; en février 2023, le livret A passe de 2 % à 3 % ([Banque de France, 13/01/2023](https://www.banque-france.fr/fr/espace-presse/communiques-bdf/le-gouverneur-de-la-banque-de-france-propose-une-augmentation-du-livret-3-et-du-lep-61) ; [Service-public.fr](https://www.service-public.gouv.fr/particuliers/actualites/A16331)) |
+| Nouveaux emprunteurs, primo-accédants | Perd | Ils paient le nouveau taux (voir « Emprunteurs, prêteurs et générations ») |
+| Emprunteurs à taux variable | Perd, et vite | Leurs intérêts montent dès la hausse ; ce crédit est traditionnellement plus répandu en Espagne et, dans une moindre mesure, en Italie qu'en France et en Allemagne ([BCE, *Bulletin économique* n° 4/2025](https://www.ecb.europa.eu/press/economic-bulletin/articles/2025/html/ecb.ebart202504_01~b621c01098.en.html)) |
+| Immobilier, promoteurs, bâtiment | Perd | Crédit plus cher, moins d'acheteurs ; en 2023, 24 % de logements commencés en moins qu'en 2022 en France ([Insee, *Insee Conjoncture Occitanie* n° 42, 13/06/2024, chiffre national](https://www.insee.fr/fr/statistiques/7936031)) |
+| Banques | Ambigu : gagnent là où les prêts sont à taux variable | Leur **marge d'intérêt** (intérêts reçus moins intérêts payés) monte vite si leurs prêts sont à taux variable. En 2023, elle baisse de 8,6 % dans les six grands groupes français (prêts surtout à taux fixe, épargne réglementée mieux rémunérée), alors que leurs voisins de la zone euro profitent de la hausse ([ACPR, 2024](https://acpr.banque-france.fr/sites/default/files/medias/documents/20240716_as161_grands_groupes_bancaires_fr_2023.pdf)) |
+| États endettés | Perd, à mesure qu'ils empruntent de nouveau | Ils remboursent la dette qui arrive à échéance par de nouveaux emprunts, au nouveau taux : en France, la hausse des taux ajoute 6,8 Md€ d'intérêts à payer par l'État entre 2022 et 2023 ([Sénat, 08/11/2023](https://www.senat.fr/fileadmin/Commissions/Finances/2023-2024/Notes_de_presentation/NP_PLF2024_EFE.pdf)) |
+| Start-up | Perd | Leurs profits sont lointains ; quand un placement sûr rapporte plus, elles attirent moins de fonds ; en 2023, 8,3 Md€ levés en France, 38 % de moins qu'en 2022 ([EY, 10/01/2024](https://www.ey.com/fr_fr/newsroom/2024/01/barometre-ey-du-capital-risque-2023-une-annee-charniere)) |
+| La BCE elle-même | Perd | Ses dettes sont à taux variable, ses actifs surtout à taux fixe et à long terme : en 2023, perte de 1,3 Md€, après reprise de 6,6 Md€ de provisions ([BCE, 22/02/2024](https://www.ecb.europa.eu/press/pr/date/2024/html/ecb.pr240222~2e8045adc3.fr.html)) |
+
+: Qui gagne et qui perd quand la BCE relève ses taux, par agent et par secteur. Lecture : l'effet dépend de la position de chacun, prêteur ou emprunteur, et du type de taux ; une banque française, qui prête surtout à taux fixe, profite moins de la hausse qu'une banque d'un pays où le taux variable domine. Source : synthèse de cette section ([BCE, *Bulletin économique* n° 4/2025](https://www.ecb.europa.eu/press/economic-bulletin/articles/2025/html/ecb.ebart202504_01~b621c01098.en.html) ; [ACPR, 2024](https://acpr.banque-france.fr/sites/default/files/medias/documents/20240716_as161_grands_groupes_bancaires_fr_2023.pdf) ; [BCE, 22/02/2024](https://www.ecb.europa.eu/press/pr/date/2024/html/ecb.pr240222~2e8045adc3.fr.html)). {#tbl-gagnants-perdants-cm7}
+
+**Le levier politique.** D'autres instruments que le taux déplacent ensuite gains et pertes.
+
+- **Pour les États.** Le 21/07/2022, jour de sa première hausse, la BCE crée l'**instrument de protection de la transmission** (IPT) : elle peut acheter la dette publique d'un pays dont le financement se dégrade sans raison propre ([BCE, 21/07/2022](https://www.ecb.europa.eu/press/pr/date/2022/html/ecb.pr220721~973e6e7273.fr.html)).
+- **Pour les banques.** L'Espagne prélève, pour 2023 et 2024, 4,8 % de la marge d'intérêts et des commissions des banques ([Agencia Tributaria](https://sede.agenciatributaria.gob.es/Sede/todas-gestiones/impuestos-tasas/gravamen-temporal-credito-establecimientos-financieros-credito/modelo-797-grava_____ecimientos-financieros-credito-autoliquidacion/preguntas-frecuentes-sobre-gravamen-temporal-credito/importe-prestacion.html) ; [AFP, *Euronews*, 13/09/2023](https://www.euronews.com/2023/09/13/ecb-criticises-italys-bank-windfall-tax-plan)). L'Italie annonce en 2023 un impôt de 40 % sur leurs « surprofits », au nom des emprunteurs. La perte est concentrée sur quelques banques, le gain diffus : après la chute de leurs cours en Bourse, Rome plafonne l'impôt à 0,1 % de leur bilan, et la BCE le critique dans un avis ([AFP, *Euronews*, 13/09/2023](https://www.euronews.com/2023/09/13/ecb-criticises-italys-bank-windfall-tax-plan)).
+
+**Volcker, 1979-1982 : l'inflation recule, le bâtiment et les pays endettés paient.** Président de la Fed (banque centrale américaine) depuis août 1979, P. Volcker laisse son taux directeur approcher 20 % fin 1980 et début 1981. L'inflation passe de 11 % (juin 1979) à 5 % (octobre 1982), mais la récession de 1981-1982 porte le chômage à près de 11 %, et à 22 % dans la construction de logements ([Federal Reserve History, T. Sablik](https://www.federalreservehistory.org/essays/recession-of-1981-82)). En août 1982, le Mexique annonce qu'il ne peut plus payer sa dette, 80 milliards de dollars, alourdie par la hausse des taux aux États-Unis et en Europe ([Federal Reserve History, J. Sims et J. Romero](https://www.federalreservehistory.org/essays/latin-american-debt-crisis)).
+
 ## La controverse
 
 ### Fallait-il relever les taux face à un choc d'énergie ?
@@ -358,9 +382,14 @@ Banque de France · « Taux d'intérêt nominal et réel » · 3 min 33 · mis e
 - *The Conversation*, M. Picault et A. Burietz, « Quel est l'impact des décisions de la Banque centrale européenne sur les ménages modestes ? », 04/10/2026, mis à jour le 05/10/2026. [Lien](https://theconversation.com/quel-est-limpact-des-decisions-de-la-banque-centrale-europeenne-sur-les-menages-modestes-284478)
 - AFP, *La Libre*, « La BCE relève ses taux de 0,25 point face à l'inflation liée à la guerre en Iran », 11/06/2026. [Lien](https://www.lalibre.be/economie/2026/06/11/la-bce-releve-ses-taux-de-025-point-face-a-linflation-liee-a-la-guerre-en-iran-QEZSADHVDNBKFHIHL4PXHGVTGM/)
 - OFCE, M. Plane, C. Briodeau et P. Madec, « Inflation en hausse, pouvoir d'achat en baisse », 08/04/2026, modifié le 04/08/2026. [Lien](https://www.ofce.fr/prev/prev2603/france/menages.html)
+- AFP, *Euronews*, « ECB criticises Italy's bank windfall tax plan », 13/09/2023 (en anglais), consulté le 25/11/2026. [Lien](https://www.euronews.com/2023/09/13/ecb-criticises-italys-bank-windfall-tax-plan)
+- EY, « Baromètre EY du capital-risque 2023 : une année charnière », communiqué du 10/01/2024, consulté le 25/11/2026. [Lien](https://www.ey.com/fr_fr/newsroom/2024/01/barometre-ey-du-capital-risque-2023-une-annee-charniere)
 
 **Sources institutionnelles**
 
+- ACPR, « La situation des grands groupes bancaires français à fin 2023 », *Analyses et synthèses* n° 161, 2024, consulté le 25/11/2026. [Lien](https://acpr.banque-france.fr/sites/default/files/medias/documents/20240716_as161_grands_groupes_bancaires_fr_2023.pdf)
+- Agencia Tributaria (administration fiscale espagnole), « Preguntas frecuentes sobre el gravamen temporal a entidades de crédito » (en espagnol), consulté le 25/11/2026. [Lien](https://sede.agenciatributaria.gob.es/Sede/todas-gestiones/impuestos-tasas/gravamen-temporal-credito-establecimientos-financieros-credito/modelo-797-grava_____ecimientos-financieros-credito-autoliquidacion/preguntas-frecuentes-sobre-gravamen-temporal-credito/importe-prestacion.html)
+- Banque de France, « Le Gouverneur de la Banque de France propose une augmentation du Livret A à 3 % et du LEP à 6,1 % », communiqué du 13/01/2023, consulté le 25/11/2026. [Lien](https://www.banque-france.fr/fr/espace-presse/communiques-bdf/le-gouverneur-de-la-banque-de-france-propose-une-augmentation-du-livret-3-et-du-lep-61)
 - BCE, « Key ECB interest rates » (tableau des taux directeurs), consulté le 21/10/2026. [Lien](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html)
 - BCE, « Décisions de politique monétaire », communiqué du 21/07/2022. [Lien](https://www.ecb.europa.eu/press/pr/date/2022/html/ecb.mp220721~53e5bdd317.fr.html)
 - BCE, « Monetary policy statement », 10/09/2026 (en anglais). [Lien](https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is260910~6a45359cfc.en.html)
@@ -368,11 +397,19 @@ Banque de France · « Taux d'intérêt nominal et réel » · 3 min 33 · mis e
 - BCE, « Évaluation de notre stratégie » (évaluation de juin 2025, qui réaffirme la cible symétrique de 2 %), consultée le 22/10/2026. [Lien](https://www.ecb.europa.eu/mopo/strategy/strategy-review/html/index.fr.html)
 - BCE, « Indépendance ». [Lien](https://www.ecb.europa.eu/ecb/orga/independence/html/index.fr.html)
 - BCE, « Meeting calendars of the Governing Council » (calendrier des réunions), consulté le 21/10/2026. [Lien](https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html)
+- BCE, P. Baptista et al., « The transmission of monetary policy: from mortgage rates to consumption », *Bulletin économique* n° 4/2025 (en anglais), consulté le 25/11/2026. [Lien](https://www.ecb.europa.eu/press/economic-bulletin/articles/2025/html/ecb.ebart202504_01~b621c01098.en.html)
+- BCE, « The Transmission Protection Instrument », communiqué du 21/07/2022 (en anglais), consulté le 25/11/2026. [Lien](https://www.ecb.europa.eu/press/pr/date/2022/html/ecb.pr220721~973e6e7273.fr.html)
+- BCE, « États financiers de la BCE pour 2023 », communiqué du 22/02/2024, consulté le 25/11/2026. [Lien](https://www.ecb.europa.eu/press/pr/date/2024/html/ecb.pr240222~2e8045adc3.fr.html)
 - Eurostat, « Annual inflation up to 3.8% in the euro area », communiqué du 16/10/2026 (en anglais). [Lien](https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-16102026-ap)
+- Federal Reserve History, T. Sablik, « Recession of 1981–82 » (en anglais), consulté le 25/11/2026. [Lien](https://www.federalreservehistory.org/essays/recession-of-1981-82)
+- Federal Reserve History, J. Sims et J. Romero, « Latin American Debt Crisis of the 1980s » (en anglais), consulté le 25/11/2026. [Lien](https://www.federalreservehistory.org/essays/latin-american-debt-crisis)
 - Insee, A. Bourgeois et R. Lafrogne-Joussier, « La flambée des prix de l'énergie : un effet sur l'inflation réduit de moitié par le "bouclier tarifaire" », *Insee Analyses* n° 75, 01/09/2022. [Lien](https://www.insee.fr/fr/statistiques/6524161)
 - Insee, « En septembre 2026, les prix à la consommation augmentent de 3,1 % sur un an », *Informations rapides* n° 247, 15/10/2026. [Lien](https://www.insee.fr/fr/statistiques/9080209)
 - Insee, « Énergie et matières premières », *Note de conjoncture*, 24/03/2026. [Lien](https://www.insee.fr/fr/statistiques/fichier/8907455/ndc-mars-2026-energie-mat-prem.pdf)
+- Insee, « Construction : forte diminution de la construction de logements en 2023 », *Insee Conjoncture Occitanie* n° 42, 13/06/2024, consulté le 25/11/2026. [Lien](https://www.insee.fr/fr/statistiques/7936031)
+- Sénat, commission des finances, A. de Montgolfier, note de présentation de la mission « Engagements financiers de l'État » (projet de loi de finances pour 2024), examinée le 08/11/2023, consultée le 25/11/2026. [Lien](https://www.senat.fr/fileadmin/Commissions/Finances/2023-2024/Notes_de_presentation/NP_PLF2024_EFE.pdf)
 - Service-public.fr, « Livret A », page vérifiée le 01/08/2026. [Lien](https://www.service-public.fr/particuliers/vosdroits/F2365)
+- Service-public.fr, « Ce qui change en février 2023 », 20/02/2023, consulté le 25/11/2026. [Lien](https://www.service-public.gouv.fr/particuliers/actualites/A16331)
 
 **Autres sources citées**
 

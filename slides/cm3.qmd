@@ -846,30 +846,20 @@ Depuis le 15/06/2026, Wegovy et Mounjaro sont remboursés à 65 % aux adultes do
 2 h 15 – 2 h 21. Wegovy : même molécule qu'Ozempic ; Mounjaro : molécule voisine. Critères complets : après échec d'une prise en charge nutritionnelle. Les deux arrêtés du 10/06/2026 (JO du 12/06/2026) abrogent, avant leur entrée en vigueur, ceux publiés au JO du 28/05/2026, avec la même date d'effet. Première ordonnance remboursée réservée à des médecins spécialisés de l'obésité exerçant en CSO, en CHU ou en structure de soins médicaux et de réadaptation (SMR) spécialisée, ou liés à un CSO ; le généraliste peut seulement renouveler. Population : 1 à 2,1 millions de patients selon la HAS (18/12/2025), environ un million selon la ministre chargée de la Santé (Vidal, 28/05/2026). Offre : ni rupture ni tension signalée au 22/10/2026 (BDPM). Laisser deux minutes de réflexion avant chaque clic. Transition : qui gagne et qui perd à la pénurie d'Ozempic ?
 :::
 
-## Effets de répartition (1/3) : par état de santé et par revenu
+## Effets de répartition (1/3) : santé, revenu, territoire, génération
 
 ::: {.incremental}
-- **Par état de santé** : avec la règle de l'ANSM, les patients déjà traités gardent leur traitement. Perdent : les **nouveaux** patients sans maladie des artères, orientés vers une autre classe d'antidiabétiques, et les demandes hors indication.
-- **Par revenu** : à 275 € la boîte payés par le patient, un patient modeste renonce avant un patient aisé, à besoin égal. Prix administré et critère médical rendent l'accès indépendant du revenu pour les ayants droit.
+- **Par état de santé** : avec la règle de l'ANSM, les patients déjà traités gardent leur traitement. Perdent : les **nouveaux** patients sans maladie des artères et les demandes hors indication.
+- **Par revenu** : à 275 € la boîte payés par le patient, un patient modeste renonce avant un patient aisé. Prix administré et critère médical rendent l'accès indépendant du revenu pour les ayants droit.
+- **Par territoire** : écarts entre pharmacies non chiffrés ; Chartres et Fegersheim gagnent des investissements.
+- **Par génération** : non chiffré ; par déduction, le critère protège les patients malades depuis plus longtemps.
 :::
 
 ::: {.notes}
-2 h 21 – 2 h 24. Une file d'attente aurait interrompu des traitements en cours (exemple 2). Le reste à charge dépend toutefois de la complémentaire santé et des exonérations de chacun. Question : qui, dans l'amphi, a une complémentaire santé ? Transition : territoire et génération.
+2 h 21 – 2 h 24. Les nouveaux patients sans maladie des artères sont orientés vers une autre classe d'antidiabétiques. Une file d'attente aurait interrompu des traitements en cours (exemple 2). Revenu : à besoin égal ; le reste à charge dépend toutefois de la complémentaire santé et des exonérations de chacun. Question : qui, dans l'amphi, a une complémentaire santé ? Territoire : le contingentement répartit les boîtes entre pharmacies ; un patient peut trouver son traitement dans une officine et pas dans une autre. Les investissements à Chartres et à Fegersheim augmentent l'offre et l'activité de ces territoires. Génération : insister sur la prudence, « aucune source ouverte pour cette séance ne chiffre l'effet par âge » ; la déduction est non chiffrée. Transition : le vendeur et l'Assurance maladie.
 :::
 
-## Effets de répartition (2/3) : par territoire et par génération
-
-::: {.incremental}
-- **Par territoire** : le contingentement répartit les boîtes entre pharmacies ; un patient peut trouver son traitement dans une officine et pas dans une autre. Aucune source ouverte pour cette séance ne chiffre ces écarts.
-- Les investissements à Chartres et à Fegersheim augmentent l'offre et l'activité de ces territoires.
-- **Par génération** : effet non chiffré. Par déduction, le critère protège les patients installés depuis plus longtemps dans la maladie, au détriment des nouveaux.
-:::
-
-::: {.notes}
-2 h 24 – 2 h 26. Insister sur la prudence : « aucune source ouverte pour cette séance ne chiffre l'effet par âge » ; la déduction est non chiffrée. Transition : le vendeur et l'Assurance maladie.
-:::
-
-## Effets de répartition (3/3) : le vendeur privé de la rente de pénurie
+## Effets de répartition (2/3) : le vendeur privé de la rente de pénurie
 
 :::: {.columns}
 ::: {.column width="60%"}
@@ -893,7 +883,27 @@ graphe_rigidite(base_size = 24, etape = 2)
 ::::
 
 ::: {.notes}
-2 h 26 – 2 h 29. Acheteurs : patients servis, Assurance maladie et complémentaires. L'Assurance maladie rembourse un pourcentage du prix : un prix fixe contient sa dépense par boîte. En contrepartie, il faut organiser le rationnement, avec l'ANSM et les médecins. Transition : faut-il payer les médicaments plus cher ?
+2 h 24 – 2 h 26. Acheteurs : patients servis, Assurance maladie et complémentaires. L'Assurance maladie rembourse un pourcentage du prix : un prix fixe contient sa dépense par boîte. En contrepartie, il faut organiser le rationnement, avec l'ANSM et les médecins. Transition : au-delà des patients, quels agents et quels secteurs gagnent ou perdent ?
+:::
+
+## Effets de répartition (3/3) : par agent et par secteur {.smaller}
+
+| Agent ou secteur | Gagne ou perd |
+|---|---|
+| Nouveaux patients sans maladie des artères | Perd : orientés vers un autre antidiabétique |
+| Novo Nordisk | Ambigu : ventes d'Ozempic +60 % en 2023, pas de rente en France |
+| Économie danoise | Gagne : l'industrie pharmaceutique apporte 1,2 point des 2,5 % de croissance de 2023 |
+| Préparateurs de copies aux États-Unis | Gagne tant que dure la pénurie |
+| Assurance maladie | Ambigu : dépense contenue, rationnement à gérer |
+
+: Sources : [Novo Nordisk, 31/01/2024](https://www.sec.gov/Archives/edgar/data/353278/000162828024002639/caq42023.htm) ; [Danmarks Statistik, 28/06/2024](https://www.dst.dk/da/Statistik/nyheder-analyser-publ/nyt/NytHtml?cid=47502).
+
+. . .
+
+**Levier** : hausse ciblée du prix. Amoxicilline : +10 % le 1^er^ octobre 2023, prix initial rétabli le 1^er^ mai 2024 ([*Le Quotidien du pharmacien*, 30/04/2024](https://www.lequotidiendupharmacien.fr/medicament-parapharmacie/medicament/baisse-du-prix-de-lamoxicilline-cest-officiel)).
+
+::: {.notes}
+2 h 26 – 2 h 29. Tableau de la page, réduit. Novo Nordisk vend davantage dans le monde (ventes d'Ozempic en hausse de 60 % en 2023, en couronnes), mais le prix fixé le prive en France de la rente de pénurie. Danemark : 1,2 point des 2,5 % de croissance de 2023 viennent de l'industrie pharmaceutique (Danmarks Statistik). Aux États-Unis aussi, pénurie de 2022 au 21/02/2025 : des pharmacies peuvent alors vendre des copies, droit que la fin de la pénurie leur retire (FDA). Levier : hausse ciblée du prix, stocks de sécurité obligatoires (deux mois depuis le 1er septembre 2021 pour les médicaments d'intérêt thérapeutique majeur), nouvelles usines. Le gain d'une hausse revient à quelques laboratoires, son coût se dilue entre des millions d'assurés. Question : qui, dans ce tableau, a intérêt à réclamer une hausse du prix, et qui la paierait ? Transition : faut-il payer les médicaments plus cher ?
 :::
 
 ## Controverse (1/2) : payer les médicaments plus cher contre les pénuries

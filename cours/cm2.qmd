@@ -309,6 +309,29 @@ La @fig-fumeurs-sexe montre tout le chemin. La part des hommes qui fument baisse
 
 ![Linéaire de tabac d'un kiosque Relay à Paris, 2026. Lecture : le buraliste vend un très grand nombre de références (4 999 au catalogue des douanes en 2026) dont les prix sont homologués par les douanes ; il touche une remise proportionnelle au prix (environ 1,39 € sur un paquet à 13,50 €, @exm-paquet), alors que la taxe, elle, part à l'État. Photo : Jacques Jeorges Anton, CC0, Wikimedia Commons.](img/cm2/paquets-neutres-paris-2026.jpg){#fig-lineaire width=60% fig-alt="Photographie du rayon tabac d'un kiosque Relay à Paris : sous des enseignes rouges Tabac et E-cigarettes, des rangées de paquets de cigarettes neutres et de tabac à rouler, et un comptoir en bois au premier plan."}
 
+### La hausse de la taxe profite à l'État et aux substituts, et pèse sur les fumeurs et les buralistes
+
+Le @tbl-gagnants-perdants-cm2 suit les agents et les secteurs, et non plus les ménages : chaque ligne renvoie à un mécanisme de la séance (incidence, substitution, fuites).
+
+| Agent ou secteur | Gagne ou perd | Par quel mécanisme |
+|---|---|---|
+| Fumeurs qui continuent | Perd | Côté le moins élastique du marché, ils supportent l'essentiel de la taxe (@exm-incidence) ; perte de pouvoir d'achat, plus lourde pour les modestes |
+| Fumeurs qui arrêtent, jeunes, non-fumeurs | Gagne | Meilleure santé, moins de tabagisme passif |
+| État | Gagne, puis l'avantage s'effrite | Demande peu élastique, donc bonne assiette (@exm-paquet) ; la recette recule en euros constants depuis 2020 (@fig-recettes) |
+| Assurance maladie | Gagne, à long terme | Moins de malades à soigner. En 2019, les soins liés au tabac coûtaient 16,5 Md€, plus que les 13 Md€ de taxes sur le tabac ([Kopp, OFDT, 2023](https://en.ofdt.fr/sites/ofdt/files/2023-08/field_media_document-3235-doc_num--explnum_id-34082-.pdf)) |
+| Fabricants de cigarettes | Perd | Ventes en baisse ; ils gardent une petite part d'un prix qu'ils fixent eux-mêmes (@exm-paquet) |
+| Buralistes | Ambigu ; perd près des frontières | Leur remise suit le prix, mais ils vendent moins et leur nombre baisse ; les ventes frontalières reculent le plus (@fig-ventes-frontaliers) |
+| Vendeurs étrangers, contrebande | Gagne | Écart de prix aux frontières (@fig-prix-europe) : une partie des achats sort du réseau |
+| Aide à l'arrêt, cigarette électronique | Gagne | Substituts du tabac. Ventes de substituts nicotiniques en pharmacie : +7 % en 2025, hausse que l'OFDT relie aussi à leur remboursement ; vapotage en forte croissance ([Douchet, OFDT, 2026, p. 1 et 16](https://www.ofdt.fr/sites/ofdt/files/2026-05/note-bilan-tabac-2026.pdf)) |
+
+: Qui gagne et qui perd à une hausse de la taxe sur le tabac, par agent et par secteur. Lecture : la perte se concentre sur ceux qui ont peu de solution de rechange (fumeurs dépendants, buralistes près des frontières) ; le gain va aux finances publiques et à ceux qui offrent une solution de rechange, légale ou non. Source : synthèse de cette section ([Hill, 2026](https://www.gustaveroussy.fr/sites/default/files/impact_prix_consommation_tabac_2026.pdf) ; [Douchet, OFDT, 2026](https://www.ofdt.fr/publication/2026/tabagisme-et-arret-du-tabac-en-2025-2681) ; [Kopp, OFDT, 2023](https://en.ofdt.fr/sites/ofdt/files/2023-08/field_media_document-3235-doc_num--explnum_id-34082-.pdf)). {#tbl-gagnants-perdants-cm2}
+
+**Le levier politique.** L'État choisit le niveau de la taxe, mais aussi qui en porte la perte. Les pertes sont concentrées sur des commerçants organisés en confédération, qui ont donc intérêt à négocier des compensations ; les gains de santé sont diffus, sur des millions de personnes et des décennies. Contre les fuites, le levier est européen : rapprocher les accises des voisins réduit l'avantage d'acheter à l'étranger, comme le montrent les hausses belges et luxembourgeoises de 2025 (@fig-ventes-frontaliers).
+
+**Le protocole avec les buralistes (2018, puis 2023).** Le 2 février 2018, alors que la fiscalité du tabac doit augmenter chaque année jusqu'en 2020, l'État signe avec la Confédération des buralistes un protocole pour 2018-2021. Il crée un fonds de transformation d'environ 20 millions d'euros par an, pour faire du buraliste un « commerçant de proximité », et une « remise transitoire » en cas de forte baisse du chiffre d'affaires ([*JO* Assemblée nationale, 31/07/2018](https://www.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE7669)). Le protocole du 19 janvier 2023 ([douane](https://www.douane.gouv.fr/en/node/18549)) prolonge l'aide à la transformation jusqu'à fin 2027, plafonnée à 33 000 € par bureau ([douane, 24/11/2026](https://www.douane.gouv.fr/fiche/aide-la-transformation-des-debits-de-tabac)).
+
+**La refonte de la directive européenne (2025).** Le 16 juillet 2025, la [Commission européenne](https://taxation-customs.ec.europa.eu/taxation/excise-duties/excise-duties-tobacco/revision-tobacco-taxation-directive-proposal_en) propose de refondre la directive de 2011 sur les accises du tabac : nouveaux taux minimaux, accise étendue au tabac chauffé, aux liquides de vapotage et aux sachets de nicotine. Objectif premier, selon le Sénat : « réduire les distorsions de concurrence dues aux écarts de taxation entre produits ou entre États membres » ([Sénat, COM(2025) 580](https://www.senat.fr/ue/pac/EUR000011297.html)). Sont visés deux gagnants du tableau : vendeurs étrangers et substituts moins taxés. Le Conseil doit l'adopter à l'unanimité.
+
 ## La controverse
 
 ### Faut-il continuer à augmenter le prix du tabac ?

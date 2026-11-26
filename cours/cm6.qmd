@@ -310,6 +310,29 @@ graphe_findex_genre()
 ```
 :::
 
+### Les banques gagnent à prêter, mais leurs pertes tombent d'abord sur leurs actionnaires et leurs créanciers
+
+Le @tbl-gagnants-perdants-cm6 résume qui gagne et qui perd à la création monétaire, puis quand une banque tombe.
+
+| Agent ou secteur | Gagne ou perd | Par quel mécanisme |
+|---|---|---|
+| Banques | Gagne | Écart entre le taux de leurs prêts et le coût de leurs ressources, contre le risque de non-remboursement |
+| Emprunteurs qui obtiennent un crédit | Gagne | Le prêt crée un dépôt : ils dépensent tout de suite, sans avoir épargné (@exm-bilan) |
+| Petits déposants (moins de 100 000 € par banque) | Ne perd pas : couverts en entier | La garantie leur ôte toute raison de fuir (@exm-panique) |
+| Gros déposants : entreprises, start-up, fonds | Perd, sauf sauvetage | Non couverts au-delà du plafond, ils fuient les premiers (@fig-svb) |
+| Actionnaires et créanciers de la banque | Perd | Absorbent les pertes en premier en cas de faillite |
+| Autres banques | Perd | Financent par leurs contributions la garantie des dépôts et les sauvetages |
+| Opérateurs de mobile money | Gagne | Clients nouveaux là où les banques sont rares ; l'historique des comptes sert à vendre du crédit |
+| Usagers modestes du mobile money | Ambigu | Accès au paiement et à de petits prêts, mais crédit cher et taxe sur les transactions au Sénégal |
+
+: Gagnants et perdants de la création monétaire et des faillites bancaires. Lecture : quand une banque tombe, les petits déposants sont couverts par la garantie ; les pertes vont d'abord aux actionnaires et aux créanciers, puis aux gros déposants, sauf si l'État ou les autres banques paient à leur place. Source : synthèse de cette section ([Réserve fédérale, Trésor et FDIC, 12/03/2023](https://www.federalreserve.gov/newsevents/pressreleases/monetary20230312b.htm) ; [Banque de France, 28/10/2024](https://www.banque-france.fr/fr/publications-et-statistiques/publications/la-resolution-des-crises-bancaires-quel-bilan-en-europe-et-ailleurs) ; [GSMA, 2026](https://www.gsma.com/sotir/wp-content/plugins/plugin_gsma_sotir/reports/The-State-of-the-Industry-Report-2026_English.pdf)). {#tbl-gagnants-perdants-cm6}
+
+**Le levier politique.** Quand une banque tombe, il faut décider qui paie la part des dépôts que la garantie ne couvre pas. La Banque de France distingue trois payeurs : les actionnaires, puis les créanciers de la banque (c'est le **renflouement interne**, *bail-in*), un fonds de résolution alimenté par les autres banques, et l'État en dernier recours (le **renflouement** public, *bail-out*) ([Banque de France, 28/10/2024](https://www.banque-france.fr/fr/publications-et-statistiques/publications/la-resolution-des-crises-bancaires-quel-bilan-en-europe-et-ailleurs)). Les gros déposants, qui ont beaucoup à perdre, réclament d'être protégés : chez SVB, le vendredi 10 mars 2023, des investisseurs de la tech demandent publiquement une intervention de l'État ; l'un d'eux écrit : « Annoncez que tous les déposants seront en sécurité » ([*Fortune*, 13/03/2023](https://fortune.com/2023/03/13/tech-libertarianssilicon-valley-bank-collapse-federal-intervention/), notre traduction). Le coût d'un sauvetage, lui, se répartit entre de nombreuses banques.
+
+**SVB et Signature Bank, 2023 : un sauvetage payé par les autres banques.** Les actionnaires et certains créanciers ne sont pas protégés ; les pertes du fonds de garantie, nées de la protection de tous les déposants, sont couvertes par une contribution spéciale des banques ([Réserve fédérale, Trésor et FDIC, 12/03/2023](https://www.federalreserve.gov/newsevents/pressreleases/monetary20230312b.htm)). En novembre 2023, l'assureur public des dépôts (FDIC) estime à 16,3 milliards de dollars le coût de la protection des déposants non garantis ; 114 groupes bancaires paient, aucun de moins de 5 milliards de dollars d'actifs ([FDIC, 16/11/2023](https://www.fdic.gov/news/fact-sheets/special-assessment-final-rule-11-07-23.html)).
+
+**Chypre, 2013 : un renflouement interne payé par les gros déposants.** Le 28 avril 2013, Bank of Cyprus convertit en actions de la banque 37,5 % de la part des dépôts qui dépasse 100 000 €, en bloque 22,5 % de plus en vue d'une conversion possible, et 30 % temporairement. Seuls les clients qui ont plus de 100 000 € sont touchés ([Bank of Cyprus, consulté le 25/11/2026](https://www.bankofcyprus.com/en-gb/group/news-archive/Conversion)).
+
 ## La controverse
 
 ### La banque crée-t-elle de l'argent « à partir de rien » ?

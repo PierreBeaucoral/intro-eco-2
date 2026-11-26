@@ -720,7 +720,7 @@ graphe_menages_exposes(base_size = 24)
 [Source : [Insee Première n° 2125, 08/09/2026](https://www.insee.fr/fr/statistiques/9037833), tableau complémentaire 3.]{.wp-source}
 
 ::: {.notes}
-2 h 17 – 2 h 22. Point gris : prix de 2021 ; point rouge : 2,0 € et 2,2 € le litre, niveaux que l'Insee présente comme ceux du printemps 2026. Simulation à revenus et kilomètres de 2021 inchangés, litre à 2,0 € (essence) et 2,2 € (gazole). La part double environ partout ; c'est le niveau qui est près de deux fois plus haut à la campagne. Les ruraux ne sont pas moins sensibles au prix, ils consomment plus de litres. Génération : aucune source consultée ne chiffre l'effet par âge. Par usage (diapo suivante) : e = −0,32 pour le quart qui consomme le plus, −1,06 pour le quart qui consomme le moins (Insee Analyses n° 86). Question : qui, dans l'amphi, ne peut pas se passer de sa voiture ? Puis : pourquoi les ruraux sont-ils plus exposés, s'ils ne sont pas moins sensibles au prix ? (Ils consomment plus de litres.) Transition : qui réagit le moins au prix ?
+2 h 17 – 2 h 20. Point gris : prix de 2021 ; point rouge : 2,0 € et 2,2 € le litre, niveaux que l'Insee présente comme ceux du printemps 2026. Simulation à revenus et kilomètres de 2021 inchangés, litre à 2,0 € (essence) et 2,2 € (gazole). La part double environ partout ; c'est le niveau qui est près de deux fois plus haut à la campagne. Les ruraux ne sont pas moins sensibles au prix, ils consomment plus de litres. Génération : aucune source consultée ne chiffre l'effet par âge. Par usage (diapo suivante) : e = −0,32 pour le quart qui consomme le plus, −1,06 pour le quart qui consomme le moins (Insee Analyses n° 86). Question : qui, dans l'amphi, ne peut pas se passer de sa voiture ? Puis : pourquoi les ruraux sont-ils plus exposés, s'ils ne sont pas moins sensibles au prix ? (Ils consomment plus de litres.) Transition : qui réagit le moins au prix ?
 :::
 
 ## Élasticité selon l'usage : les gros rouleurs réagissent trois fois moins
@@ -749,7 +749,27 @@ graphe_elasticite_usage(base_size = 24)
 [Source : [Insee Analyses n° 86, 06/07/2023](https://www.insee.fr/fr/statistiques/7645853), figure 3c ; paiements par carte, septembre 2021 à janvier 2023.]{.wp-source}
 
 ::: {.notes}
-2 h 22 – 2 h 25. Tirets : ensemble des consommateurs, −0,40, même méthode. L'intervalle de confiance est la marge d'incertitude de l'estimation : ne pas départager les quarts voisins. Données d'avant 2026. Question : pourquoi les gros rouleurs réduisent-ils si peu ? (Ils dépendent de la voiture, par exemple pour aller travailler.) Transition : faut-il alors bloquer les prix ?
+2 h 20 – 2 h 22. Tirets : ensemble des consommateurs, −0,40, même méthode. L'intervalle de confiance est la marge d'incertitude de l'estimation : ne pas départager les quarts voisins. Données d'avant 2026. Question : pourquoi les gros rouleurs réduisent-ils si peu ? (Ils dépendent de la voiture, par exemple pour aller travailler.) Transition : au-delà des ménages, quels secteurs gagnent ou perdent ?
+:::
+
+## Par secteur : les vendeurs de pétrole gagnent, les gros consommateurs perdent {.smaller}
+
+| Agent ou secteur | Gagne ou perd | Mécanisme |
+|---|---|---|
+| Producteurs hors du Golfe, raffineries | Gagne | Prix plus haut, coût inchangé |
+| Transport routier | Perd, puis répercute | Gazole professionnel +46 % en un an |
+| Agriculture, pêche, BTP | Perd | Gazole sans remplaçant à court terme |
+| Compagnies aériennes | Perd | Kérosène plus que doublé en trois semaines |
+| Voitures électriques | Gagne | Demande déplacée vers la droite |
+
+. . .
+
+- Septembre 2026 : aide au gazole non routier reconduite (15 c€/L agriculture, 20 c€/L BTP) ; pas pour le transport routier.
+
+[Sources : [ministère de la Transition écologique, 22/09/2026](https://www.ecologie.gouv.fr/presse/carburants-extension-dispositifs-soutien-letat-aux-professionnels-aux-francais-cout-450meur) ; [*Le Journal des Entreprises*, 29/09/2026](https://www.lejournaldesentreprises.com/article/la-fntr-reclame-une-baisse-temporaire-des-taxes-sur-le-carburant-professionnel-et-fixe-une-echeance-2147739).]{.wp-source}
+
+::: {.notes}
+2 h 22 – 2 h 25. Tableau complet dans la page (8 lignes, avec ménages et État). Gazole professionnel : +46 % d'août 2025 à août 2026, selon le Comité national routier. Le transport routier perd d'abord, puis répercute : le ministre de l'Économie invoque l'indexation gazole, prévue par la loi, qui permet de répercuter la hausse sur les donneurs d'ordre ; la FNTR réclame une baisse des taxes sur le carburant professionnel. Kérosène : son prix « a plus que doublé » en trois semaines, selon le PDG de United (Euronews, mi-mars 2026). Raffineries : le raffinage devient le goulot, l'écart entre gazole et brut s'ouvre. Voitures électriques : +48,9 % d'immatriculations dans l'UE en mars 2026 sur un an, avec l'aide des primes (ACEA). Levier politique : aider les perdants (payé par les contribuables) ou taxer les gains des vendeurs ; un secteur organisé se fait entendre, les contribuables, nombreux et dispersés, se mobilisent peu. Royaume-Uni, 26/05/2022 : taxe de 25 % sur les profits pétroliers et gaziers, en plus de 40 % (65 % au total), environ 5 milliards de livres attendus en douze mois. Question : pourquoi l'État aide-t-il les pêcheurs, mais plus les transporteurs ? (Les transporteurs peuvent répercuter la hausse sur leurs clients.) Transition : faut-il alors bloquer les prix ou aider les automobilistes ?
 :::
 
 ## [Analyse positive]{.positif} : remise générale et aide ciblée

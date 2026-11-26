@@ -808,28 +808,18 @@ graphe_chomage_groupes(base_size = 24) +
 
 ::: {.column width="40%"}
 - Rouge : 2013 ; bleu : 2025.
-- En 2013, le chômage monte le plus haut chez les jeunes.
+- Chez les 15-24 ans actifs : 26,1 % en 2009, **59,2 %** en 2013 ([Eurostat](https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table)).
 
 ::: {.fragment}
 
-- En 2025, il reste plus élevé chez les femmes, chez les moins diplômés et en Macédoine-Occidentale.
+- En 2025, chômage plus élevé chez les femmes, les moins diplômés et en Macédoine-Occidentale.
+- Risque de pauvreté ou d'exclusion : 28,1 % en 2008, **36,0 %** en 2014 ([Eurostat](https://ec.europa.eu/eurostat/databrowser/view/ilc_peps01/default/table)).
 :::
 :::
 ::::
 
 ::: {.notes}
-2 h 17 – 2 h 22. Source dans la légende du graphique : Eurostat (une_rt_a, lfsa_urgaed, lfst_r_lfu3rt). Plus le segment gris est long, plus le chômage du groupe a baissé depuis 2013 ; un point bleu loin à droite signale un groupe encore touché. Les taux par diplôme viennent d'un autre tableau, dont le total diffère un peu (27,5 % en 2013, au lieu de 27,8 %). Point de départ en 2008 : moins diplômés 7,5 %, supérieur 6,4 % ; Attique 6,7 %, Égée méridionale 8,4 %, Macédoine-Occidentale 12,5 %. Le chômage des femmes était déjà plus élevé avant la crise ; l'écart demeure (31,7 % contre 24,8 % en 2013 ; 11,2 % contre 7,0 % en 2025). Attique = Athènes ; Égée méridionale = îles touristiques ; Macédoine-Occidentale = nord-ouest. Toutes les régions plongent, inégalement. Question : quel groupe a connu la plus forte hausse, puis la plus forte décrue ? (Les 15-24 ans.) Quelle région reste la plus touchée en 2025 ? (Macédoine-Occidentale, 15,3 %.) Transition : détail par génération et par revenu.
-:::
-
-## Répartition par génération et par revenu : chômage des jeunes et pauvreté
-
-::: {.incremental}
-- **Par génération** : chez les 15-24 ans actifs, le chômage passe de 26,1 % en 2009 à **59,2 %** en 2013, puis 19,1 % en 2025 ([Eurostat](https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table)). De 2010 à 2017, le solde migratoire est « largement négatif » ([DG Trésor, 03/11/2025](https://www.tresor.economie.gouv.fr/PagesInternationales/Pages/67796625-12c8-45e7-8872-6b274f92ad24/files/8ccbdff5-3afc-4274-a508-f6991b0c4db4)) ; il redevient positif depuis 2022.
-- **Par revenu** : risque de pauvreté ou d'exclusion sociale de 28,1 % en 2008 à **36,0 %** en 2014 ([Eurostat](https://ec.europa.eu/eurostat/databrowser/view/ilc_peps01/default/table), définition « Europe 2020 »).
-:::
-
-::: {.notes}
-2 h 22 – 2 h 24. Beaucoup de jeunes partent, et la population vieillit (DG Trésor). Pauvreté : 27,5 % en 2025 selon une définition plus récente (ilc_peps01n), qui ne se compare pas directement. Dix ans après le référendum de juillet 2015, Le Temps (19/08/2025) note que l'économie « va mieux, mais une grande partie des habitants sont encore dans une situation difficile ». Question : pourquoi ne pas comparer 2014 et 2025 pour la pauvreté ? (Définitions différentes.) Transition : les départs, chiffrés.
+2 h 17 – 2 h 23. Source dans la légende du graphique : Eurostat (une_rt_a, lfsa_urgaed, lfst_r_lfu3rt). Plus le segment gris est long, plus le chômage du groupe a baissé depuis 2013 ; un point bleu loin à droite signale un groupe encore touché. Les taux par diplôme viennent d'un autre tableau, dont le total diffère un peu (27,5 % en 2013, au lieu de 27,8 %). Point de départ en 2008 : moins diplômés 7,5 %, supérieur 6,4 % ; Attique 6,7 %, Égée méridionale 8,4 %, Macédoine-Occidentale 12,5 %. Le chômage des femmes était déjà plus élevé avant la crise ; l'écart demeure (31,7 % contre 24,8 % en 2013 ; 11,2 % contre 7,0 % en 2025). Attique = Athènes ; Égée méridionale = îles touristiques ; Macédoine-Occidentale = nord-ouest. Toutes les régions plongent, inégalement. Question : quel groupe a connu la plus forte hausse, puis la plus forte décrue ? (Les 15-24 ans.) Quelle région reste la plus touchée en 2025 ? (Macédoine-Occidentale, 15,3 %.) Chômage des 15-24 ans : 19,1 % en 2025. Beaucoup de jeunes partent : de 2010 à 2017, le solde migratoire est « largement négatif », et la population vieillit (DG Trésor, 03/11/2025). Pauvreté : définition « Europe 2020 » (ilc_peps01) ; 27,5 % en 2025 selon une définition plus récente (ilc_peps01n), qui ne se compare pas directement. Dix ans après le référendum de juillet 2015, Le Temps (19/08/2025) note que l'économie « va mieux, mais une grande partie des habitants sont encore dans une situation difficile ». Question : pourquoi ne pas comparer 2014 et 2025 pour la pauvreté ? (Définitions différentes.) Transition : les départs, chiffrés.
 :::
 
 ## Solde migratoire : négatif de 2010 à 2017, au plus bas en 2013
@@ -858,7 +848,7 @@ graphe_soldes_demographiques(base_size = 24)
 [Source : Eurostat ([demo_gind](https://ec.europa.eu/eurostat/databrowser/view/demo_gind/default/table)), téléchargé le 22/10/2026 ; 2025 provisoire.]{.wp-source}
 
 ::: {.notes}
-2 h 24 – 2 h 27. Solde migratoire : arrivées moins départs ; solde naturel : naissances moins décès. Le solde migratoire est calculé par différence et absorbe les corrections des recensements de 2011 et 2021 : ne pas commenter 2021. La citation de la DG Trésor (« largement négatif » depuis 2010) vaut pour la crise, pas pour les années récentes. Question : quel lien faire avec le chômage des 15-24 ans, à 59,2 % en 2013 ? Transition : le coût social se voit aussi dans la rue.
+2 h 23 – 2 h 25. Solde migratoire : arrivées moins départs ; solde naturel : naissances moins décès. Le solde migratoire est calculé par différence et absorbe les corrections des recensements de 2011 et 2021 : ne pas commenter 2021. La citation de la DG Trésor (« largement négatif » depuis 2010) vaut pour la crise, pas pour les années récentes. Question : quel lien faire avec le chômage des 15-24 ans, à 59,2 % en 2013 ? Transition : le coût social se voit aussi dans la rue.
 :::
 
 ## Athènes, 21 juin 2015 : le coût politique et social de l'austérité
@@ -877,21 +867,30 @@ graphe_soldes_demographiques(base_size = 24)
 ::::
 
 ::: {.notes}
-2 h 27 – 2 h 28. Les mesures de l'austérité et la conditionnalité de l'aide ont un coût politique et social visible. Question : ce coût apparaît-il dans le ratio dette / PIB ? Transition : les créanciers aussi ont perdu, mais pas tous autant.
+2 h 25 – 2 h 26. Les mesures de l'austérité et la conditionnalité de l'aide ont un coût politique et social visible. Question : ce coût apparaît-il dans le ratio dette / PIB ? Transition : le bilan par agent, créanciers compris.
 :::
 
-## Les créanciers ont partagé la perte, inégalement
+## Par agent : fonctionnaires, retraités et jeunes perdent le plus {.smaller}
 
-::: {.incremental}
-- **Investisseurs privés, surtout des banques** : décote de 53,5 % sur leurs obligations grecques en 2012 ([MES](https://www.esm.europa.eu/assistance/greece)).
-- **Créanciers publics** (zone euro, fonds européens, FMI) : environ 289 Md€ prêtés, remboursés à des taux réduits et sur des durées allongées.
-- **Les Grecs** : hausses d'impôts, coupes, puis une reprise lente : +11 % de PIB réel de 2018 à 2024, moins de 2 % par an.
+| Agent | Effet | Mécanisme |
+|---|---|---|
+| Fonctionnaires, retraités | Perd | Primes supprimées ; hautes pensions −8 % (2010) |
+| Jeunes, moins diplômés | Perd le plus | Chômage record en 2013 |
+| Îles touristiques | Perd moins | Clients étrangers épargnés par les coupes (piste) |
+| Banques et caisses de retraite grecques | Perd | Décote de 53,5 % en 2012 |
+| Banques françaises et allemandes | Perte réduite | Titres échus remboursés en entier avant 2012 |
+| Créanciers publics (zone euro, FMI) | Ambigu | ≈ 289 Md€ prêtés ; taux réduits, durées allongées |
+
+: {tbl-colwidths="[34,18,48]"}
+
+::: {.fragment}
+- Deux premiers plans : **9,7 Md€** sur 215,9 Md€, moins de 5 %, au budget grec ([Rocholl et Stahmer, 2016](https://static.esmt.org/publications/whitepapers/WP-16-02.pdf)).
 :::
 
-[Sources : [MES, consulté le 21/10/2026](https://www.esm.europa.eu/assistance/greece) ; [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table), calculs du cours.]{.wp-source}
+[Sources : [Commission européenne, Occasional Paper n° 61, mai 2010](https://ec.europa.eu/economy_finance/publications/occasional_paper/2010/pdf/ocp61_en.pdf) ; [MES](https://www.esm.europa.eu/assistance/greece) ; [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/une_rt_a/default/table) ; [Reuters, 30/11/2012](https://www.theglobeandmail.com/amp/report-on-business/international-business/european-business/facing-impoverishment-elderly-greeks-rage-against-pension-calamity/article5864393/).]{.wp-source}
 
 ::: {.notes}
-2 h 28 – 2 h 30. Détail des 289 Md€ (MES, consulté le 21/10/2026) : 52,9 Md€ de prêts des pays de la zone euro, 141,8 Md€ du Fonds européen de stabilité financière, 32,1 Md€ du FMI, 61,9 Md€ du MES. Reprise : Eurostat, calculs du cours ; la DG Trésor avance 3,9 % par an en retirant 2020, mais pas le rebond de 2021 (03/11/2025). Question : qui, des trois, a le plus perdu ? Laisser répondre, sans trancher. Transition : fallait-il un ajustement aussi rapide ?
+2 h 26 – 2 h 30. La décote de 53,5 % touche en 2012 tous les investisseurs privés, surtout des banques (MES). Détail des 289 Md€ (MES, consulté le 21/10/2026) : 52,9 Md€ de prêts des pays de la zone euro, 141,8 Md€ du Fonds européen de stabilité financière, 32,1 Md€ du FMI, 61,9 Md€ du MES. Les Grecs supportent les hausses d'impôts et les coupes, puis une reprise lente : +11 % de PIB réel de 2018 à 2024, moins de 2 % par an (Eurostat, calculs du cours) ; la DG Trésor avance 3,9 % par an en retirant 2020, mais pas le rebond de 2021 (03/11/2025). Primes de Pâques, d'été et de Noël supprimées, remplacées par un forfait sous un plafond de revenu ; pensions supérieures à 1 400 € bruts par mois réduites de 8 % en moyenne. Hausse de la TVA et des taxes sur le carburant, le tabac et l'alcool. Caisses de retraite grecques : environ 10 Md€ perdus dans la décote, selon Reuters. Reste des 215,9 Md€ (net d'un remboursement de 10,9 Md€ en 2015) : 139,2 Md€ pour rembourser la dette échue et payer les intérêts, 37,3 Md€ pour recapitaliser les banques grecques, 29,7 Md€ pour la restructuration de 2012. Rembourser une dette échue, c'est éviter le défaut : le chiffre dit qui a été payé, pas que l'argent a été perdu pour la Grèce. Levier : composition (dépense ou TVA), calendrier de la décote, qui porte la restructuration. Exemple historique dans la page : Brüning, 1930-1932. Question : qui, des Grecs, des créanciers privés et des créanciers publics, a le plus perdu ? Laisser répondre, sans trancher. Question : pourquoi une décote tardive change-t-elle qui perd ? (Les titres échus avant elle sont remboursés en entier, avec des prêts publics.) Transition : fallait-il un ajustement aussi rapide ?
 :::
 
 ## [Analyse positive]{.positif} : il n'existait pas de scénario « sans austérité » simple

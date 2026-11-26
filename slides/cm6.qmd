@@ -807,7 +807,7 @@ graphe_depots_us(base_size = 24) + labs(caption = NULL)
 :::
 
 ::: {.notes}
-2 h 07 – 2 h 10. Les petits déposants étaient déjà protégés. Question : « Qui, dans l'amphi, a plus de 100 000 € sur un compte ? » Transition : qui profite de la création monétaire ?
+2 h 07 – 2 h 09. Les petits déposants étaient déjà protégés. Question : « Qui, dans l'amphi, a plus de 100 000 € sur un compte ? » Transition : qui profite de la création monétaire ?
 :::
 
 ## Création monétaire : un gain pour les banques et pour leurs emprunteurs
@@ -824,7 +824,27 @@ graphe_depots_us(base_size = 24) + labs(caption = NULL)
 - Les emprunteurs peuvent acheter tout de suite un logement, une machine ou un scooter, sans attendre d'avoir épargné.
 
 ::: {.notes}
-2 h 10 – 2 h 12. Revenir sur Léa : le scooter tout de suite, plutôt qu'après un été d'épargne. Question : « Pourquoi le gain de la banque n'est-il pas égal aux intérêts ? » Transition : ce privilège est-il juste ?
+2 h 09 – 2 h 10. Revenir sur Léa : le scooter tout de suite, plutôt qu'après un été d'épargne. Question : « Pourquoi le gain de la banque n'est-il pas égal aux intérêts ? » Transition : agent par agent, qui gagne et qui perd quand une banque tombe ?
+:::
+
+## Gagnants et perdants : actionnaires et créanciers paient d'abord les faillites
+
+| Agent ou secteur | Gagne ou perd | Mécanisme |
+|---|---|---|
+| Banques, emprunteurs | Gagne | Écart de taux ; achat sans épargne |
+| Petits déposants | Ne perd pas : couverts | Garantie jusqu'à 100 000 € |
+| Gros déposants | Perd, sauf sauvetage | Non couverts au-delà |
+| Actionnaires, créanciers | Perd | Absorbent les pertes en premier |
+| Autres banques | Perd | Financent les sauvetages |
+
+. . .
+
+- **SVB et Signature Bank, 2023** : coût estimé à **16,3 Md$**, payé par 114 groupes bancaires.
+
+[Sources : [Réserve fédérale, Trésor et FDIC, 12/03/2023](https://www.federalreserve.gov/newsevents/pressreleases/monetary20230312b.htm) ; [FDIC, 16/11/2023](https://www.fdic.gov/news/fact-sheets/special-assessment-final-rule-11-07-23.html).]{.wp-source}
+
+::: {.notes}
+2 h 10 – 2 h 12. Tableau complet dans la page (8 lignes, avec le mobile money). SVB et Signature Bank : tous les déposants protégés ; les actionnaires et certains créanciers ne le sont pas ; les pertes du fonds de garantie sont couvertes par une contribution spéciale des banques, aucune de moins de 5 milliards de dollars d'actifs. Levier politique : trois payeurs possibles (Banque de France, 28/10/2024) : les actionnaires puis les créanciers (renflouement interne, bail-in), un fonds de résolution alimenté par les autres banques, l'État en dernier recours (renflouement public, bail-out) ; le coût d'un sauvetage se répartit entre de nombreuses banques. Les gros déposants se font entendre : le 10 mars 2023, des investisseurs de la tech réclament publiquement une intervention de l'État (Fortune, 13/03/2023). Chypre, 28 avril 2013 : Bank of Cyprus convertit en actions 37,5 % de la part des dépôts au-delà de 100 000 € et en bloque 22,5 % de plus. Question : « Qui a payé pour les déposants non garantis de SVB : le contribuable, les autres banques ou les déposants eux-mêmes ? » (Les autres banques.) Transition : ce privilège des banques est-il juste ?
 :::
 
 ## Controverse : création monétaire bancaire et privilège des banques

@@ -318,6 +318,28 @@ La chaîne de causalité d'une ZFE résume pourquoi ses coûts et ses bénéfice
 
 En 2025, le **leasing social** propose 50 000 aides pour louer une voiture électrique à bas prix, jusqu'à 5 700 € pour les ménages très modestes. Au 30 décembre, environ 49 600 aides sont utilisées ; l'enveloppe de 350 millions d'euros est financée par les certificats d'économies d'énergie (CEE), et non par l'impôt ([*L'Info durable*, 30/12/2025](https://www.linfodurable.fr/voitures-electriques-quelques-heures-de-la-fin-2025-le-leasing-social-na-pas-fait-le-plein-53945), d'après le ministère de la Transition écologique). Les CEE sont une obligation imposée aux vendeurs d'énergie, carburants compris, qui peuvent en répercuter le coût sur leurs prix : l'aide risque donc d'être payée en partie par tous les consommateurs d'énergie, automobilistes compris (incidence). Pour ses bénéficiaires, c'est une **subvention**. Le parc verdit fortement même sans ZFE : une partie des aides risque donc de financer des achats qui auraient eu lieu de toute façon. C'est un **effet d'aubaine**. Les chiffres de l'Insee ne permettent pas de le mesurer : leur contrefactuel est « sans ZFE », pas « sans aide », et les intercommunalités témoins reçoivent elles aussi les aides nationales.
 
+### Une ZFE profite aux habitants de la zone et pèse sur les propriétaires de vieux véhicules
+
+Le @tbl-gagnants-perdants-cm5 dit qui gagne ou perd, et par quel mécanisme.
+
+| Agent ou secteur | Gagne ou perd | Par quel mécanisme |
+|---|---|---|
+| Habitants de la zone | Gagne | Moins d'émissions locales (étape 4 du @tbl-chaine-zfe) ; le partage du gain par revenu reste discuté |
+| Ménages modestes avec une voiture ancienne | Perd | Changer de voiture ou renoncer à entrer, alors qu'ils polluent peu au total (étape 7 de l'@exm-pigou) |
+| Artisans, livreurs, bâtiment (utilitaires) | Perd | Parc plus souvent visé : au 1^er^ janvier 2026, 33,0 % des utilitaires légers sont Crit'Air 3, 4, 5 ou non classés (16,6 % + 16,4 %, [SDES, 10/07/2026](https://www.statistiques.developpement-durable.gouv.fr/66-millions-de-vehicules-utilitaires-legers-en-circulation-au-1er-janvier-2026)), contre 24,3 % des voitures (@fig-parc-critair) |
+| Vendeurs de voitures récentes et électriques | Gagne | La ZFE accélère le passage aux Crit'Air 1 et électriques (@fig-parc-zfe) ; le leasing social subventionne la location d'électriques |
+| Transports en commun, vélo | Ambigu | Gain attendu si l'on renonce à la voiture, mais les trajets domicile-travail en voiture ne baissent pas deux ans après |
+| Territoires éloignés, sans restriction | Perd | Héritent d'une partie des vieilles voitures revendues d'occasion |
+| Consommateurs d'énergie, automobilistes compris | Perd, en partie | Le leasing social est financé par les CEE, dont les vendeurs d'énergie peuvent répercuter le coût sur leurs prix (incidence) |
+
+: Gagnants et perdants d'une ZFE, par agent et par secteur. Lecture : les habitants de la zone gagnent un air moins pollué ; les propriétaires de véhicules anciens, ménages modestes comme artisans, supportent le coût d'adaptation ; le gain des transports en commun n'apparaît pas dans les données. Source : synthèse de cette section ([Insee, Insee Analyses n° 124, 27/08/2026](https://www.insee.fr/fr/statistiques/9031856) ; [SDES, 10/07/2026](https://www.statistiques.developpement-durable.gouv.fr/66-millions-de-vehicules-utilitaires-legers-en-circulation-au-1er-janvier-2026) ; [*L'Info durable*, 30/12/2025](https://www.linfodurable.fr/voitures-electriques-quelques-heures-de-la-fin-2025-le-leasing-social-na-pas-fait-le-plein-53945)). {#tbl-gagnants-perdants-cm5}
+
+**Le levier politique.** L'instrument déplace la charge : la norme fait payer les propriétaires de vieux véhicules, la taxe tous les conducteurs, la subvention le contribuable ou, avec les CEE, les consommateurs d'énergie. Des **dérogations** atténuent la norme : en janvier 2025, le Pass ZFE autorisait toute vignette 24 jours par an à Paris, 52 à Lyon et à Montpellier ([Service Public, 21/01/2025](https://www.service-public.gouv.fr/particuliers/actualites/A17999)). Les pertes sont concentrées et visibles, les gains de santé diffus : les perdants s'organisent plus facilement. La CAPEB, qui représente les artisans du bâtiment, réclame « des dérogations pour les professionnels » ([26/06/2023](https://www.capeb.fr/actualites/la-capeb-se-mobilise-pour-des-zfe-adaptees-aux-professionnels)) ; l'Académie nationale de médecine juge le maintien des ZFE « pertinent, en termes de santé publique » ([28/11/2025](https://www.academie-medecine.fr/zones-a-faible-emission-zfe-ne-pas-oublier-limpact-sur-la-sante/)).
+
+**Londres étend sa zone à très faibles émissions (2023).** La ULEZ fait payer 12,50 £ par jour aux vieux véhicules ([Transport for London](https://tfl.gov.uk/modes/driving/ultra-low-emission-zone)) : un prix plutôt qu'une interdiction. Quatre arrondissements périphériques et le comté du Surrey attaquent son extension à presque tout le Grand Londres ; ils perdent en juillet 2023, et elle entre en vigueur le 29 août. La ville finance une prime à la casse de 110 millions de livres, ouverte aux familles qui touchent l'allocation pour enfant et aux petites entreprises ([Mairie de Londres, 28/07/2023](https://www.london.gov.uk/landmark-high-court-win-mayor-means-ulez-expansion-will-go-ahead)).
+
+**La hausse de la taxe carbone annulée (décembre 2018).** La composante carbone des taxes sur l'énergie, 44,6 € par tonne de CO₂ en 2018, devait atteindre 86,2 € en 2022 ([I4CE, octobre 2018](https://www.i4ce.org/wp-content/uploads/2022/07/0326-i4ce2924-PC56-ContribuClimatEnergieFrance_V5-1.pdf)). Le 5 décembre 2018, face aux « gilets jaunes », l'exécutif annule la hausse prévue pour 2019 ([Public Sénat, 05/12/2018](https://www.publicsenat.fr/actualites/politique/gilets-jaunes-l-executif-annule-les-hausses-de-taxe-pour-2019-136117)). Une taxe sur le carburant pèse d'abord sur ceux qui roulent loin (@fig-carburant) : changer d'instrument change les perdants, sans les faire disparaître.
+
 ## La controverse
 
 ### Faut-il garder les ZFE, et qui doit payer leur coût ?
@@ -381,8 +403,16 @@ France 24 · « Suppression des ZFE : une mesure jugée injuste mais vertueuse 
 - Insee, « L'impact des zones à faibles émissions sur le parc automobile en France », *Documents de travail* n° 2026-12, 27/08/2026 (version détaillée). [Lien](https://www.insee.fr/fr/statistiques/9039123)
 - Insee, E. Lenzi, K. Masson, V. Mora, « Les dépenses de carburant pèsent davantage sur le budget des ménages ruraux », *Insee Première* n° 2125, 08/09/2026. [Lien](https://www.insee.fr/fr/statistiques/9037833)
 - Conseil constitutionnel, décision n° 2026-903 DC du 21 mai 2026, *Loi de simplification de la vie économique*. [Lien](https://www.conseil-constitutionnel.fr/decision/2026/2026903DC.htm)
+- SDES, « 6,6 millions de véhicules utilitaires légers en circulation au 1er janvier 2026 », 10/07/2026. [Lien](https://www.statistiques.developpement-durable.gouv.fr/66-millions-de-vehicules-utilitaires-legers-en-circulation-au-1er-janvier-2026)
+- Académie nationale de médecine, « Zones à faible émission (ZFE) : ne pas oublier l'impact sur la santé », 28/11/2025. [Lien](https://www.academie-medecine.fr/zones-a-faible-emission-zfe-ne-pas-oublier-limpact-sur-la-sante/)
+- Mairie de Londres (*Mayor of London*), « Landmark High Court win for Mayor means ULEZ expansion will go ahead », 28/07/2023. [Lien](https://www.london.gov.uk/landmark-high-court-win-mayor-means-ulez-expansion-will-go-ahead)
+- Transport for London, « Ultra Low Emission Zone ». [Lien](https://tfl.gov.uk/modes/driving/ultra-low-emission-zone)
+- Service Public, « Zones à faibles émissions : des outils pour voir où vous pouvez circuler », 21/01/2025. [Lien](https://www.service-public.gouv.fr/particuliers/actualites/A17999)
 
 **Autres sources citées**
 
 - *The Journal of Law and Economics*, R. Coase, « The Problem of Social Cost », vol. 3, p. 1-44, 1960. [Lien](https://doi.org/10.1086/466560)
 - *The Review of Economic Studies*, M. Weitzman, « Prices vs. Quantities », vol. 41, n° 4, p. 477-491, 1974. [Lien](https://doi.org/10.2307/2296698)
+- I4CE, L. Rogissart, S. Postic, J. Grimault, « La composante carbone en France : fonctionnement, revenus et exonérations », *Point climat* n° 56, octobre 2018. [Lien](https://www.i4ce.org/wp-content/uploads/2022/07/0326-i4ce2924-PC56-ContribuClimatEnergieFrance_V5-1.pdf)
+- *Public Sénat*, « "Gilets jaunes" : l'exécutif annule les hausses de taxe pour 2019 », 05/12/2018. [Lien](https://www.publicsenat.fr/actualites/politique/gilets-jaunes-l-executif-annule-les-hausses-de-taxe-pour-2019-136117)
+- CAPEB, « La CAPEB se mobilise pour des ZFE adaptées aux professionnels », 26/06/2023. [Lien](https://www.capeb.fr/actualites/la-capeb-se-mobilise-pour-des-zfe-adaptees-aux-professionnels)

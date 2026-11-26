@@ -331,6 +331,29 @@ L'Union européenne fait payer à ses industriels un prix du carbone. Produire h
 
 Ce droit vise moins à protéger une industrie qu'à faire payer le même prix au carbone produit dans l'UE et au carbone importé. Ses perdants sont souvent loin : le Mozambique tire de l'aluminium environ un sixième de ses exportations totales (15,4 % en 2023, [ONU, base Comtrade](https://comtradeplus.un.org/)), et l'UE en achète presque tout ([Eurostat, Comext](https://ec.europa.eu/eurostat/comext/newxtweb/) ; consultés le 22/10/2026). Deux économistes de l'Agence française de développement proposent d'en exempter les pays les moins avancés et de les aider autrement ([Godin et Riccioppo Magacho, *The Conversation*, 10/01/2023](https://theconversation.com/un-ajustement-carbone-aux-frontieres-de-lue-nest-pas-sans-risque-pour-les-pays-les-plus-pauvres-197218)).
 
+### La protection concentre ses gains et disperse ses coûts
+
+Le @tbl-gagnants-perdants-cm9 rassemble, secteur par secteur, les gagnants et les perdants rencontrés dans cette section, avec deux cas de plus.
+
+| Agent ou secteur | Gagne ou perd | Par quel mécanisme |
+|:---|:---|:---|
+| Producteurs protégés (aciéries, usines de lave-linge aux États-Unis) | Gagne | Ils vendent plus, et plus cher, au prix Pw + t (aire a, @fig-tarif). |
+| Industries qui achètent de l'acier (automobile, machines) | Perd | Leur coût marginal monte (@tbl-chaine-acier). En 2018-2019, les industries américaines les plus exposées aux droits ont perdu des emplois par rapport aux autres : intrants plus chers et représailles ont pesé plus que la protection ([Flaaen et Pierce, 2019](https://www.federalreserve.gov/econres/feds/disentangling-the-effects-of-the-2018-2019-tariffs-on-a-globally-connected-us-manufacturing-sector.htm)). |
+| Consommateurs, surtout modestes | Perd | Ils paient le droit, et plus en part du revenu en bas de l'échelle (@fig-cout-droits-deciles). En 2018, le prix des lave-linge augmente de près de 12 % ; celui des sèche-linge, non taxés, autant ([Flaaen, Hortaçsu et Tintelnot, 2020](https://doi.org/10.1257/aer.20190611)). |
+| État | Gagne, de façon fragile | Il encaisse c ; les recettes quadruplent, puis les remboursements les amputent (@fig-recettes-douane). |
+| Agriculteurs exportateurs américains (soja) | Perd, compensé en partie | Les représailles de 2018 visent surtout l'agriculture ; une aide fédérale compense une partie de la perte (voir ci-dessous). |
+| Exportateurs européens | Perd | Leurs ventes aux États-Unis reculent (@fig-export-ue-usa), mais ils ne paient qu'une petite part du droit. |
+| Pays tiers non visés | Gagne souvent | Pendant la guerre commerciale sino-américaine, beaucoup de pays ont vendu davantage des produits visés par les droits américains et chinois dans le reste du monde ([Fajgelbaum et al., 2024](https://doi.org/10.1257/aeri.20230094)). |
+| Producteurs d'aluminium du Mozambique | Perd | Avec le MACF, le carbone de leurs ventes à l'UE devient payant (sous-section précédente). |
+
+: Gagnants et perdants d'un droit de douane, par secteur et par agent. Lecture : les gains vont à quelques producteurs et à l'État ; les pertes se dispersent entre des millions d'acheteurs, ou se concentrent sur les exportateurs visés par des représailles. La colonne du milieu donne le sens de l'effet, pas son ampleur. Source : synthèse de cette section ([Amiti et al., 2019](https://doi.org/10.1257/jep.33.4.187) ; [Fajgelbaum et al., 2020](https://doi.org/10.1093/qje/qjz036) ; [Yale Budget Lab, 24/08/2026](https://budgetlab.yale.edu/research/state-us-tariffs) ; sources des lignes ajoutées dans le tableau). {#tbl-gagnants-perdants-cm9 tbl-colwidths="[28,17,55]"}
+
+**Le levier politique.** Un droit de douane fait payer la protection aux acheteurs ; une aide publique la fait payer au contribuable. Les gains sont concentrés : quelques producteurs, dans quelques régions, gagnent beaucoup chacun et ont intérêt à s'organiser pour réclamer la protection. Les pertes sont dispersées : des millions de ménages perdent chacun une petite somme et se mobilisent rarement contre elle. Cette asymétrie aide à comprendre pourquoi un droit peut être adopté malgré la perte sèche (b + d). Quand les représailles frappent d'autres producteurs, l'État peut les aider : la charge passe alors des acheteurs au contribuable.
+
+**Le soja américain et les aides de 2018-2019.** Les partenaires des États-Unis répliquent à leurs droits de 2018. Le ministère américain de l'Agriculture verse alors 23 milliards de dollars aux exploitants, en 2018 et 2019, pour compenser les exportations perdues. La compensation reste inégale : en 2019, les producteurs de maïs reçoivent environ 3 Md\$ de plus que le dommage estimé par le ministère ; ceux de soja, de sorgho et de coton, moins que leur dommage ([Government Accountability Office, rapport GAO-22-468, 2021](https://www.gao.gov/products/gao-22-468)).
+
+**L'abrogation des *Corn Laws* (1846).** Au Royaume-Uni, ces lois taxaient le blé importé ; elles sont abrogées en 1846. Selon une estimation, l'abrogation laisse le bien-être du pays à peu près inchangé : le gain d'efficacité est compensé par une évolution défavorable des prix de ses échanges avec l'étranger. Mais elle redistribue : les propriétaires fonciers perdent 3 à 5 % de leur revenu ; les 90 % les moins riches gagnent, car ils consacrent une part plus grande de leur revenu à l'alimentation ([Irwin et Chepeliev, NBER, 2020](https://www.nber.org/papers/w28142)).
+
 ## La controverse
 
 ### Faut-il protéger ses producteurs ?
