@@ -1,8 +1,163 @@
 ---
 title: "L'analyse d'un texte ou d'un document"
-subtitle: "Lire, extraire, mobiliser le cours"
+subtitle: "Identifier, lire, relier au cours, discuter"
+# PDF (Typst) : même réglage que td/_metadata.yml, déclaré ici pour ne pas donner de PDF à l'index de la rubrique
+format:
+  html:
+    format-links:
+      - html
+      - format: typst
+        text: "Télécharger le PDF"
+        icon: file-pdf
+  typst:
+    template-partials: [../assets/typst/typst-template.typ, ../assets/typst/typst-show.typ]
+    filters: [../assets/typst/wp-typst.lua]
+    font-paths: [../assets/fonts]
 ---
 
-::: {.wp-avenir}
-La fiche méthode sera publiée avant le TD 1.
+Chaque TD part de documents : un tableau de chiffres, un graphique, un extrait d'article. Les questions vont toujours dans le même ordre : **comprendre** le document, **mobiliser le cours** pour l'expliquer, puis **argumenter**. Cette fiche donne la démarche, étape par étape.
+
+Un document ne parle pas tout seul. Il ne devient une réponse que lorsque vous l'avez situé, lu avec son unité, relié à un mécanisme du cours et discuté.
+
+## Identifier le document avant de le lire
+
+Avant de lire un chiffre, lisez le titre, la note et la ligne « Source ». Répondez au brouillon à cinq questions.
+
+| Question | Ce qu'il faut repérer | Pourquoi c'est utile |
+|:---|:---|:---|
+| **Quelle nature ?** | Tableau statistique, graphique, texte de presse, étude, communiqué, texte d'auteur | On ne lit pas un tableau comme un texte. |
+| **Qui parle ?** | Un institut statistique (Insee, Eurostat, OCDE), une banque centrale, des chercheurs, un journaliste, une entreprise, un responsable politique | Un communiqué d'entreprise ou une déclaration politique défend une position ; un institut statistique mesure. |
+| **Quand ?** | La date de publication **et** la période couverte par les chiffres | Un chiffre de 2023 publié en 2026 ne décrit pas 2026. |
+| **Quel champ ?** | Qui ou quoi est mesuré, où : la France ou l'Union européenne, les ménages ou les entreprises, une ville ou tout le pays | On ne généralise pas au-delà du champ. |
+| **Quelle unité ?** | €, milliards de dollars, %, points de %, tonnes par habitant ; euros courants ou corrigés de l'inflation | La moitié des erreurs de lecture vient de l'unité. |
+
+: Les cinq questions à poser à tout document. {#tbl-identifier}
+
+Dans les TD, beaucoup de textes sont « rédigés par l'enseignant d'après » plusieurs sources. La ligne « Source » dit alors d'où vient chaque chiffre : lisez-la jusqu'au bout.
+
+::: {#exm-unite}
+## L'unité change la lecture
+
+Selon l'OCDE, le financement climat fourni et mobilisé par les pays développés pour les pays en développement passe de 58,5 milliards de dollars en 2016 à 136,7 milliards en 2024 (CM 10, d'après [OCDE, 21/05/2026](https://www.oecd.org/en/publications/2026/05/climate-finance-provided-and-mobilised-by-developed-countries-in-2013-2024_532c847f/full-report/component-2.html)).
+
+La note précise : **dollars courants**, non corrigés de l'inflation. Une partie de la hausse vient donc seulement de la hausse des prix : le pouvoir d'achat de ce financement a moins augmenté que le montant affiché.
+:::
+
+## Lire un chiffre : la phrase de lecture
+
+Avant tout calcul, écrivez une **phrase de lecture**. Elle situe le chiffre en donnant la source, la date, le champ, la valeur et l'unité :
+
+> Selon [source], en [date], [champ], [valeur et unité].
+
+Par exemple, pour un graphique du CM 10 :
+
+> Selon le [Global Carbon Budget (2025)](https://ourworldindata.org/grapher/cumulative-co-emissions), de 1750 à 2024, les États-Unis ont produit 23,5 % des émissions mondiales de CO₂ fossile et industriel. Selon les [Nations unies et d'autres sources réunies par Our World in Data](https://ourworldindata.org/grapher/population), ils comptaient 4,2 % de la population mondiale en 2023.
+
+La phrase cite deux sources, parce que les deux chiffres viennent de deux producteurs différents : c'est la question « Qui parle ? ».
+
+Une phrase de lecture ne commente pas encore : elle dit exactement ce que mesure le chiffre. Elle évite la plupart des contresens.
+
+## Calculer : quatre outils de base
+
+Les calculs de base des TD se font à la main, avec quatre outils.
+
+| Outil | Formule | Exemple | Comment le dire |
+|:---|:---|:---|:---|
+| **Variation en %** | (arrivée − départ) ÷ départ × 100 | Un prix passe de 2,00 € à 2,50 € : 0,50 ÷ 2,00 × 100 = **+25 %** | « Le prix augmente de 25 % » |
+| **Coefficient multiplicateur** | arrivée ÷ départ | 2,50 ÷ 2,00 = **1,25** | « Le prix est multiplié par 1,25 » |
+| **Écart en points de %** | arrivée − départ, quand les deux valeurs sont **déjà** des % | Une part passe de 40 % à 50 % : **+10 points** | « La part gagne 10 points de pourcentage » |
+| **Rapport, part** | partie ÷ ensemble, ou une valeur ÷ une autre | 23,5 % ÷ 4,2 % ≈ **5,6** | « Leur part des émissions est 5,6 fois leur part de la population » |
+
+: Les quatre outils de calcul. Les calculs propres au cours (élasticité, taux d'intérêt réel, valeur actuelle) se font avec les formules des pages de cours. {#tbl-calculer}
+
+::: {.piege}
+- **Points ou pourcentage ?** Une part qui passe de 40 % à 50 % gagne **10 points**, mais elle augmente de **25 %** (10 ÷ 40). Les deux sont justes ; seul le mot change. Écrire « +10 % » est faux.
+- **Multiplié par 4, ce n'est pas +400 %.** Les émissions de CO₂ par habitant de la Chine passent de 2,2 tonnes en 1990 à 8,7 en 2024 (CM 10, d'après [Global Carbon Budget, 2025](https://ourworldindata.org/grapher/co-emissions-per-capita)) : elles sont multipliées par 4 environ (8,7 ÷ 2,2 ≈ 3,95), soit une hausse de (3,95 − 1) × 100 ≈ **+295 %**, et non +400 %. Hausse en % = (coefficient − 1) × 100.
+- **Une baisse se calcule sur la valeur de départ.** Aux États-Unis, sur la même période, les émissions par habitant passent de 20,3 à 14,2 tonnes : (14,2 − 20,3) ÷ 20,3 ≈ **−30 %**.
+- **Arrondissez à la fin**, et donnez toujours l'unité du résultat.
+:::
+
+## Lire un graphique ou un tableau
+
+1. **Les axes et les unités** : que mesure l'abscisse, que mesure l'ordonnée, et en quelle unité ? L'axe vertical part-il de zéro ? S'il ne part pas de zéro, les écarts paraissent plus grands qu'ils ne sont.
+2. **La tendance générale** : sur toute la période, cela monte, baisse ou stagne ? Donnez-la en une phrase, avec un calcul (variation en % ou coefficient multiplicateur).
+3. **Les ruptures** : à quelle date la tendance change-t-elle ? Que s'est-il passé à cette date ? C'est souvent là que le cours intervient.
+4. **Les comparaisons** : entre deux séries, deux pays, deux groupes. Comparez des valeurs de même unité et de même champ.
+
+Dans un tableau, commencez par une ligne et une colonne : la phrase de lecture d'une seule case vous dit comment lire toutes les autres.
+
+## Lire un texte : idée, arguments, preuves
+
+1. **Donnez un titre au texte** : une phrase qui résume son idée principale.
+2. **Repérez les arguments** : soulignez les phrases qui affirment et entourez les connecteurs (*donc*, *mais*, *car*, *en revanche*). Ils dessinent le raisonnement.
+3. **Relevez les chiffres** avec leur unité, et notez d'où ils viennent.
+4. **Triez les phrases en trois types.** Un **fait** se vérifie (« le prix du ticket de bus a baissé de 20 % »). Un **mécanisme** explique (« parce que la ville subventionne davantage le réseau »). Un **jugement** dit ce qui devrait être (« les transports en commun devraient être gratuits »). C'est la distinction entre [analyse positive]{.positif} et [analyse normative]{.normatif}.
+5. **Situez l'auteur** : un chercheur, un journaliste, une entreprise, un élu ? Il peut avoir raison, mais il parle depuis une position.
+
+### Décomposer un article
+
+Pour un article plus long, suivez quatre étapes :
+
+1. résumez **chaque paragraphe** en une phrase ;
+2. donnez à chaque paragraphe un **titre** de quelques mots ;
+3. regroupez les paragraphes en deux ou trois blocs : vous retrouvez le **plan de l'auteur** ;
+4. écrivez ce que l'article **apporte au cours** (une notion, un mécanisme, un chiffre) et ce qu'il **affirme sans le prouver**.
+
+Le plan d'un article suit le raisonnement de son auteur. Dans une dissertation, le plan suit votre problématique : on peut s'inspirer d'un article, jamais recopier son plan.
+
+## Relier le document au cours
+
+C'est l'étape « Mobiliser le cours » des TD. Pour chaque document, demandez-vous :
+
+- **Quel marché, quels agents ?** Qui achète, qui vend, qui décide ?
+- **Quelle courbe ?** Un changement du prix du bien lui-même est un **mouvement le long** de la courbe de demande. Un changement de tout le reste (revenu, prix d'un autre bien, anticipations, réglementation) **déplace** la courbe de demande. Côté offre, un changement des coûts de production (prix d'une matière première, taxe versée par les vendeurs, technique) **déplace** la courbe d'offre.
+- **Quel mécanisme ?** Écrivez-le en chaîne : cause → effet → effet.
+- **Quelle notion définie au cours ?** Utilisez son nom exact et sa définition.
+
+## Discuter : ce que le document ne prouve pas
+
+Un document montre toujours moins qu'il n'y paraît. Avant de conclure, vérifiez quatre points.
+
+::: {.methode}
+1. **Le champ** : le résultat vaut-il au-delà des personnes, du lieu et de la période mesurés ?
+2. **La comparabilité** : les chiffres comparés ont-ils la même unité, la même source, la même définition ? Des euros courants de 2010 et de 2025 ne se comparent pas directement.
+3. **La base de comparaison** : l'année de départ est-elle normale, ou exceptionnelle (une crise, une récession) ? Une variation calculée depuis une année exceptionnelle exagère ou masque l'évolution.
+4. **Corrélation ou causalité** : deux évolutions simultanées ne prouvent pas que l'une cause l'autre. Pour mesurer l'effet d'une mesure, il faut le **contrefactuel**, ce qui se serait passé sans elle (voir la [définition du CM 5](../cours/cm5.qmd#def-contrefactuel)).
+:::
+
+::: {#exm-bout-en-bout}
+## Un document fictif traité de bout en bout
+
+*Document.* Dans une ville, la part des trajets domicile-travail effectués en transports en commun passe de 40 % en 2022 à 50 % en 2024. En 2023, la ville a baissé le prix du ticket.
+
+1. **Identifier.** Un chiffre (fictif) sur une ville, de 2022 à 2024 ; l'unité est une **part** des trajets domicile-travail, en %.
+2. **Lire et calculer.** La part gagne **10 points de pourcentage**, soit une hausse de **25 %** par rapport à son niveau de départ (10 ÷ 40).
+3. **Relier au cours.** La baisse du prix du ticket est un **mouvement le long** de la courbe de demande de transports en commun : un trajet moins cher incite certains usagers à prendre le bus plutôt que la voiture.
+4. **Discuter.** Le document ne prouve pas que la baisse du prix explique toute la hausse. Une hausse du prix du carburant, qui renchérit la voiture, ou l'ouverture d'une nouvelle ligne aurait **déplacé** la demande de transports en commun vers la droite. Pour isoler l'effet du prix, il faudrait savoir comment les trajets auraient évolué sans la baisse : le contrefactuel, estimé par exemple avec des villes comparables qui n'ont pas changé leurs tarifs.
+:::
+
+## Répondre à la consigne
+
+Le verbe de la question dit ce qu'on attend.
+
+| Consigne | Ce qui est attendu |
+|:---|:---|
+| **Relevez**, **citez** | Reprendre l'information du document, avec son unité, sans l'expliquer. |
+| **Calculez** | Poser le calcul, donner le résultat arrondi avec son unité, puis le lire en une phrase. |
+| **Que signifie… ?** | Dire ce que mesure le chiffre ou la notion, en une ou deux phrases. |
+| **Expliquez** | Donner le mécanisme qui produit le fait : pourquoi c'est arrivé. |
+| **Comparez** | Mettre côte à côte : ressemblances et différences, chiffrées si possible. |
+| **Montrez**, **justifiez** | Prouver une affirmation donnée, avec un argument du cours et un chiffre du document. |
+| **Discutez** | Examiner ce qui est juste et ce qui ne l'est pas dans une affirmation, en séparant ce que l'analyse établit de ce qui relève d'un jugement, puis conclure. |
+
+: Les consignes des TD et ce qu'elles demandent. {#tbl-consignes}
+
+Une bonne réponse tient en trois éléments : **une affirmation** qui répond à la question, **une preuve** tirée du document (le chiffre, avec son unité et le numéro du document), **une explication** par le cours. Pour les questions qui demandent un paragraphe argumenté, voir la fiche [La dissertation économique](dissertation.qmd#paragraphe).
+
+::: {.retenir}
+- Identifiez d'abord le document : nature, auteur, date, champ, **unité**.
+- Écrivez une phrase de lecture avant tout calcul.
+- Ne confondez pas **points de pourcentage** et **pourcentage**, ni « multiplié par 4 » et « +400 % ».
+- Reliez chaque document à une courbe, un mécanisme ou une notion du cours.
+- Dites ce que le document ne prouve pas : champ, comparabilité, base de comparaison, corrélation ou causalité.
 :::

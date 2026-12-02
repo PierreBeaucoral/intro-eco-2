@@ -4,5 +4,7 @@ subtitle: "Les exercices du TD et du contrôle continu"
 toc: false
 ---
 
-- [La dissertation économique](dissertation.qmd)
-- [L'analyse d'un texte ou d'un document](analyse-document.qmd)
+Deux fiches, à lire avant le TD 1 et à garder sous la main tout le semestre.
+
+- [La dissertation économique](dissertation.qmd) : définir tous les termes du sujet, problématiser, construire le plan du cours (ce que dit l'outil, ce qu'il ne tranche pas) et rédiger un paragraphe argumenté. Un sujet est traité du début à la fin.
+- [L'analyse d'un texte ou d'un document](analyse-document.qmd) : identifier un document, le lire avec son unité, calculer une variation, le relier au cours et dire ce qu'il ne prouve pas.
