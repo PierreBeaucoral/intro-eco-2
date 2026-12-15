@@ -129,7 +129,27 @@ graphe_prix_pompe_long(base_size = 24)
 :::
 
 ::: {.notes}
-0 h 16 – 0 h 21. Rappel rapide, sans redéfinir. Question : « Que se passe-t-il au-dessous de P\* ? » Transition : Marshall a fait de ces trois idées une méthode.
+0 h 16 – 0 h 19. Rappel rapide, sans redéfinir. Question : « Que se passe-t-il au-dessous de P\* ? » Transition : avant Marshall, les classiques.
+:::
+
+## Smith (1776) et les classiques : prix naturel et prix de marché
+
+::: {.auteur}
+::: {.wp-portrait}
+![](../cours/img/portraits/adam-smith.jpg){fig-alt="Portrait gravé d'Adam Smith de profil, perruque poudrée, d'après le médaillon de James Tassie."}
+[1787 · médaillon de James Tassie, gravure du XIXe siècle, domaine public, Wikimedia Commons]{.wp-credit}
+:::
+
+**Adam Smith**, *La Richesse des nations* (1776), [livre I, chap. 7](https://www.gutenberg.org/files/3300/3300-h/3300-h.htm#chap09) · école classique. Le prix de marché monte au-dessus du prix naturel, fixé par les coûts, quand la quantité apportée manque : c'est Ormuz.
+:::
+
+. . .
+
+- **Classiques** : la valeur vient des coûts.
+- **Marginalistes** (1871-1874) : elle vient de l'utilité à la marge.
+
+::: {.notes}
+0 h 19 – 0 h 22. Prix naturel : ce qui couvre salaires, rente et profits. Prix de marché : le prix réellement payé, qui s'écarte du prix naturel quand la quantité apportée diffère de la demande effective. Transition : Marshall réunit les deux.
 :::
 
 ## Marshall (1890) : le prix, rencontre de l'offre et de la demande
@@ -148,7 +168,7 @@ graphe_prix_pompe_long(base_size = 24)
 Offre et demande sont les deux lames d'une paire de ciseaux : pour expliquer une hausse de prix, il faut dire **quelle courbe a bougé, et pourquoi**.
 
 ::: {.notes}
-0 h 21 – 0 h 26. Le prix monte si l'offre recule *ou* si la demande augmente. Question : dans le cas d'Ormuz, quelle courbe a bougé ? Transition : pour le savoir, il faut comprendre d'où vient la courbe d'offre.
+0 h 22 – 0 h 26. Le prix monte si l'offre recule *ou* si la demande augmente. Question : dans le cas d'Ormuz, quelle courbe a bougé ? Transition : pour le savoir, il faut comprendre d'où vient la courbe d'offre.
 :::
 
 ## Coût marginal : l'offre reflète le coût du dernier baril produit

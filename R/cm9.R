@@ -500,6 +500,67 @@ graphe_chine_emploi <- function(base_size = 16) {
 }
 
 # ---------------------------------------------------------------------------
+# 9 b. Graphique de données : trois mobilités, Monde, 1970-2024 (Banque mondiale, WDI) :
+#      commerce de biens et services (NE.TRD.GNFS.ZS, % du PIB), entrées nettes
+#      d'investissements directs étrangers (BX.KLT.DINV.WD.GD.ZS, % du PIB), stock de
+#      migrants internationaux (SM.POP.TOTL.ZS, % de la population ; une valeur tous les
+#      cinq ans, puis 2024). Trois panneaux superposés, échelles verticales propres,
+#      toutes à partir de 0 : les unités diffèrent, on lit les ordres de grandeur et les tendances.
+#      Fichier et provenance : data/cm9/mobilites_monde_1970_2024.csv (produit par
+#      data/cm9/telecharger_mobilites.R) et data/cm9/SOURCES.md
+# ---------------------------------------------------------------------------
+mobilites_cm9 <- utils::read.csv(here::here("data/cm9/mobilites_monde_1970_2024.csv"))
+mobilites_an_cm9 <- function(col, an) mobilites_cm9[[col]][match(an, mobilites_cm9$annee)]
+
+#' Commerce, IDE et migrants dans le monde, 1970-2024, en trois panneaux ;
+#' valeurs étiquetées : première et dernière années disponibles, et le pic des IDE (2007).
+#' @param base_size 16 (page) ou 24 (diapos)
+graphe_mobilites <- function(base_size = 16) {
+  diapo <- base_size > 16   # diapos : titres de panneaux et source plus courts
+  cols <- c("commerce_pct_pib", "ide_pct_pib", "migrants_pct_pop")
+  panneaux <- if (diapo) c("Biens : commerce (% du PIB)", "Capitaux : IDE (% du PIB)", "Travail : migrants (% de la pop.)") else
+    c("Biens : commerce, exportations + importations (% du PIB mondial)",
+      "Capitaux : entrées nettes d'IDE (% du PIB mondial)",
+      "Travail : stock de migrants (% de la population mondiale)")
+  en_facteur <- function(i) factor(panneaux[i], levels = panneaux)
+  d <- do.call(rbind, lapply(1:3, function(i) {
+    x <- mobilites_cm9[!is.na(mobilites_cm9[[cols[i]]]), ]
+    data.frame(annee = x$annee, v = x[[cols[i]]], panneau = en_facteur(i))
+  }))
+  # années étiquetées, décalage vertical (en unités du panneau) et alignement
+  pts <- data.frame(i = c(1, 1, 2, 2, 2, 3, 3),
+                    annee = c(1970, 2024, 1970, 2007, 2024, 1990, 2024),
+                    dy = c(-14, 19, 1.2, 1.0, 3.2, 1.3, 1.3),
+                    hj = c(0, 1, 0, 0.5, 1, 0, 1))
+  if (diapo) pts$dy <- c(0, 24, 2.0, 1.2, 3.8, 1.8, 1.8)   # diapos : panneaux plus bas, étiquettes plus écartées
+  pts$v <- mapply(mobilites_an_cm9, cols[pts$i], pts$annee)
+  pts$lab <- if (diapo) paste0(virgule_cm9(pts$v), " %") else paste0(pts$annee, " : ", virgule_cm9(pts$v), " %")
+  pts$panneau <- en_facteur(pts$i)
+  if (diapo) pts <- pts[-1, ]   # diapos : pas d'étiquette 1970 pour le commerce (la valeur est dans le texte)
+  bornes <- data.frame(annee = 1970, v = c(if (diapo) 20 else 0, if (diapo) 92 else 85, 0, 7.5, 0, 6), panneau = en_facteur(c(1, 1, 2, 2, 3, 3)))
+  ggplot(d, aes(annee, v, colour = panneau)) +
+    geom_blank(data = bornes) +
+    geom_line(linewidth = 1.1) +
+    geom_point(size = if (diapo) 2.4 else 1.8) +
+    geom_text(data = pts, aes(x = annee, y = v + dy, label = lab, hjust = hj),
+              family = police_cours, size = base_size / 3.6) +
+    scale_colour_manual(values = setNames(unname(couleurs_eco[c("demande", "offre", "alerte")]), panneaux)) +
+    scale_x_continuous(breaks = seq(1970, 2020, 10), expand = expansion(mult = c(0.02, 0.04))) +
+    scale_y_continuous(breaks = function(l) if (l[2] > 20) (if (diapo) c(20, 50) else seq(0, 60, 30)) else (if (diapo) c(0, 5) else seq(0, 6, 2))) +
+    facet_wrap(~panneau, ncol = 1, scales = "free_y") +
+    labs(x = NULL, y = NULL,
+         caption = if (diapo) NULL else   # diapos : la source est dans la ligne .wp-source
+           paste0("Source : Banque mondiale, World Development Indicators, agrégat Monde\n",
+                  "(séries NE.TRD.GNFS.ZS, BX.KLT.DINV.WD.GD.ZS et SM.POP.TOTL.ZS,\n",
+                  "consulté le 15/12/2026).")) +
+    theme_cours(base_size = base_size, donnees = TRUE) +
+    theme(legend.position = "none",
+          strip.text = element_text(family = police_cours, hjust = 0, size = rel(0.85)),
+          panel.spacing = grid::unit(1.2, "lines"),
+          plot.caption = element_text(margin = margin(t = 10)))
+}
+
+# ---------------------------------------------------------------------------
 # 10. Vérifications : chaque chiffre annoncé dans cours/cm9.qmd
 # ---------------------------------------------------------------------------
 # Exemple 1 : avantage comparatif
@@ -700,4 +761,16 @@ stopifnot(
   proche(round(ybl_d_cm9$usd_postsub[c(1, 10)], -1), c(490, 2100)),               # environ 490 et 2 100 $
   proche(c(tpc_pts_cm9("Lowest Quintile"), tpc_pts_cm9("Top Quintile")), c(0.8, 0.6)),   # TPC, points
   max(biens_q_cm9) < 60, max(ybl_d_cm9$pct_revenu_postsub) < 1.6                  # dans les axes
+)
+
+# Trois mobilités (section « Biens, capitaux, travail » de la page) : chiffres cités dans le texte et la légende
+stopifnot(
+  nrow(mobilites_cm9) == 55, min(mobilites_cm9$annee) == 1970, max(mobilites_cm9$annee) == 2024,
+  proche(round(mobilites_an_cm9("commerce_pct_pib", c(1970, 2024)), 1), c(25.8, 56.7)),
+  proche(round(mobilites_an_cm9("ide_pct_pib", c(1970, 2007, 2024)), 1), c(0.5, 5.3, 1.2)),
+  which.max(mobilites_cm9$ide_pct_pib) == match(2007, mobilites_cm9$annee),            # pic des IDE : 2007
+  proche(round(mobilites_an_cm9("migrants_pct_pop", c(1990, 2024)), 1), c(2.9, 3.7)),
+  sum(!is.na(mobilites_cm9$migrants_pct_pop)) == 8,                                    # 1990-2020 tous les 5 ans, puis 2024
+  max(mobilites_cm9$commerce_pct_pib) < 85, max(mobilites_cm9$ide_pct_pib) < 7.5,
+  max(mobilites_cm9$migrants_pct_pop, na.rm = TRUE) < 6                                # dans les axes
 )

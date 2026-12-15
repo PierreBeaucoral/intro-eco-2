@@ -135,3 +135,12 @@
 ## Utilisation
 
 `R/cm9.R` lit les dix fichiers (`recettes_cm9`, `commerce_cm9`, `prix_cm9`, `effectif_cm9`, `part_douane_cm9`, `export_cm9`, `chine_cm9`, `cex_cm9`, `ybl_cm9`, `tpc_cm9`), trace `graphe_recettes_douane()`, `graphe_prix_import()`, `graphe_droit_effectif()`, `graphe_part_douane()`, `graphe_export_ue_usa()`, `graphe_chine_emploi()`, `graphe_biens_revenu()` et `graphe_cout_droits_deciles()`, et vérifie par `stopifnot()` chaque chiffre cité dans `cours/cm9.qmd`. `data/cm9/preparer_revenu.R` reconstruit les trois derniers CSV à partir des fichiers bruts ; ni la page ni les diapos ne l'appellent.
+
+## `mobilites_monde_1970_2024.csv`
+
+- **Contenu** : trois séries annuelles du Monde (agrégat WLD), 1970-2024 (55 lignes) : `commerce_pct_pib` (exportations plus importations de biens et services, % du PIB, `NE.TRD.GNFS.ZS`), `ide_pct_pib` (investissements directs étrangers, entrées nettes, % du PIB, `BX.KLT.DINV.WD.GD.ZS`), `migrants_pct_pop` (stock de migrants internationaux, % de la population, `SM.POP.TOTL.ZS` ; huit valeurs seulement : 1990, 1995, 2000, 2005, 2010, 2015, 2020, 2024 ; cases vides ailleurs).
+- **Source** : Banque mondiale, World Development Indicators, API publique (mise à jour du 11/11/2026). Pages : https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS , https://data.worldbank.org/indicator/BX.KLT.DINV.WD.GD.ZS , https://data.worldbank.org/indicator/SM.POP.TOTL.ZS
+  - API : https://api.worldbank.org/v2/country/WLD/indicator/<code>?format=json&per_page=200
+- **Téléchargé le** : 15/12/2026 (SHA-256 du CSV : `181a8273c04910d70e0602af049c71233fdce1b6d857944c974e98818228ed01`). L'année 2025 est exclue : l'agrégat Monde n'y couvre qu'une partie des pays (le commerce y fait un bond artificiel, 68,5 % contre 56,7 % en 2024).
+- **Traitement** : fusion par année, coupure à 2024 et arrondi à trois décimales, par `data/cm9/telecharger_mobilites.R` (`Rscript data/cm9/telecharger_mobilites.R` depuis la racine). Aucune autre transformation.
+- **Utilisé par** : `R/cm9.R`, section 9 b (`mobilites_cm9`, `graphe_mobilites()`) ; figure `fig-mobilites` de `cours/cm9.qmd` et diapo « Trois mobilités » de `slides/cm9.qmd`.

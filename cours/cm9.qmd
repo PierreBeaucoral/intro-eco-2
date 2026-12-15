@@ -64,6 +64,8 @@ Deux questions se posent.
 Un pays a un **avantage absolu** dans un bien s'il le produit avec moins de travail que son partenaire. Il a un **avantage comparatif** dans un bien si son **coût d'opportunité** y est plus faible : il renonce à moins d'autres biens pour en produire une unité. Un pays peut n'avoir aucun avantage absolu ; il a toujours un avantage comparatif dès que ses coûts d'opportunité diffèrent de ceux de son partenaire.
 :::
 
+L'avantage absolu est celui d'Adam Smith : le tailleur ne fait pas ses souliers, il les achète au cordonnier, car chacun gagne à produire ce pour quoi il est le mieux placé (traduction libre de [*La Richesse des nations*, 1776, livre IV, chap. 2](https://www.gutenberg.org/files/3300/3300-h/3300-h.htm#chap27)).
+
 Une avocate tape plus vite que son assistant ; elle a pourtant intérêt à lui confier la frappe. Chaque heure qu'elle y passerait est une heure de plaidoirie perdue, beaucoup plus coûteuse. Le gain de l'échange vient des **écarts de coûts d'opportunité**, pas des écarts de productivité.
 
 ### L'ouverture fait des gagnants et des perdants à l'intérieur de chaque pays
@@ -83,6 +85,29 @@ Une avocate tape plus vite que son assistant ; elle a pourtant intérêt à lui 
 :::
 
 Ricardo dit que **le pays** gagne ; Heckscher et Ohlin, que **tous ses habitants** ne gagnent pas. Dans un pays riche en travail qualifié, l'ouverture profite aux ingénieurs et pèse sur les ouvriers, d'abord dans les industries concurrencées. Un droit de douane, de même, déplace des gains et des pertes entre des groupes.
+
+### Le droit de douane freine l'une des trois mobilités, celle des biens {#sec-mobilites}
+
+Trois choses franchissent les frontières : des **biens** (le commerce), des **capitaux** (de l'argent investi à l'étranger) et du **travail** (des personnes qui migrent). Chacune a sa barrière : le droit de douane pour les biens, le contrôle des capitaux pour l'argent (des règles qui limitent l'entrée ou la sortie de l'argent placé à l'étranger), la politique migratoire pour les personnes.
+
+```{r}
+#| label: fig-mobilites
+#| fig-cap: "Biens, capitaux, travail : trois mobilités dans le monde, 1970-2024. En haut, commerce de biens et de services (exportations plus importations) en % du produit intérieur brut (PIB) mondial ; au milieu, entrées nettes d'investissements directs étrangers (IDE : achat ou création d'une entreprise à l'étranger) en % du PIB mondial ; en bas, stock de migrants internationaux (personnes vivant hors de leur pays de naissance) en % de la population mondiale. Lecture : le commerce passe de 25,8 % du PIB mondial en 1970 à 56,7 % en 2024 ; les entrées d'IDE culminent à 5,3 % en 2007 et valent 1,2 % en 2024 ; le stock de migrants passe de 2,9 % de la population mondiale en 1990 à 3,7 % en 2024. Précautions : les trois séries n'ont pas la même unité (deux flux rapportés au PIB, un stock rapporté à la population) : on compare les tendances, pas les niveaux d'un panneau à l'autre ; les IDE sont très volatils d'une année à l'autre ; les migrants forment un stock, non un flux annuel, et ne sont connus que tous les cinq ans (1990-2020), puis en 2024 ; la dernière année publiée (2025) est exclue, car l'agrégat mondial n'y couvre qu'une partie des pays. Source : Banque mondiale, World Development Indicators, agrégat Monde, séries [NE.TRD.GNFS.ZS](https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS), [BX.KLT.DINV.WD.GD.ZS](https://data.worldbank.org/indicator/BX.KLT.DINV.WD.GD.ZS) et [SM.POP.TOTL.ZS](https://data.worldbank.org/indicator/SM.POP.TOTL.ZS) (consulté le 15/12/2026)."
+#| fig-alt: "Trois graphiques en lignes superposés, de 1970 à 2024, pour le Monde. En haut, en bleu, le commerce monte de 25,8 % du PIB en 1970 à environ 59 % en 2007, puis oscille entre 52 et 62 %, à 56,7 % en 2024. Au milieu, en ambre, les entrées d'IDE restent sous 1,5 % du PIB jusqu'en 1990, atteignent 4,6 % en 2000 et un maximum de 5,3 % en 2007, puis oscillent autour de 2 %, à 1,2 % en 2024. En bas, en rouge, le stock de migrants, seulement huit points : 2,9 % de la population en 1990, 2,8 % en 2000, 3,2 % en 2010, 3,7 % en 2024, une courbe presque plate."
+#| fig-width: 7.5
+#| fig-height: 5.6
+graphe_mobilites()
+```
+
+Le commerce représente plus de la moitié du PIB mondial en 2024 (56,7 %), contre un quart en 1970. Les IDE fluctuent beaucoup : 5,3 % du PIB en 2007, 1,2 % en 2024. Les migrants, eux, forment 3,7 % de la population mondiale en 2024, contre 2,9 % en 1990 (@fig-mobilites).
+
+::: {.auteur}
+**Robert Mundell** (1957), « International Trade and Factor Mobility », *American Economic Review*, 47(3), 321-335 ([sommaire du numéro](https://www.jstor.org/stable/i304604)) · école néoclassique. Dans le modèle de Heckscher et Ohlin, commerce et mobilité des facteurs sont des **substituts** : un pays riche en travail qui exporte des biens riches en travail exporte, en quelque sorte, du travail. Si l'un est bloqué, l'autre prend le relais.
+:::
+
+**Capitaux.** Le déficit commercial total d'un pays a pour contrepartie une entrée de capitaux : le reste du monde prête ou investit la différence.
+
+**Travail.** Les gains d'une plus grande mobilité du travail seraient très élevés : selon [Clemens (2011)](https://doi.org/10.1257/jep.25.3.83), supprimer les barrières à la migration rapporterait des fractions importantes du PIB mondial, 10 à 100 fois plus que la suppression des barrières restantes sur les biens et les capitaux. L'effet sur les salaires des natifs, lui, est faible en moyenne mais débattu. Environ 125 000 Cubains arrivent en Floride en 1980 ; selon [Card (1990)](https://doi.org/10.1177/001979399004300205), la moitié environ s'installe à Miami, ce qui accroît sa main-d'œuvre de 7 %. Il ne trouve aucun effet sur les salaires des moins qualifiés ; [Borjas (2017)](https://doi.org/10.1177/0019793917692945), qui compare les seuls non-diplômés du secondaire, y voit une baisse de 10 à 30 %.
 
 ### Un droit de douane est une taxe sur un bien importé
 
@@ -276,6 +301,8 @@ graphe_biens_revenu()
 graphe_cout_droits_deciles()
 ```
 
+**Selon la mobilité du travail.** Les migrants gagnent, ainsi que leurs employeurs ; les travailleurs natifs les plus substituables aux migrants peuvent perdre, un effet faible en moyenne mais débattu ([Card, 1990](https://doi.org/10.1177/001979399004300205) contre [Borjas, 2017](https://doi.org/10.1177/0019793917692945) ; voir la [section sur les trois mobilités](#sec-mobilites)).
+
 **Entre entreprises : les chaînes de valeur.**
 
 ::: {#def-chaine-valeur}
@@ -362,7 +389,7 @@ Le @tbl-gagnants-perdants-cm9 rassemble, secteur par secteur, les gagnants et le
 
 - **Qui paie.** Les droits américains de 2018 et de 2025 ont été payés à 86 % ou plus par les importateurs et les consommateurs américains ([Amiti et al., 2019](https://doi.org/10.1257/jep.33.4.187) ; [*Liberty Street Economics*, 12/02/2026](https://libertystreeteconomics.newyorkfed.org/2026/02/who-is-paying-for-the-2025-u-s-tariffs/)).
 - **Combien.** Un droit transfère du revenu des acheteurs vers les producteurs protégés et l'État, et en détruit une partie (la perte sèche), dont l'ampleur varie selon les estimations.
-- **Un déficit bilatéral n'est pas une perte.** L'administration américaine a justifié ses droits par le déficit commercial ([Deysine, 23/02/2026](https://theconversation.com/trump-desavoue-par-la-cour-supreme-sur-les-droits-de-douane-et-maintenant-276613)) : les États-Unis achètent à l'UE bien plus de biens qu'ils ne lui en vendent (@tbl-commerce-ue-usa). Mais dans l'@exm-ricardo, le gain de chaque pays vient de ce qu'il **importe** à bon prix, pas d'un solde positif. Et un solde bilatéral ne dit rien des échanges avec les autres pays ni des services, qui ne figurent pas ici.
+- **Un déficit bilatéral n'est pas une perte.** L'administration américaine a justifié ses droits par le déficit commercial ([Deysine, 23/02/2026](https://theconversation.com/trump-desavoue-par-la-cour-supreme-sur-les-droits-de-douane-et-maintenant-276613)) : les États-Unis achètent à l'UE bien plus de biens qu'ils ne lui en vendent (@tbl-commerce-ue-usa). Mais dans l'@exm-ricardo, le gain de chaque pays vient de ce qu'il **importe** à bon prix, pas d'un solde positif. Et un solde bilatéral ne dit rien des échanges avec les autres pays ni des services, qui ne figurent pas ici. Enfin, le déficit commercial **total** d'un pays a pour contrepartie une entrée de capitaux (voir la [section sur les trois mobilités](#sec-mobilites)).
 
 | Milliards d'euros | 2023 | 2024 | 2025 |
 |---|---|---|---|
@@ -397,6 +424,7 @@ Aux États-Unis, la Constitution donne au Congrès, et à lui seul, le pouvoir d
 ::: {.retenir}
 - Un pays gagne à l'échange dès que ses coûts d'opportunité diffèrent de ceux de son partenaire, même s'il est moins productif partout (Ricardo).
 - L'ouverture fait gagner le pays mais pas tous ses habitants : les détenteurs du facteur rare y perdent (Heckscher-Ohlin, Stolper-Samuelson), et ces pertes se concentrent sur les territoires concurrencés.
+- Le droit de douane freine l'une des trois mobilités, celle des biens ; les capitaux et le travail ont leurs propres barrières, et les migrants restent moins de 4 % de la population mondiale (Mundell : commerce et mobilité des facteurs sont substituables).
 - Dans un petit pays, un droit t fait monter le prix intérieur de Pw à Pw + t : il transfère du revenu des acheteurs vers les producteurs protégés et l'État, et en détruit une partie, la perte sèche.
 - La part d'un droit payée par l'étranger est la baisse de son prix hors droit divisée par le droit ; pour les droits américains de 2018 et de 2025, elle a été faible, de 0 à 14 %.
 - Un droit de douane peut viser des recettes, la protection d'une industrie, un rapport de force, la sécurité des approvisionnements ou le climat ; juger si cet objectif vaut son coût est une question [normative]{.normatif}, qui oppose le libre-échange au protectionnisme éducateur de List.
@@ -433,6 +461,7 @@ Arte, *Le Dessous des cartes* · « Taxes Trump : la politique de l'incertitude 
 - Commission européenne, « Carbon Border Adjustment Mechanism », consulté le 21/10/2026 (en anglais). [Lien](https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en)
 - Mayer Brown, « EU Adopts CBAM Simplification Regulation: 10 Key Amendments and Challenges Ahead », 17/10/2025 (en anglais ; calendrier du règlement (UE) 2025/2083). [Lien](https://www.mayerbrown.com/en/insights/publications/2025/10/eu-adopts-cbam-simplification-regulation-10-key-amendments-and-challenges-ahead)
 - La finance pour tous, « Le protectionnisme », mis à jour le 07/04/2025. [Lien](https://www.lafinancepourtous.com/decryptages/politiques-economiques/economie-mondiale/le-protectionnisme/)
+- Banque mondiale, World Development Indicators, agrégat Monde : [commerce (% du PIB)](https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS) · [entrées nettes d'IDE (% du PIB)](https://data.worldbank.org/indicator/BX.KLT.DINV.WD.GD.ZS) · [stock de migrants (% de la population)](https://data.worldbank.org/indicator/SM.POP.TOTL.ZS), consultés le 15/12/2026 (en anglais).
 - Eurostat, « Commerce extra-UE par partenaire » (jeu `ext_lt_maineu`), navigateur de données. [Lien](https://ec.europa.eu/eurostat/databrowser/view/ext_lt_maineu/default/table?lang=fr)
 - Trésor des États-Unis, Fiscal Data, *Monthly Treasury Statement (MTS)*, table 4, ligne « Customs Duties » (en anglais). [Lien](https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/)
 - Eurostat, « EU27 (from 2020) trade by SITC product group » (jeu `ext_st_eu27_2020sitc`), navigateur de données (en anglais). [Lien](https://ec.europa.eu/eurostat/databrowser/view/ext_st_eu27_2020sitc/default/table?lang=fr)
@@ -445,6 +474,10 @@ Arte, *Le Dessous des cartes* · « Taxes Trump : la politique de l'incertitude 
 
 **Références académiques**
 
+- Borjas, G. J. (2017), « The Wage Impact of the *Marielitos*: A Reappraisal », *ILR Review*, 70(5), 1077-1110. [DOI](https://doi.org/10.1177/0019793917692945)
+- Card, D. (1990), « The Impact of the Mariel Boatlift on the Miami Labor Market », *ILR Review*, 43(2), 245-257. [DOI](https://doi.org/10.1177/001979399004300205)
+- Clemens, M. A. (2011), « Economics and Emigration: Trillion-Dollar Bills on the Sidewalk? », *Journal of Economic Perspectives*, 25(3), 83-106. [DOI](https://doi.org/10.1257/jep.25.3.83)
+- Mundell, R. A. (1957), « International Trade and Factor Mobility », *American Economic Review*, 47(3), 321-335. [Sommaire du numéro](https://www.jstor.org/stable/i304604)
 - Amiti, M., Redding, S. J. et Weinstein, D. E. (2019), « The Impact of the 2018 Tariffs on Prices and Welfare », *Journal of Economic Perspectives*, 33(4), 187-210. [DOI](https://doi.org/10.1257/jep.33.4.187)
 - Autor, D. H., Dorn, D. et Hanson, G. H. (2013), « The China Syndrome: Local Labor Market Effects of Import Competition in the United States », *American Economic Review*, 103(6), 2121-2168. [DOI](https://doi.org/10.1257/aer.103.6.2121)
 - Fajgelbaum, P. D., Goldberg, P. K., Kennedy, P. J. et Khandelwal, A. K. (2020), « The Return to Protectionism », *Quarterly Journal of Economics*, 135(1), 1-55. [DOI](https://doi.org/10.1093/qje/qjz036)

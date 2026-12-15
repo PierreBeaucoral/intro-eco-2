@@ -63,6 +63,19 @@ Les chiffres sont arrêtés au 14 octobre 2026 (pétrole) et au 12 octobre 2026 
 
 ## Apports théoriques
 
+### Le prix de marché gravite autour d'un prix naturel fixé par les coûts
+
+::: {.auteur}
+::: {.wp-portrait}
+![](img/portraits/adam-smith.jpg){fig-alt="Portrait gravé d'Adam Smith de profil, perruque poudrée, d'après le médaillon de James Tassie."}
+[1787 · médaillon de James Tassie, gravure du XIXe siècle, domaine public, Wikimedia Commons]{.wp-credit}
+:::
+
+**Adam Smith** (1776), *An Inquiry into the Nature and Causes of the Wealth of Nations*, Londres, Strahan et Cadell, [livre I, chap. 7](https://www.gutenberg.org/files/3300/3300-h/3300-h.htm#chap09) · école classique. Le **prix naturel** couvre les salaires, la rente et les profits à leur taux naturel ; le **prix de marché**, celui qu'on paie, dépend du rapport entre la quantité apportée au marché et la « demande effective », celle des acheteurs prêts à payer le prix naturel. Quand la quantité manque, les acheteurs se font concurrence et le prix de marché monte au-dessus du prix naturel.
+:::
+
+Ormuz en est un cas : la quantité apportée manque, le prix de marché dépasse le prix naturel. Ricardo et les classiques font venir la valeur du coût de production. En 1871-1874, les marginalistes (Jevons, Menger, Walras) la font venir de l'utilité de la dernière unité, « à la marge ». Marshall réunit les deux démarches.
+
 ### Le prix se forme à la rencontre de l'offre et de la demande
 
 ::: {.auteur}
@@ -411,6 +424,7 @@ Arte, *Le Dessous des cartes* · « Golfe Persique : vers un choc pétrolier 
 - *The Conversation*, S. Ruel, « Pourquoi le prix de l'essence à la pompe ne baisse pas aussi vite qu'il monte », 03/04/2026, mis à jour le 07/04/2026. [Lien](https://theconversation.com/pourquoi-le-prix-de-lessence-a-la-pompe-ne-baisse-pas-aussi-vite-quil-monte-279632)
 - AFP, *Connaissance des Énergies*, « Le diesel flambe sous la pression d'Ormuz et des raffineries russes », 10/09/2026. [Lien](https://www.connaissancedesenergies.org/afp/detroit-dormuz-russie-houthis-les-raisons-de-la-nouvelle-flambee-du-diesel-260910)
 - AFP, *Connaissance des Énergies*, « Carburants : les stations-service indépendantes ont “honte d'afficher ces prix” », 24/09/2026. [Lien](https://www.connaissancedesenergies.org/afp/carburants-face-a-une-crise-jamais-vue-les-stations-service-ont-le-blues-260924)
+- Adam Smith, *An Inquiry into the Nature and Causes of the Wealth of Nations*, Londres, Strahan et Cadell, 1776, livre I, chap. 7, « Of the Natural and Market Price of Commodities ». [Lien](https://www.gutenberg.org/files/3300/3300-h/3300-h.htm#chap09)
 
 **Sources des chiffres**
 
