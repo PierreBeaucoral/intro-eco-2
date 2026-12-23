@@ -52,7 +52,7 @@
 - **Téléchargé le** : 22/10/2026. `oecd_MIN2AVE_median_tous_pays.csv` (tous les pays de l'OCDE disponibles) : SHA-256 `1971c50d165860d6940304eb50a2db01723a603e18587963e6d9bfeb8c1a761c`.
 - **Traitement** : filtre FRA, DEU, USA ; passage en format large ; arrondi à 0,1. Script : `_drafts/donnees/cm4/extraction.R`.
 - **Recoupement** : États-Unis 2025, 24,1 % ; reconstruit avec le BLS (série LEU0252881500, salaire hebdomadaire médian 2025 de 1 204 $) : 7,25 $ × 40 h / 1 204 $ = 24,09 %.
-- **Attention** : la série s'arrête en 2025 ; le SMIC de 12,31 € du 01/06/2026, cité dans la page, n'y figure pas. Le chiffre américain est le minimum fédéral : beaucoup d'États ont un minimum plus élevé.
+- **Attention** : la série s'arrête en 2025 ; le SMIC de 12,51 € du 01/12/2026 (décret n° 2026-1082, https://entreprendre.service-public.gouv.fr/actualites/A17008, ouvert le 23/12/2026), cité dans la page, n'y figure pas. Le chiffre américain est le minimum fédéral : beaucoup d'États ont un minimum plus élevé.
 - **Utilisé par** : `R/cm4.R` (`smic_median_cm4`, `graphe_salaire_minimum()`), donc `cours/cm4.qmd` et `slides/cm4.qmd`.
 
 ## `locataires_eurostat_2025.csv`

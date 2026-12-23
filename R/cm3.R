@@ -284,8 +284,8 @@ legende_cm3 <- function(lignes, base_size = 16) {
 #    (obésité et diabète de type 2), remboursés depuis le 15/06/2026, sont exclus :
 #    même champ que fig-boites.
 # ---------------------------------------------------------------------------
-mensuel_cm3 <- utils::read.csv(here::here("data/cm3/boites_aglp1_mensuel_2022_2026.csv"))
-mensuel_cm3 <- aggregate(boites ~ mois, mensuel_cm3[!grepl("^(WEGOVY|MOUNJARO)", mensuel_cm3$produit), ], sum)
+mensuel_produits_cm3 <- utils::read.csv(here::here("data/cm3/boites_aglp1_mensuel_2022_2026.csv"))
+mensuel_cm3 <- aggregate(boites ~ mois, mensuel_produits_cm3[!grepl("^(WEGOVY|MOUNJARO)", mensuel_produits_cm3$produit), ], sum)
 mensuel_cm3$date <- as.Date(paste0(mensuel_cm3$mois, "-01"))
 
 #' Somme des boîtes mensuelles du mois `debut` au mois `fin` inclus (AAAA-MM)
@@ -565,4 +565,41 @@ stopifnot(
   wegovy_cm3$boites[wegovy_cm3$produit == "Wegovy" & wegovy_cm3$mois == "2026-08"] == 20416,
   wegovy_cm3$boites[wegovy_cm3$produit == "Mounjaro" & wegovy_cm3$mois == "2026-08"] == 70996,
   glp1_2026_cm3$boites[glp1_2026_cm3$produit == "Ozempic" & glp1_2026_cm3$mois == "2026-08"] == 483620
+)
+# Medic'AM mensuel par produit : variation d'une période à l'autre (bornes AAAA-MM)
+var_produit_cm3 <- function(produit, debut0, fin0, debut1, fin1) {
+  d <- mensuel_produits_cm3[mensuel_produits_cm3$produit == produit, ]
+  somme <- function(a, b) sum(d$boites[d$mois >= a & d$mois <= b])
+  var_pct_cm3(somme(debut0, fin0), somme(debut1, fin1))
+}
+stopifnot(
+  # Ozempic monte avant la reprise de septembre 2024 : +30,2 % (janv.-août), puis +15,3 %
+  proche(round(var_produit_cm3("OZEMPIC", "2023-01", "2023-08", "2024-01", "2024-08"), 1), 30.2),
+  proche(round(var_produit_cm3("OZEMPIC", "2023-09", "2023-12", "2024-09", "2024-12"), 1), 15.3),
+  # composition du plateau, octobre 2023 à septembre 2024 sur un an
+  proche(round(var_produit_cm3("OZEMPIC", "2022-10", "2023-09", "2023-10", "2024-09")), 33),
+  proche(round(var_produit_cm3("TRULICITY", "2022-10", "2023-09", "2023-10", "2024-09")), -5),
+  proche(round(var_produit_cm3("VICTOZA", "2022-10", "2023-09", "2023-10", "2024-09")), -46)
+)
+# Patients remboursés d'Ozempic en France, 2023 -> 2024 : +80 704 (+22 %)
+patients_fr_cm3 <- with(patients_fr_us_cm3[patients_fr_us_cm3$pays == "France", ], setNames(patients, annee))
+stopifnot(
+  patients_fr_cm3[["2024"]] - patients_fr_cm3[["2023"]] == 80704,
+  proche(round(var_pct_cm3(patients_fr_cm3[["2023"]], patients_fr_cm3[["2024"]])), 22)
+)
+# Exemple 1, en milliers d'euros : boîtes en plus (5,5 M€) et rente de pénurie (20 M€)
+stopifnot(
+  proche((eq_libre_ct$q - eq_initial$q) * eq_libre_ct$p, 5500),
+  proche(eq_initial$q * (eq_libre_ct$p - marche_cm3$prix_fixe), 20000)
+)
+# Ozempic, plafond pendant le rationnement : boîtes trimestrielles arrondies au
+# millier (T4 2023, T3 2024, T4 2024), citées au § « Boîtes » de la page et des diapos
+ozempic_trim_cm3 <- function(debut, fin) {
+  d <- mensuel_produits_cm3
+  round(sum(d$boites[d$produit == "OZEMPIC" & d$mois >= debut & d$mois <= fin]) / 1000)
+}
+stopifnot(
+  ozempic_trim_cm3("2023-10", "2023-12") == 858,
+  ozempic_trim_cm3("2024-07", "2024-09") == 877,
+  ozempic_trim_cm3("2024-10", "2024-12") == 980
 )

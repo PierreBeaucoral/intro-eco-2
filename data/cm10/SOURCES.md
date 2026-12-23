@@ -26,6 +26,7 @@
 - **Source** (téléchargée le 21/10/2026) : « Annual CO₂ emissions (per capita) », Global Carbon Budget (2025) et population (sources diverses, 2024), traitement Our World in Data, mis à jour le 13/11/2025 : https://ourworldindata.org/grapher/co-emissions-per-capita.csv?v=1&csvType=full (SHA-256 `11a3a3531e4d814f96c5b6ce1ce4888be554cab5a48fe1394ba72f1b590e976e`, identique au fichier utilisé pour `co2_nord_sud.csv`).
 - **Traitement** : sélection des six entités et des années 1990 à 2024 ; noms traduits ; valeurs arrondies à deux décimales ; aucune autre transformation. Les valeurs de 1990 et 2024 sont identiques à celles de `co2_nord_sud.csv` (vérifié par `stopifnot()` dans `R/cm10.R`).
 - **Utilisé par** : `R/cm10.R` (`flux_cm10`, `graphe_flux_co2()`), donc `cours/cm10.qmd` (@fig-flux-co2).
+- **Hors CSV** : Qatar, 2024 : 33,2 t par personne (cité sous @tbl-qui-paie et sur la diapo), même URL relue le 23/12/2026 (SHA-256 `95b2a79d143adaa3cfee68332ac09a0223cc3e6bbb483c7c78d1db119bb97d39` ; États-Unis inchangé à 14,2 t).
 
 ## `empreinte_carbone_france_1990_2025.csv`
 
@@ -78,3 +79,8 @@
   - dollars courants, non corrigés de l'inflation ;
   - la part multilatérale et la finance privée sont « attribuées » aux pays développés par l'OCDE selon des clés de répartition ;
   - la série mesure l'objectif de 100 milliards ; le périmètre comptable exact de l'objectif de Bakou (300 milliards) n'est pas décrit dans cette source : la comparaison donne un ordre de grandeur.
+
+## Chiffre cité sans fichier : PIB par habitant (@tbl-qui-paie)
+
+- Banque mondiale, indicateur `NY.GDP.PCAP.PP.CD` (PIB par habitant, parité de pouvoir d'achat, dollars courants), année 2024, mise à jour du 16/12/2026, consulté le 23/12/2026 : https://api.worldbank.org/v2/country/CHN;USA;EUU;IND/indicator/NY.GDP.PCAP.PP.CD?date=2024&format=json
+- Valeurs lues : États-Unis 86 170 ; Union européenne 64 061 ; Chine 27 140. La page arrondit à 86 000, 64 000 et 27 000 dollars.

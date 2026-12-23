@@ -31,7 +31,8 @@ taux_seuil_cm10 <- 10^(1 / 100) - 1
 vac_cm10 <- list(v2025 = 256, delta = 0.032)
 vac_2030_cm10 <- vac_cm10$v2025 * (1 + vac_cm10$delta)^5
 
-# Règle de Ramsey, paramètres d'illustration :
+# Règle de Ramsey, réglages de Stern et de DICE-2007 (Nordhaus, JEL 45(3), 2007 ;
+# la croissance de 2 % est celle qu'implique son taux de 5,5 %) :
 # delta = impatience + aversion à l'inégalité x croissance g (en points de %)
 ramsey <- function(impatience, aversion, g) impatience + aversion * g
 
@@ -387,13 +388,12 @@ stopifnot(
   abs(valeur_actuelle(1000, 0.01, 100) / valeur_actuelle(1000, 0.05, 100) - 50) < 2,
   # Exemple 3 : VAC 256 € en 2025 à 3,2 % par an : environ 264 € en 2026 et 300 € en 2030
   proche(round(vac_cm10$v2025 * 1.032), 264), proche(round(vac_2030_cm10), 300),
-  # Ramsey (illustration) : 0,1 + 1 x 1,3 = 1,4 ; 1,5 + 2 x 2 = 5,5
+  # Ramsey : 0,1 + 1 x 1,3 = 1,4 (Stern) ; 1,5 + 2 x 2 = 5,5 (DICE-2007)
   proche(ramsey(0.1, 1, 1.3), 1.4), proche(ramsey(1.5, 2, 2), 5.5),
   # Tonnes de carbone et de CO2 : 1 tC = 44 / 12 ≈ 3,7 tCO2 ; 30 $ et 300 $ par tC
-  # font environ 8 $ et 80 $ par tCO2 ; 50 à 235 $ par tC font 14 à 64 $ par tCO2
+  # font environ 8 $ et 80 $ par tCO2
   proche(round(44 / 12, 1), 3.7),
   proche(round(30 / 3.7), 8), abs(300 / 3.7 - 80) < 2,
-  proche(round(c(50, 235) / 3.7), c(14, 64)),
   # Graphique théorique : Q° (δ faible) < Q° (δ élevé) < Q*
   q_coupe(climat_cm10$cm + climat_cm10$dm_faible) < q_coupe(climat_cm10$cm + climat_cm10$dm_eleve),
   q_coupe(climat_cm10$cm + climat_cm10$dm_eleve) < q_coupe(climat_cm10$cm)
@@ -422,6 +422,15 @@ stopifnot(
   proche(co2_cm10$co2_par_hab_2024_t[co2_cm10$entite == "Inde"], 2.2),
   proche(co2_cm10$co2_par_hab_2024_t[co2_cm10$entite == "Nigeria"], 0.58),
   proche(co2_cm10$co2_par_hab_1990_t[co2_cm10$entite == "Chine"], 2.15)
+)
+
+# @tbl-qui-paie : rangs entre pays (l'UE n'en est pas un). Total 2024 approché par
+# habitant x population 2023 : suffit pour un rang, pas pour citer un montant.
+pays <- co2_cm10[co2_cm10$entite %in% c("États-Unis", "Chine", "Inde", "France", "Nigeria"), ]
+rang <- function(v) pays$entite[order(-v)]
+stopifnot(
+  identical(rang(pays$co2_cumule_1750_2024_t)[1:2], c("États-Unis", "Chine")),
+  identical(rang(pays$co2_par_hab_2024_t * pays$population_2023)[1:2], c("Chine", "États-Unis"))
 )
 
 # Données par habitant 1990-2024 (@fig-flux-co2 et sa phrase de lecture)

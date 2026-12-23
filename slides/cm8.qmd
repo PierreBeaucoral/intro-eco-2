@@ -46,6 +46,7 @@ graphe_grece(base_size = 24, etape = 1)
 
 ::: {.column width="40%"}
 - Indice 100 en 2008 : le PIB réel tombe à 73 en 2013.
+- Déjà −4,1 % en 2009, avant le premier plan ; −23,9 % de 2009 à 2013.
 - Bande grise : les trois plans d'aide (2010-2018).
 
 ::: {.fragment}
@@ -335,7 +336,7 @@ graphe_multiplicateur(base_size = 24)
 ## Le multiplicateur simple est un maximum : environ 0,5 en temps normal
 
 ::: {.incremental}
-- Une partie de chaque euro de revenu part en **impôts**, en **épargne** ou en **importations** : elle ne relance pas la vague suivante.
+- Outre l'épargne (déjà comptée dans 1 − c), une partie de chaque euro part en **impôts** ou en **importations**.
 - La **banque centrale** peut baisser ses taux pour soutenir l'activité.
 - Les multiplicateurs estimés sont donc bien plus petits : proches de **0,5 en temps normal**, d'après les études citées par [Blanchard et Leigh (2013)](https://www.aeaweb.org/articles?id=10.1257/aer.103.3.117).
 :::
@@ -379,14 +380,14 @@ L'explication la plus simple : les multiplicateurs étaient bien plus élevés q
 ## Pourquoi un multiplicateur élevé en 2010 : trois raisons et un cas grec
 
 ::: {.incremental}
-- Les **taux d'intérêt**, déjà au plancher, ne pouvaient plus baisser pour compenser.
+- Les **banques centrales** ne pouvaient guère compenser.
 - Le **crédit** fonctionnait mal : ménages et entreprises dépensaient selon leur revenu du moment.
 - L'économie avait beaucoup de **capacités inutilisées**.
-- Membre de la zone euro, la Grèce ne pouvait pas non plus **dévaluer** sa monnaie.
+- En Grèce : la BCE ne fixe pas son **taux** pour ce seul pays (1 % en 2010, relevé deux fois en 2011, [BCE](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html)) ; pas de **dévaluation** possible.
 :::
 
 ::: {.notes}
-1 h 06 – 1 h 10. Trois raisons avancées dès 2010. Chacune ferme une « fuite » qui réduisait le multiplicateur : la banque centrale ne peut plus amortir, le crédit ne lisse plus la dépense, les capacités inutilisées font que la demande fixe la production (Keynes). Question : laquelle de ces raisons tient à l'appartenance à la zone euro ? (La dévaluation impossible.) Transition : deuxième outil, la dette.
+1 h 06 – 1 h 10. Trois raisons avancées dès 2010. Chacune ferme une « fuite » qui réduisait le multiplicateur : les banques centrales amortissent peu, le crédit ne lisse plus la dépense, les capacités inutilisées font que la demande fixe la production (Keynes). Question : laquelle de ces raisons tient à l'appartenance à la zone euro ? (Le taux commun et la dévaluation impossible.) Transition : deuxième outil, la dette.
 :::
 
 ## Domar (1944) : le poids de la dette dépend de la croissance
@@ -398,7 +399,7 @@ L'explication la plus simple : les multiplicateurs étaient bien plus élevés q
 . . .
 
 - Dans d = dette / PIB, les intérêts font grossir le numérateur au rythme r ; la croissance fait grossir le dénominateur au rythme g.
-- Si r dépasse g, la dette grossit plus vite que le PIB, **même sans nouveau déficit**.
+- Si r dépasse g, la dette grossit plus vite que le PIB, **même sans déficit primaire**.
 
 ::: {.notes}
 1 h 10 – 1 h 14. Pour Domar, le poids se stabilise si le revenu national croît régulièrement, à un niveau d'autant plus bas que la croissance est forte. Question : une dette de 150 % du PIB est-elle plus lourde qu'une dette de 100 % ? Cela dépend de r et de g. Transition : la formule.
@@ -532,21 +533,22 @@ Avec une dette lourde, **la croissance compte autant que le solde primaire**.
 1 h 35 – 1 h 38. Méthode à appliquer en TD et à l'examen. On l'appliquera à la Grèce en 2011 et en 2023. Question : laquelle des trois questions pèsera le plus en Grèce en 2011 ? Transition : combiner les deux outils, multiplicateur et boule de neige.
 :::
 
-## Couper la dépense : le numérateur et le dénominateur baissent
+## Exemple chiffré : couper 10 Md€ quand la dette vaut 150 % du PIB
 
-Une coupe réduit la dette (on emprunte moins) **et** le PIB (de k fois la coupe). Lequel gagne ?
+Couper réduit la dette **et** le PIB : lequel gagne ?
 
-. . .
+Dette 300, PIB 200 Md€ (d = 150 %) ; coupe de 10, dette à 290.
 
-| Étape | k = 0,5 (prévision) | k = 1,5 (réalité de 2010-2011) |
-|---|---|---|
-| 1. L'État coupe 10 Md€ | Dette : 300 → 290 | Dette : 300 → 290 |
-| 2. Le PIB réagit | −5 : 195 Md€ | −15 : 185 Md€ |
-| 3. Dette / PIB | 290 / 195 = 148,7 % | 290 / 185 = 156,8 % |
-| 4. Résultat (départ : 150 %) | Le ratio baisse | Le ratio monte |
+::: {.incremental}
+1. k = 0,5 : PIB à 195 ; 290 / 195 = **148,7 %**, le ratio baisse.
+2. k = 1,5 : PIB à 185 ; 290 / 185 = **156,8 %**, le ratio monte.
+3. Dette : −3,3 % ; PIB : −k × 5 %. Le ratio baisse seulement si **k × d < 1** (d = 1,5 ; k < 0,67).
+4. k × d : 0,75 < 1 (baisse) ; 2,25 > 1 (hausse).
+5. Les recettes fiscales baissent avec le PIB : le ratio monte encore plus.
+:::
 
 ::: {.notes}
-1 h 38 – 1 h 43. Exemple fictif : dette de 300 Md€, PIB de 200 Md€, d = 150 %. L'étape 1 est la même dans les deux colonnes ; ce qui change, c'est la réaction du PIB à l'étape 2, donc le sens de la variation du ratio à l'étape 4. Laisser les étudiants calculer 290 / 195 à la main avant le clic. Transition : faire varier k de 0 à 2.
+1 h 38 – 1 h 47. Exemple fictif. Faire trouver chaque étape avant le clic. Étape 3 : k × 10 / 200 = k × 5 % ; k × 5 % < 3,3 % équivaut à k < 0,67, soit k × 1,5 < 1. Étape 5 : l'économie effectivement réalisée est inférieure à 10 Md€, car une partie des recettes fiscales disparaît avec le PIB. Transition : faire varier k de 0 à 2.
 :::
 
 ## Ratio après la coupe (1/3) : le ratio croît avec le multiplicateur
@@ -570,7 +572,7 @@ graphe_ratio_coupe(base_size = 24, etape = 1)
 ::::
 
 ::: {.notes}
-1 h 43 – 1 h 45. Graphique théorique. Pour k = 0, le PIB ne bouge pas : 290 / 200 = 145 %. Question : où la courbe coupe-t-elle les tirets ? Transition : plaçons la prévision de 2010.
+1 h 47 – 1 h 50. Graphique théorique. Pour k = 0, le PIB ne bouge pas : 290 / 200 = 145 %. Question : où la courbe coupe-t-elle les tirets ? Transition : plaçons la prévision de 2010.
 :::
 
 ## Ratio après la coupe (2/3) : k = 0,5, le ratio baisse à 148,7 %
@@ -596,7 +598,7 @@ graphe_ratio_coupe(base_size = 24, etape = 2)
 ::::
 
 ::: {.notes}
-1 h 45 – 1 h 47. C'est le raisonnement des plans de 2010 : avec un multiplicateur faible, couper la dépense allège le ratio. Question : faire calculer 290 / 195 avant le dernier clic. Transition : et avec le multiplicateur de Blanchard et Leigh ?
+1 h 50 – 1 h 53. C'est le raisonnement des plans de 2010 : avec un multiplicateur faible, couper la dépense allège le ratio. Question : faire calculer 290 / 195 avant le dernier clic. Transition : et avec le multiplicateur de Blanchard et Leigh ?
 :::
 
 ## Ratio après la coupe (3/3) : au-delà de k = 0,67, il monte
@@ -621,23 +623,7 @@ graphe_ratio_coupe(base_size = 24)
 ::::
 
 ::: {.notes}
-1 h 47 – 1 h 50. Le seuil 0,67 = 1 / 1,5 : on le démontre sur l'exemple suivant. Court terme : si le PIB se redresse ensuite alors que la dette reste plus basse, le ratio finit par baisser ; tout dépend de la durée de la récession. Question : de quel côté du seuil la Grèce se trouvait-elle en 2010 ? Transition : la règle générale.
-:::
-
-## Exemple chiffré : couper 10 Md€ quand la dette vaut 150 % du PIB
-
-Dette 300 Md€, PIB 200 Md€ (d = 150 %) ; coupe de 10 Md€, dette à 290.
-
-::: {.incremental}
-1. k = 0,5 : PIB à 195 ; 290 / 195 = **148,7 %**, le ratio baisse.
-2. k = 1,5 : PIB à 185 ; 290 / 185 = **156,8 %**, le ratio monte.
-3. Dette : −3,3 % ; PIB : −k × 5 %. Le ratio baisse seulement si **k × d < 1** (d = 1,5 ; k < 0,67).
-4. k × d : 0,75 < 1 (baisse) ; 2,25 > 1 (hausse).
-5. Les recettes fiscales baissent avec le PIB : le ratio monte encore plus.
-:::
-
-::: {.notes}
-1 h 50 – 1 h 57. Faire trouver chaque étape avant le clic. Étape 3 : k × 10 / 200 = k × 5 % ; k × 5 % < 3,3 % équivaut à k < 0,67, soit k × 1,5 < 1. Étape 5 : l'économie effectivement réalisée est inférieure à 10 Md€, car une partie des recettes fiscales disparaît avec le PIB. Transition : une erreur fréquente sur le ratio.
+1 h 53 – 1 h 57. Le seuil 0,67 = 1 / 1,5 : démontré sur l'exemple précédent. Court terme : si le PIB se redresse ensuite alors que la dette reste plus basse, le ratio finit par baisser ; tout dépend de la durée de la récession. Question : de quel côté du seuil la Grèce se trouvait-elle en 2010 ? Transition : une erreur fréquente sur le ratio.
 :::
 
 ## Point d'attention : un ratio en hausse ne prouve pas un emprunt accru
@@ -708,35 +694,7 @@ La croissance en valeur, gonflée par l'inflation, dépasse un taux apparent res
 [Source : Eurostat ([gov_10dd_edpt1](https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table), [nama_10_gdp](https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table)), séries téléchargées le 21/10/2026 ; calculs du cours.]{.wp-source}
 
 ::: {.notes}
-2 h 07 – 2 h 10. Écarts et effets calculés sur les valeurs non arrondies (i = 2,08 %, croissance = 8,74 %, écart = −6,66 points) : d'où −6,7 et non 2,1 − 8,7 = −6,6. Pourquoi un taux apparent si bas ? Une grande partie de la dette est due à des prêteurs publics européens, qui ont réduit les taux et allongé les durées de remboursement dès novembre 2012 (MES). Transition : la dette a changé de nature.
-:::
-
-## Dette grecque : à partir de 2012, des prêts plutôt que des titres
-
-:::: {.columns}
-::: {.column width="60%"}
-```{r}
-#| fig-width: 8
-#| fig-height: 5.4
-#| fig-alt: "Dette publique grecque en milliards d'euros au 31 décembre, de 2007 à 2025, avec une bande grise de 2010 à 2018. La courbe ambre des titres de dette tombe de 252 en 2011 à 93 en 2012, descend à 53 en 2018, puis remonte à 98 en 2025. La courbe bleue des prêts monte de 104 en 2011 à 211 en 2012 et 282 en 2018, puis redescend à 257 en 2025. Les deux courbes se croisent en 2012."
-graphe_dette_instruments(base_size = 24)
-```
-:::
-
-::: {.column width="40%"}
-- Fin 2011 : surtout des titres de dette émis sur les marchés, **251,6 Md€**.
-
-::: {.fragment}
-
-- Fin 2012 : surtout des prêts, **210,6 Md€** (241,0 Md€ fin 2013) ; les titres tombent à 93,4 Md€.
-:::
-:::
-::::
-
-[Source : Eurostat ([gov_10q_ggdebt](https://ec.europa.eu/eurostat/databrowser/view/gov_10q_ggdebt/default/table), 4e trimestre), téléchargé le 22/10/2026.]{.wp-source}
-
-::: {.notes}
-2 h 10 – 2 h 13. Précaution : la série distingue l'instrument, pas le prêteur ; mais en 2025, 252,7 des 257,2 Md€ de prêts sont dus à des non-résidents (Eurostat, gov_10dd_ggd). La chute des titres en 2012 mêle la décote, l'échange contre de nouveaux titres et le rachat de décembre 2012 : ce n'est pas le seul montant annulé. Depuis 2018, les titres remontent, de 52,9 à 98,0 Md€ en 2025. Question : pourquoi un prêteur public peut-il prêter moins cher que le marché ? Transition : le taux du marché, lui, a explosé.
+2 h 07 – 2 h 10. Écarts et effets calculés sur les valeurs non arrondies (i = 2,08 %, croissance = 8,74 %, écart = −6,66 points) : d'où −6,7 et non 2,1 − 8,7 = −6,6. Pourquoi un taux apparent si bas ? Une grande partie de la dette est due à des prêteurs publics européens, qui ont réduit les taux et allongé les durées de remboursement dès novembre 2012 (MES). Transition : le taux du marché, lui, a explosé.
 :::
 
 ## Taux à dix ans en 2012 : Grèce 22,5 %, Allemagne 1,5 %
@@ -752,17 +710,31 @@ graphe_taux_longs(base_size = 24)
 :::
 
 ::: {.column width="40%"}
-- L'écart mesure la méfiance des prêteurs : 21 points en 2012.
+- Écart avec l'Allemagne : environ 6 points en 2010, **21,0** en 2012, 5,8 en 2014, 9,2 en 2015, 3,8 en 2018 : la confiance s'effondre, puis revient surtout pendant les plans.
 
 ::: {.fragment}
 
-- Le taux du marché n'est pas le taux apparent : depuis 2012, l'État doit surtout des prêts des plans d'aide, à taux réduits (257 Md€ sur 363 Md€ fin 2025) ; ses titres ne remontent qu'après 2018. Son taux apparent ne dépasse jamais 4,7 %.
+- L'État doit surtout des prêts à taux réduits (257 Md€ sur 363 Md€ fin 2025) : son taux apparent ne dépasse jamais 4,7 %.
 :::
 :::
 ::::
 
 ::: {.notes}
-2 h 13 – 2 h 15. L'écart remonte en 2015, puis tombe à 0,8 point en 2025 : 3,4 % pour la Grèce, 2,6 % pour l'Allemagne. La confiance des prêteurs est revenue, mais après la fin des plans. Taux apparent de 2009 à 2025 (Eurostat, calculs du cours). Question : un des trois objectifs de l'austérité est-il atteint ? Transition : la règle k × d appliquée à la Grèce.
+2 h 10 – 2 h 13. L'écart tombe à 0,8 point en 2025 : 3,4 % pour la Grèce, 2,6 % pour l'Allemagne. La confiance s'effondre d'abord, puis revient surtout pendant les plans, avec une rechute en 2015. Taux apparent de 2009 à 2025 (Eurostat, calculs du cours). Question : un des trois objectifs de l'austérité est-il atteint ? Transition : les plans ne sont pas seuls à jouer sur les taux.
+:::
+
+## Été 2012 : la BCE intervient aussi
+
+::: {.incremental}
+- 26 juillet 2012 : Mario Draghi promet de faire « tout ce qu'il faudra » (notre traduction) pour préserver l'euro.
+- 6 septembre : la BCE se dit prête à racheter des dettes d'États sous programme ; la Grèce devait d'abord retrouver l'accès au marché.
+- Titres grecs : 33,9 Md€ détenus fin 2012 ; en 2020, note encore insuffisante pour le programme d'achats de 2015, rachats avec le programme « pandémie ».
+:::
+
+[Sources : BCE, [26/07/2012](https://www.ecb.europa.eu/press/key/date/2012/html/sp120726.en.html), [06/09/2012](https://www.ecb.europa.eu/press/pr/date/2012/html/pr120906_1.en.html), [21/02/2013](https://www.ecb.europa.eu/press/pr/date/2013/html/pr130221_1.en.html), [22/01/2015](https://www.ecb.europa.eu/press/pr/date/2015/html/pr150122_1.en.html), [04/04/2020](https://www.ecb.europa.eu//press/inter/date/2020/html/ecb.in200404~5233e69a1f.en.html).]{.wp-source}
+
+::: {.notes}
+2 h 13 – 2 h 15. Le programme d'achats de 2015 suspend les pays sous programme pendant les revues. La page ne dit pas l'effet de ces annonces sur le taux grec : ne pas l'affirmer. Question : la baisse des taux prouve-t-elle que les plans ont rassuré les prêteurs ? (Pas à elle seule : la restructuration et les allègements de novembre 2012 ont lieu en même temps.) Transition : la règle k × d appliquée à la Grèce.
 :::
 
 ## La règle k × d appliquée à la Grèce en 2010
@@ -789,7 +761,7 @@ graphe_ratio_coupe(base_size = 24)
 ::::
 
 ::: {.notes}
-2 h 15 – 2 h 17. C'est ce qu'on observe jusqu'en 2013. Question : pourquoi une dette lourde rend-elle la coupe plus risquée pour le ratio ? (d multiplie l'effet de k.) Réserve : l'austérité n'est pas la seule cause de la récession (crédit bloqué, crainte d'une sortie de l'euro). Transition : qui a supporté le coût ?
+2 h 15 – 2 h 17. La hausse jusqu'en 2013 est compatible avec ce cas, sans le prouver : la règle compare avec et sans coupe. En 2011, même sans croissance, intérêts et déficit primaire auraient ajouté près de 10 points. Question : pourquoi une dette lourde rend-elle la coupe plus risquée pour le ratio ? (d multiplie l'effet de k.) Réserve : l'austérité n'est pas la seule cause de la récession (crédit bloqué, crainte d'une sortie de l'euro). Transition : qui a supporté le coût ?
 :::
 
 ## Effets de répartition : en 2013, chômage supérieur à 20 % partout
@@ -812,43 +784,14 @@ graphe_chomage_groupes(base_size = 24) +
 
 ::: {.fragment}
 
-- En 2025, chômage plus élevé chez les femmes, les moins diplômés et en Macédoine-Occidentale.
+- En 2025, chômage plus élevé chez les 15-24 ans (19,1 %), les femmes, les moins diplômés et en Macédoine-Occidentale.
 - Risque de pauvreté ou d'exclusion : 28,1 % en 2008, **36,0 %** en 2014 ([Eurostat](https://ec.europa.eu/eurostat/databrowser/view/ilc_peps01/default/table)).
 :::
 :::
 ::::
 
 ::: {.notes}
-2 h 17 – 2 h 23. Source dans la légende du graphique : Eurostat (une_rt_a, lfsa_urgaed, lfst_r_lfu3rt). Plus le segment gris est long, plus le chômage du groupe a baissé depuis 2013 ; un point bleu loin à droite signale un groupe encore touché. Les taux par diplôme viennent d'un autre tableau, dont le total diffère un peu (27,5 % en 2013, au lieu de 27,8 %). Point de départ en 2008 : moins diplômés 7,5 %, supérieur 6,4 % ; Attique 6,7 %, Égée méridionale 8,4 %, Macédoine-Occidentale 12,5 %. Le chômage des femmes était déjà plus élevé avant la crise ; l'écart demeure (31,7 % contre 24,8 % en 2013 ; 11,2 % contre 7,0 % en 2025). Attique = Athènes ; Égée méridionale = îles touristiques ; Macédoine-Occidentale = nord-ouest. Toutes les régions plongent, inégalement. Question : quel groupe a connu la plus forte hausse, puis la plus forte décrue ? (Les 15-24 ans.) Quelle région reste la plus touchée en 2025 ? (Macédoine-Occidentale, 15,3 %.) Chômage des 15-24 ans : 19,1 % en 2025. Beaucoup de jeunes partent : de 2010 à 2017, le solde migratoire est « largement négatif », et la population vieillit (DG Trésor, 03/11/2025). Pauvreté : définition « Europe 2020 » (ilc_peps01) ; 27,5 % en 2025 selon une définition plus récente (ilc_peps01n), qui ne se compare pas directement. Dix ans après le référendum de juillet 2015, Le Temps (19/08/2025) note que l'économie « va mieux, mais une grande partie des habitants sont encore dans une situation difficile ». Question : pourquoi ne pas comparer 2014 et 2025 pour la pauvreté ? (Définitions différentes.) Transition : les départs, chiffrés.
-:::
-
-## Solde migratoire : négatif de 2010 à 2017, au plus bas en 2013
-
-:::: {.columns}
-::: {.column width="60%"}
-```{r}
-#| fig-width: 8
-#| fig-height: 5.4
-#| fig-alt: "Solde migratoire et solde naturel de la Grèce, en milliers de personnes par an, de 2000 à 2025, avec une bande grise de 2010 à 2018. La courbe bleue du solde migratoire, positive avant 2010, plonge jusqu'à −68 milliers (−68 052 personnes) en 2013, remonte près de zéro en 2016-2017, retombe en 2020-2021, puis monte à 54 en 2024. La courbe grise du solde naturel descend sous zéro à partir de 2011, jusqu'à −64 en 2022."
-graphe_soldes_demographiques(base_size = 24)
-```
-:::
-
-::: {.column width="40%"}
-- De 2010 à 2017, **282 633** personnes de plus sont parties qu'arrivées ; **68 052** en 2013.
-
-::: {.fragment}
-
-- Solde redevenu positif depuis 2022.
-- Depuis 2011, les décès dépassent chaque année les naissances.
-:::
-:::
-::::
-
-[Source : Eurostat ([demo_gind](https://ec.europa.eu/eurostat/databrowser/view/demo_gind/default/table)), téléchargé le 22/10/2026 ; 2025 provisoire.]{.wp-source}
-
-::: {.notes}
-2 h 23 – 2 h 25. Solde migratoire : arrivées moins départs ; solde naturel : naissances moins décès. Le solde migratoire est calculé par différence et absorbe les corrections des recensements de 2011 et 2021 : ne pas commenter 2021. La citation de la DG Trésor (« largement négatif » depuis 2010) vaut pour la crise, pas pour les années récentes. Question : quel lien faire avec le chômage des 15-24 ans, à 59,2 % en 2013 ? Transition : le coût social se voit aussi dans la rue.
+2 h 17 – 2 h 24. Source dans la légende du graphique : Eurostat (une_rt_a, lfsa_urgaed, lfst_r_lfu3rt). Plus le segment gris est long, plus le chômage du groupe a baissé depuis 2013 ; un point bleu loin à droite signale un groupe encore touché. Les taux par diplôme viennent d'un autre tableau, dont le total diffère un peu (27,5 % en 2013, au lieu de 27,8 %). Point de départ en 2008 : moins diplômés 7,5 %, supérieur 6,4 % ; Attique 6,7 %, Égée méridionale 8,4 %, Macédoine-Occidentale 12,5 %. Le chômage des femmes était déjà plus élevé avant la crise ; l'écart demeure (31,7 % contre 24,8 % en 2013 ; 11,2 % contre 7,0 % en 2025). Attique = Athènes ; Égée méridionale = îles touristiques ; Macédoine-Occidentale = nord-ouest. Toutes les régions plongent, inégalement. Question : quel groupe a connu la plus forte hausse, puis la plus forte décrue ? (Les 15-24 ans.) Quelle région reste la plus touchée en 2025 ? (Macédoine-Occidentale, 15,3 %.) Beaucoup de jeunes partent : de 2010 à 2017, le solde migratoire est « largement négatif », et la population vieillit (DG Trésor, 03/11/2025). Pauvreté : définition « Europe 2020 » (ilc_peps01) ; 27,5 % en 2025 selon une définition plus récente (ilc_peps01n), qui ne se compare pas directement. Dix ans après le référendum de juillet 2015, Le Temps (19/08/2025) note que l'économie « va mieux, mais une grande partie des habitants sont encore dans une situation difficile ». Question : pourquoi ne pas comparer 2014 et 2025 pour la pauvreté ? (Définitions différentes.) Transition : le coût social se voit aussi dans la rue.
 :::
 
 ## Athènes, 21 juin 2015 : le coût politique et social de l'austérité
@@ -861,16 +804,17 @@ graphe_soldes_demographiques(base_size = 24)
 :::
 
 ::: {.column width="40%"}
-- Manifestation contre l'austérité place Syntagma, deux semaines avant le référendum du 5 juillet sur les conditions posées par les créanciers.
-- Ce coût fait partie du bilan, au même titre que le PIB et la dette.
+- Place Syntagma, deux semaines avant le référendum sur les conditions des créanciers (5 juillet).
+- « Non » à 61,3 % ; accord de principe sur un troisième plan le 13 juillet ([Universalis](https://www.universalis.fr/evenement/5-30-juillet-2015-union-europeenne-grece-compromis-europeen-sur-un-troisieme-plan-d-aide-a-la-grece/)).
+- Ce coût fait partie du bilan.
 :::
 ::::
 
 ::: {.notes}
-2 h 25 – 2 h 26. Les mesures de l'austérité et la conditionnalité de l'aide ont un coût politique et social visible. Question : ce coût apparaît-il dans le ratio dette / PIB ? Transition : le bilan par agent, créanciers compris.
+2 h 24 – 2 h 26. Les mesures de l'austérité et la conditionnalité de l'aide ont un coût politique et social visible. Question : ce coût apparaît-il dans le ratio dette / PIB ? Transition : le bilan par agent, créanciers compris.
 :::
 
-## Par agent : fonctionnaires, retraités et jeunes perdent le plus {.smaller}
+## Par agent : fonctionnaires, retraités et jeunes perdent {.smaller}
 
 | Agent | Effet | Mécanisme |
 |---|---|---|
@@ -905,7 +849,27 @@ graphe_soldes_demographiques(base_size = 24)
 [Source : Eurostat ([gov_10dd_edpt1](https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table), [nama_10_gdp](https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table)), séries téléchargées le 21/10/2026 ; calculs du cours.]{.wp-source}
 
 ::: {.notes}
-2 h 30 – 2 h 32. Solde primaire : Eurostat, solde public + intérêts, calculs du cours. Avant de citer un chiffre, savoir ce qu'il mesure : la note du Trésor (03/11/2025) dit le PIB « légèrement inférieur » à son niveau d'avant-crise, sans préciser valeur ou volume ; en valeur, le PIB de 2024 n'est qu'à 0,4 % sous celui de 2008. Question : sans prêts, quelles options restaient à l'État grec ? Transition : la controverse, ce qui est et ce qui devrait être.
+2 h 30 – 2 h 31. Solde primaire : Eurostat, solde public + intérêts, calculs du cours. Question : sans prêts, quelles options restaient à l'État grec ? Transition : répondre à la question, objectif par objectif.
+:::
+
+## Réponse sur 2010-2018 : dette et croissance non, confiance en partie
+
+| Objectif | Pendant les plans (2010-2018) | En 2025 |
+|---|---|---|
+| Alléger la dette | Non : 147,8 % → 189,0 % du PIB | 145,4 % |
+| Retrouver la croissance | Non : PIB réel 2018 à −15,9 % de 2010 | 13,9 % sous 2008 |
+| Regagner la confiance | En partie : écart d'environ 6 points (2010), 21,0 (2012), 3,8 (2018) | 0,8 point |
+
+: {tbl-colwidths="[30,48,22]"}
+
+::: {.fragment}
+Choisir l'objectif est [normatif]{.normatif} ; vérifier s'il est atteint est [positif]{.positif}. L'effet d'un autre rythme reste inconnu.
+:::
+
+[Source : Eurostat, séries des diapos précédentes ; calculs du cours.]{.wp-source}
+
+::: {.notes}
+2 h 31 – 2 h 33. Faire répondre l'amphi ligne par ligne avant de commenter. Dette : la hausse a lieu malgré l'annulation de 2012 ; la forte baisse vient après 2020. Confiance : rechute en 2015. Question : qu'aurait-il fallu observer pour juger d'un autre rythme ? (La même Grèce sans ces plans : on ne l'observe pas.) Transition : la controverse.
 :::
 
 ## Controverse : le rythme de l'ajustement budgétaire grec
@@ -913,7 +877,7 @@ graphe_soldes_demographiques(base_size = 24)
 [**Analyse positive**]{.positif} (ce qui est : mécanismes et effets, vérifiables)
 
 - Le multiplicateur a été sous-estimé au début de la crise ([Blanchard et Leigh, 2013](https://www.aeaweb.org/articles?id=10.1257/aer.103.3.117)).
-- Le ratio a monté tant que r dépassait g, puis baissé vite avec la croissance et des excédents primaires.
+- r > g pousse le ratio à la hausse, mais ne dit pas tout : il baisse en 2012 et en 2015 (surtout des opérations hors solde).
 
 . . .
 
@@ -923,14 +887,14 @@ graphe_soldes_demographiques(base_size = 24)
 - Le **partage du fardeau** et la **conditionnalité** : créanciers ou contribuables ? un prêteur peut-il imposer des réformes ?
 
 ::: {.notes}
-2 h 32 – 2 h 36. Débat en amphi, 3 minutes, après le clic. Partage du fardeau : fallait-il annuler plus tôt une partie de la dette, au détriment des créanciers, plutôt que faire porter l'effort sur les contribuables et les fonctionnaires grecs ? Conditionnalité : est-il légitime qu'un prêteur impose des réformes à un État souverain, en échange de son argent ? Ces questions ne se tranchent pas par un calcul. Transition : les écoles en présence.
+2 h 33 – 2 h 36. Débat en amphi, 3 minutes, après le clic. Partage du fardeau : fallait-il annuler plus tôt une partie de la dette, au détriment des créanciers, plutôt que faire porter l'effort sur les contribuables et les fonctionnaires grecs ? Conditionnalité : est-il légitime qu'un prêteur impose des réformes à un État souverain, en échange de son argent ? Ces questions ne se tranchent pas par un calcul. Transition : les écoles en présence.
 :::
 
 ## Trois écoles : keynésiens, équivalence ricardienne, austérité expansive
 
 ::: {.incremental}
 - **Keynésiens** : en pleine récession, le multiplicateur est élevé ; l'austérité y est contre-productive.
-- **Équivalence ricardienne** ([Barro, 1974](https://doi.org/10.1086/260266)) : une baisse d'impôts financée par l'emprunt est compensée par l'épargne des ménages ; multiplicateur inférieur à 1.
+- **Équivalence ricardienne** ([Barro, 1974](https://doi.org/10.1086/260266)) : une baisse d'impôts financée par l'emprunt est compensée par l'épargne des ménages ; multiplicateur inférieur à 1. Les données européennes de 2010-2011 ([Blanchard et Leigh](https://www.aeaweb.org/articles?id=10.1257/aer.103.3.117)) ne vont pas dans ce sens.
 - **Austérité expansive** ([Giavazzi et Pagano, 1990](https://doi.org/10.1086/654131)) : au Danemark et en Irlande, dans les années 1980, une forte austérité a été suivie d'une reprise : un ajustement crédible peut rétablir la **confiance**.
 :::
 
@@ -941,6 +905,8 @@ graphe_soldes_demographiques(base_size = 24)
 ## Le cas grec penche du côté keynésien, sans condamner la consolidation
 
 - Le cas grec de 2010-2013 penche du côté keynésien : un multiplicateur élevé en pleine récession.
+- Les amortisseurs habituels, baisse des taux et dépréciation, manquent largement en zone euro ([FMI, 30/09/2010](https://www.imf.org/external/pubs/ft/survey/so/2010/RES093010A.htm)) : transposer avec prudence le cas danois ou irlandais.
+- Coupes d'ordinaire moins coûteuses que les hausses d'impôts, grâce aux baisses de taux (même étude).
 
 . . .
 
@@ -959,10 +925,10 @@ Le **Mécanisme européen de stabilité** (MES) a été créé en octobre 2012 p
 
 . . .
 
-Les deux premiers plans grecs ont précédé ce cadre ; le troisième (2015) en relève.
+Les deux premiers plans ont été lancés avant ces textes ; le règlement (UE) n° 472/2013 s'applique toutefois à la Grèce dès mai 2013 ([article 16](https://www.legislation.gov.uk/eur/2013/472/article/16)). Seul le troisième (2015) est financé par le MES.
 
 ::: {.notes}
-2 h 40 – 2 h 42. Le programme se prépare avec la Commission européenne, en lien avec la BCE et, le cas échéant, le FMI (règlement (UE) n° 472/2013 ; Parlement européen, fiche thématique n° 91, consultée le 21/10/2026). C'est le cadre juridique de la conditionnalité. Question : lequel des trois plans grecs relève du MES ? (Le troisième, 2015.) Transition : ce qu'il faut retenir.
+2 h 40 – 2 h 42. Le programme se prépare avec la Commission européenne, en lien avec la BCE et, le cas échéant, le FMI (règlement (UE) n° 472/2013 ; Parlement européen, fiche thématique n° 91, consultée le 21/10/2026). C'est le cadre juridique de la conditionnalité. Question : lequel des trois plans grecs est financé par le MES ? (Le troisième, 2015.) Transition : ce qu'il faut retenir.
 :::
 
 ## À retenir
@@ -972,11 +938,11 @@ Les deux premiers plans grecs ont précédé ce cadre ; le troisième (2015) en 
 - En 2010, les prévisions supposaient k ≈ 0,5 ; il était plutôt supérieur à 1.
 - Δd ≈ (r − g) × d − s : quand r dépasse g, la dette fait boule de neige.
 - À court terme, une coupe fait monter le ratio si k × d > 1.
-- « A marché » dépend de l'objectif, du rythme et de qui paie : un jugement [normatif]{.normatif}.
+- « A marché » ? Sur 2010-2018 : non pour la dette et la croissance, en partie pour la confiance ; autre rythme, effet inconnu. Choisir l'objectif et qui paie : [normatif]{.normatif}.
 :::
 
 ::: {.notes}
-2 h 42 – 2 h 44. Reprendre la question de départ : la dette grecque est montée de 147,8 % (2010) à 189,0 % (2018), puis, après le pic de 2020, est retombée à 145,4 % (2025) quand la croissance a dépassé le taux d'intérêt. Question : laquelle de ces cinq idées est normative ? (La dernière.) Vidéos à regarder chez soi, liens dans la page : Dessine-moi l'éco, « Austérité ou relance, comment ça marche ? » (3 min 03, 2013) ; Arte, Le Dessous des cartes, « Grèce : la fragile de l'UE » (11 min 58). Transition : le plan de dissertation.
+2 h 42 – 2 h 44. Reprendre la question de départ : la dette grecque est montée de 147,8 % (2010) à 189,0 % (2018), puis, après le pic de 2020, est retombée à 145,4 % (2025) quand la croissance a dépassé le taux d'intérêt. Question : dans la dernière idée, qu'est-ce qui est positif, qu'est-ce qui est normatif ? (Vérifier un objectif est positif ; le choisir est normatif.) Vidéos à regarder chez soi, liens dans la page : Dessine-moi l'éco, « Austérité ou relance, comment ça marche ? » (3 min 03, 2013) ; Arte, Le Dessous des cartes, « Grèce : la fragile de l'UE » (11 min 58). Transition : le plan de dissertation.
 :::
 
 ## Plan de dissertation : ce que dit l'outil, ce qu'il ne tranche pas
@@ -995,7 +961,7 @@ Les deux premiers plans grecs ont précédé ce cadre ; le troisième (2015) en 
 [**II. Ce qu'ils ne tranchent pas (normatif)**]{.normatif}
 
 - A. Le rythme, le partage du fardeau, la conditionnalité.
-- B. « A marché » : selon l'objectif (dette, croissance, confiance des prêteurs).
+- B. Quel objectif compte (dette, croissance, confiance) ; vérifier s'il est atteint reste positif.
 
 ::: {.notes}
 2 h 44 – 2 h 45. Dernière diapo. En I.B, ajouter : ou si l'excédent primaire dépasse (r − g) × d. Question : où placer le résultat de Blanchard et Leigh ? (En I.A.) La fiche Méthodo en ligne détaille la méthode de dissertation. Rappeler le prochain CM.

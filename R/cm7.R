@@ -636,6 +636,26 @@ stopifnot(
   all(range(subset(anticipations_cm7, serie == "previsionnistes_long_terme" & date >= as.Date("2024-01-01"))$valeur) >= 2.0),
   all(range(subset(anticipations_cm7, serie == "previsionnistes_long_terme" & date >= as.Date("2024-01-01"))$valeur) <= 2.05)
 )
+# Corrections du 23/12/2026 : chiffres ajoutés dans la page
+stopifnot(
+  # avant l'invasion (février 2022) et avant la guerre de 2026 (février)
+  proche(inflation_mois("2022-02", "EA", "energie"), 32),
+  proche(inflation_mois("2022-02", "EA", "hors_energie_alimentation"), 2.7),
+  proche(inflation_mois("2026-02"), 1.9), proche(inflation_mois("2026-09") - inflation_mois("2026-02"), 1.9),
+  proche(taux_reel(taux_en_vigueur("2026-02-28"), inflation_mois("2026-02")), 0.1),
+  # mois précédant chaque première hausse, hors énergie et alimentation
+  proche(inflation_mois("2022-06", "EA", "hors_energie_alimentation"), 3.7),
+  proche(inflation_mois("2026-05", "EA", "hors_energie_alimentation"), 2.6),
+  proche(inflation_mois("2023-10", "EA", "energie"), -11.2),
+  # taux réel d'octobre 2022 avec les anticipations des ménages : « environ −5 % »
+  proche(anticipation_mois("menages_12_mois", "2022-10"), 5.8),
+  proche(round(taux_reel(taux_en_vigueur("2022-10-31"), anticipation_mois("menages_12_mois", "2022-10"))), -5),
+  # crédits à l'habitat avant la première hausse ; accélération des salaires en 2023
+  proche(credit_mois("2022-01"), 1.12), proche(credit_mois("2022-06"), 1.35),
+  proche(round(sal_trim("2023-Q3"), 1), 4.7), sal_trim("2023-Q3") > sal_trim("2022-Q4"),
+  # sur les 4,50 points de 2022-2023, 2,50 séparent −0,50 % du départ de 2026 (2,00 %)
+  proche(taux_en_vigueur("2026-06-16") - taux_en_vigueur("2022-07-26"), 2.5)
+)
 # Inflation des 21 pays (@fig-inflation-pays) : mêmes chiffres que ipch_cm7 pour la zone
 # euro et les quatre grands pays ; taux de dépôt en vigueur fin septembre 2026 ; taux réel
 # ex post négatif partout sauf à Malte (+0,1 %) ; extrême : Lituanie (6,1 %, −3,6 %).

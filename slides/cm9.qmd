@@ -22,7 +22,7 @@ source(here::here("R/cm9.R"))   # même fichier que la page de cours
 
 ::: {.fragment}
 - Droit moyen américain : 4,9 % en janvier 2025, **24,2 %** le 2 avril, environ 15 % en février 2026.
-- Recettes douanières : 202,4 Md\$ (exercice 2025), 317,8 Md\$ (2026), **+57 %**.
+- Recettes douanières brutes : 202,4 Md\$ (exercice 2025), 317,8 Md\$ (2026), **+57 %**.
 :::
 
 ::: {.fragment}
@@ -59,7 +59,7 @@ graphe_droit_effectif(base_size = 24)
 ::: {.incremental}
 - Droits perçus ÷ importations de biens : **2,6 %** en 2024, **8,0 %** en 2025.
 - Le plus haut depuis 1946 (9,7 %), loin du pic de 1933 (**18,7 %**).
-- Plus bas que le droit moyen (24,2 %) : les achats se détournent des produits taxés.
+- Plus bas que le droit moyen (24,2 %), en partie parce que les achats se détournent des produits taxés ; exemptions et retards jouent aussi.
 :::
 :::
 ::::
@@ -67,7 +67,7 @@ graphe_droit_effectif(base_size = 24)
 [Source : [BEA, comptes nationaux, via FRED, consulté le 22/10/2026](https://fred.stlouisfed.org/series/B235RC1A027NBEA) ; calcul de l'auteur.]{.wp-source}
 
 ::: {.notes}
-0 h 05 – 0 h 08. Une conséquence du 2 avril, vue sur un siècle. Lecture : le droit effectivement perçu triple en un an. Ce droit effectif n'est pas le droit moyen de Guimbard : il est plus bas parce que les achats se détournent des produits les plus taxés, que certains produits sont exemptés et que les droits sont versés avec retard ; l'écart entre les deux mesures est lui-même un effet du droit. Le pic de 1933 suit la loi Smoot-Hawley de 1930. Moyenne annuelle : elle lisse les variations à l'intérieur de 2025. Question à l'amphi : pourquoi le droit effectivement payé est-il plus bas que le droit affiché ? Transition : deux questions précises.
+0 h 05 – 0 h 08. Une conséquence du 2 avril, vue sur un siècle. Lecture : le droit effectivement perçu triple en un an. Ce droit effectif n'est pas le droit moyen de Guimbard : il est plus bas en partie parce que les achats se détournent des produits les plus taxés ; certains produits sont aussi exemptés et les droits sont versés avec retard. Un écart existait avant la hausse (2,6 % en 2024, 4,9 % de droit moyen en janvier 2025). Le pic de 1933 suit la loi Smoot-Hawley de 1930. Moyenne annuelle : elle lisse les variations à l'intérieur de 2025. Question à l'amphi : pourquoi le droit effectivement payé est-il plus bas que le droit affiché ? Transition : deux questions précises.
 :::
 
 ## Objectifs affichés, coûts réels : deux questions et deux outils
@@ -274,52 +274,39 @@ A vend 20 t de blé à B contre 20 lots. A consomme 40 t et 20 lots (au lieu de 
 ::: {.incremental}
 - **Ricardo** : le pays gagne à l'échange.
 - **Heckscher et Ohlin** : tous ses habitants ne gagnent pas.
-- Dans un pays riche en travail qualifié, l'ouverture profite aux ingénieurs et pèse sur les ouvriers, d'abord dans les industries concurrencées.
+- Dans un pays riche en travail qualifié, l'ouverture profite aux ingénieurs et pèse sur tous les ouvriers, quel que soit leur secteur (le travail y est mobile).
 - Un droit de douane, de même, **déplace des gains et des pertes** entre des groupes.
 :::
 
 ::: {.notes}
-0 h 50 – 0 h 53. Ce point prépare les effets de répartition : les perdants de l'ouverture sont concentrés, donc audibles. Question à l'amphi : qui sont les perdants de l'ouverture dans un pays comme la France ? Transition : trois choses franchissent les frontières, des biens, des capitaux, des personnes ; laquelle les États freinent-ils par un droit de douane ?
+0 h 50 – 0 h 53. Ce point prépare les effets de répartition : les pertes se concentrent quand le travail change difficilement de métier et de région. Question à l'amphi : qui sont les perdants de l'ouverture dans un pays comme la France ? Transition : trois choses franchissent les frontières, des biens, des capitaux, des personnes ; laquelle les États freinent-ils par un droit de douane ?
 :::
 
-## Le commerce double, les migrants restent sous 4 % de la population
+## Trois mobilités : si le bien est freiné, le capital peut suivre
 
 :::: {.columns}
 ::: {.column width="55%"}
 ```{r}
 #| fig-width: 8
 #| fig-height: 6.5
-#| fig-alt: "Trois graphiques en lignes superposés, Monde, 1970 à 2024. En haut, en bleu, le commerce passe de 25,8 % du PIB en 1970 à 56,7 % en 2024. Au milieu, en ambre, les entrées d'investissements directs étrangers culminent à 5,3 % du PIB en 2007 et valent 1,2 % en 2024. En bas, en rouge, le stock de migrants passe de 2,9 % de la population mondiale en 1990 à 3,7 % en 2024, courbe presque plate."
+#| fig-alt: "Trois graphiques en lignes superposés, Monde, 1970 à 2024. En haut, en bleu, le commerce de biens et de services passe de 25,8 % du PIB en 1970 à 56,7 % en 2024. Au milieu, en ambre, les entrées d'investissements directs étrangers culminent à 5,3 % du PIB en 2007 et valent 1,2 % en 2024. En bas, en rouge, le stock de migrants passe de 2,9 % de la population mondiale en 1990 à 3,7 % en 2024, courbe presque plate."
 graphe_mobilites(base_size = 24)
 ```
 :::
 
 ::: {.column width="45%"}
 ::: {.incremental}
-- Trois mobilités, trois barrières : **droit de douane** (biens), **contrôle des capitaux**, **politique migratoire**.
-- Commerce : **25,8 %** du PIB mondial en 1970, **56,7 %** en 2024.
-- **IDE** : achat ou création d'entreprise à l'étranger. **5,3 %** en 2007, **1,2 %** en 2024.
-- Migrants : **2,9 %** (1990), **3,7 %** (2024).
+- Barrières : **droit de douane** (biens), **contrôle des capitaux**, **politique migratoire**.
+- **Mundell** (1957) : commerce et mobilité des facteurs sont **substituts**.
+- Lave-linge, 2018 : droit américain, puis des fabricants étrangers **produisent sur place**.
 :::
 :::
 ::::
 
-[Source : Banque mondiale, WDI, Monde : [commerce](https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS), [IDE](https://data.worldbank.org/indicator/BX.KLT.DINV.WD.GD.ZS), [migrants](https://data.worldbank.org/indicator/SM.POP.TOTL.ZS) (15/12/2026).]{.wp-source}
+[Sources : Banque mondiale, WDI, Monde : [commerce](https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS), [IDE](https://data.worldbank.org/indicator/BX.KLT.DINV.WD.GD.ZS), [migrants](https://data.worldbank.org/indicator/SM.POP.TOTL.ZS) (15/12/2026) ; [Mundell, 1957](https://www.jstor.org/stable/i304604) ; [American Economic Association](https://www.aeaweb.org/research/washing-machines-2018-tariffs-effect).]{.wp-source}
 
 ::: {.notes}
-0 h 53 – 0 h 56. Trois choses franchissent les frontières : des biens, des capitaux, des personnes. Le droit de douane est la barrière sur la première. Les IDE (investissements directs étrangers) sont l'achat ou la création d'une entreprise à l'étranger par une entreprise d'un autre pays ; le stock de migrants, les personnes vivant hors de leur pays de naissance. Précautions : unités différentes (deux flux rapportés au PIB, un stock rapporté à la population), on compare les tendances ; IDE très volatils ; migrants : un stock, connu tous les cinq ans puis en 2024 ; l'année 2025 est exclue, car l'agrégat mondial n'y couvre qu'une partie des pays. Question : laquelle des trois mobilités est la plus encadrée par les États ? Transition : théorie de Mundell, et ce que l'on sait des migrations.
-:::
-
-## Mundell (1957) : commerce et mobilité des facteurs sont substituables
-
-::: {.incremental}
-- **Mundell** ([1957](https://www.jstor.org/stable/i304604)) : dans le modèle de Heckscher et Ohlin, exporter des biens riches en travail revient à **exporter du travail**. Si l'un est bloqué, l'autre prend le relais.
-- **Capitaux** : un déficit commercial a pour contrepartie une **entrée de capitaux**.
-- **Travail** : selon [Clemens (2011)](https://doi.org/10.1257/jep.25.3.83), les gains d'une mobilité accrue seraient très élevés. Effet sur les salaires des natifs : faible en moyenne, mais débattu, entre [Card (1990)](https://doi.org/10.1177/001979399004300205) et [Borjas (2017)](https://doi.org/10.1177/0019793917692945).
-:::
-
-::: {.notes}
-0 h 56 – 0 h 59. Mundell, « International Trade and Factor Mobility », American Economic Review, 47(3), 321-335. Capitaux : le reste du monde prête ou investit la différence ; on y revient avec le déficit bilatéral dans la controverse. Clemens : supprimer les barrières à la migration rapporterait des fractions importantes du PIB mondial, un à deux ordres de grandeur de plus que la suppression des barrières restantes sur les biens et les capitaux. Mariel : 125 000 réfugiés cubains à Miami en 1980 ; Card ne trouve aucun effet sur les salaires des moins qualifiés ; Borjas, en comparant les seuls non-diplômés du secondaire, une baisse de 10 à 30 %. Question : qui gagne et qui perd de la mobilité du travail ? (Migrants et employeurs gagnent ; les natifs les plus substituables peuvent perdre.) Transition : revenons à la barrière sur les biens, le droit de douane.
+0 h 53 – 0 h 59. Exportations plus importations de biens et de services : 25,8 % du PIB mondial en 1970, 56,7 % en 2024 ; un ratio, non une part, chaque échange comptant deux fois. IDE (achat ou création d'une entreprise à l'étranger) : 5,3 % en 2007, 1,2 % en 2024. Migrants : 2,9 % de la population mondiale en 1990, 3,7 % en 2024 ; un stock, connu tous les cinq ans puis en 2024 ; 2025 est exclue, agrégat incomplet. Mundell : dans le modèle de Heckscher et Ohlin, exporter des biens riches en travail revient à exporter du travail ; si l'un est bloqué, l'autre prend le relais. Lave-linge : environ 1 800 emplois créés, pour environ 1,5 milliard de dollars par an de surcoût aux consommateurs, soit 815 000 \$ par emploi (Flaaen, Hortaçsu et Tintelnot, 2020). Le reste (capitaux, travail, Mariel) est dans le complément de la page. Question : pourquoi une entreprise étrangère installe-t-elle une usine dans le pays qui la taxe ? Transition : la barrière sur les biens, le droit de douane.
 :::
 
 ## Droit de douane : une taxe sur un bien importé
@@ -545,10 +532,10 @@ Un droit de 10 € par tee-shirt importé : qui le paie ?
 
 . . .
 
-Un grand pays gagne à un droit modéré si l'étranger paie plus que la perte sèche, sans représailles.
+Avec une baisse de **2 €**, l'étranger paierait **88 M€** pour **64 M€** de perte sèche : le pays gagnerait, sans représailles.
 
 ::: {.notes}
-1 h 39 – 1 h 43. Encore faut-il que les fournisseurs baissent vraiment leurs prix et que leurs gouvernements ne répliquent pas : c'est ce que mesurent les études empiriques. Question : les États-Unis sont-ils un grand pays ? Pariez avant de voir les données. Transition : les droits américains de 2025-2026.
+1 h 39 – 1 h 43. Baisse de 2 € : prix intérieur 28 €, importations 44 millions, l'étranger paie 2 × 44 = 88 M€, perte sèche 8 × 8 ÷ 2 × 2 = 64 M€, gain de 24 M€. Encore faut-il que les fournisseurs baissent vraiment leurs prix et que leurs gouvernements ne répliquent pas : c'est ce que mesurent les études empiriques. Question : les États-Unis sont-ils un grand pays ? Pariez avant de voir les données. Transition : les droits américains de 2025-2026.
 :::
 
 ## Droits américains 2025-2026 : des taux qui changent vite
@@ -579,15 +566,16 @@ Le droit sert aussi de **menace** : il a aidé à conclure plusieurs accords, do
 ::: {.incremental}
 - **Part payée par les exportateurs étrangers** : 6 % (janvier-août 2025), 8 % (septembre-octobre), 14 % (novembre).
 - **Part payée aux États-Unis** : 94 %, 92 %, puis 86 %.
+- **Lecture** : le petit pays est une bonne première approximation, mais la part étrangère monte.
 :::
 
 [Source : [Amiti, Flanagan, Heise et Weinstein, *Liberty Street Economics*, 12/02/2026](https://libertystreeteconomics.newyorkfed.org/2026/02/who-is-paying-for-the-2025-u-s-tariffs/).]{.wp-source}
 
 ::: {.notes}
-1 h 48 – 1 h 51. Des économistes de la Réserve fédérale de New York comparent les prix hors droit des produits taxés et non taxés. Près de 90 % du fardeau retombe sur les entreprises et les consommateurs américains. Même pour un pays aussi grand que les États-Unis, le modèle du petit pays décrit bien ce qui s'est passé. Question : qui avait parié « grand pays » ? Transition : ce que montrent les indices de prix.
+1 h 48 – 1 h 51. Des économistes de la Réserve fédérale de New York comparent les prix hors droit des produits taxés et non taxés. Près de 90 % du fardeau retombe sur les entreprises et les consommateurs américains. En première approximation, le modèle du petit pays décrit bien 2025, mais la part étrangère monte. Question : qui avait parié « grand pays » ? Transition : ce que montrent les indices de prix.
 :::
 
-## Prix américains : importations hors droit stables, biens de consommation en hausse
+## Prix américains : importations hors droit sans baisse, biens en hausse
 
 :::: {.columns}
 ::: {.column width="60%"}
@@ -602,13 +590,14 @@ graphe_prix_import(base_size = 24)
 ::: {.column width="40%"}
 ::: {.incremental}
 - Janvier à septembre 2025 : prix hors droit des importations **inchangés** (indice 129,8 aux deux dates).
-- Prix à la consommation des biens : **+1,0 %**, contre −0,6 % sur la même période de 2024.
+- Biens de consommation : **+1,0 %**, contre −0,6 % un an plus tôt.
+- Septembre 2026 : importations à **106,0**, biens à 101,7.
 :::
 :::
 ::::
 
 ::: {.notes}
-1 h 51 – 1 h 55. Lecture : si l'étranger payait le droit, la courbe bleue baisserait après le 2 avril 2025 ; elle reste plate, tandis que la courbe ambre monte. Bleu : prix des biens importés hors carburants, mesurés sans le droit, donc ce que reçoit l'exportateur ; ambre : biens hors alimentation et énergie. L'indice couvre tous les biens importés, taxés ou non. Pas de relevé en octobre 2025 (fermeture de l'administration fédérale). De décembre 2025 à septembre 2026, prix hors droit +5,2 % : la figure ne dit pas pourquoi, mais elle ne montre toujours pas d'exportateurs qui baissent leurs prix. Calculs de l'auteur sur le BLS. Transition : à quelle vitesse le droit passe-t-il dans les prix de détail ?
+1 h 51 – 1 h 55. Lecture : si l'étranger payait le droit, la courbe bleue baisserait après le 2 avril 2025 ; elle reste plate de janvier à septembre 2025, tandis que la courbe ambre monte ; la bleue monte ensuite à son tour, et, depuis avril 2025, elle n'est jamais sous son niveau de janvier 2025. Bleu : prix des biens importés hors carburants, mesurés sans le droit, donc ce que reçoit l'exportateur ; ambre : biens hors alimentation et énergie. L'indice couvre tous les biens importés, taxés ou non. Pas de relevé en octobre 2025 (fermeture de l'administration fédérale). De décembre 2025 à septembre 2026, prix hors droit +5,2 % : la figure ne dit pas pourquoi, mais elle ne montre toujours pas d'exportateurs qui baissent leurs prix. Calculs de l'auteur sur le BLS. Transition : à quelle vitesse le droit passe-t-il dans les prix de détail ?
 :::
 
 ## Du droit aux prix à la consommation : un passage en un an
@@ -617,13 +606,13 @@ graphe_prix_import(base_size = 24)
 - **Prix à l'importation** : ils réagissent presque un pour un dès le premier mois.
 - **Prix des biens de consommation** : un point de droit en plus les fait monter d'environ **0,25 %** au bout d'un an, quand l'effet est complet.
 - **Pourquoi moins que le droit** : les biens importés ne sont qu'une partie de la consommation ; un tee-shirt en magasin contient aussi du transport, des loyers et des salaires du pays.
-- **Février 2026** : les droits ajoutent **2,9 points** à l'inflation des biens.
+- **Février 2026** : **+2,9 points** d'inflation des biens dus aux droits (panier de 67 catégories de biens hors pétrole).
 :::
 
 [Source : [Amiti, Heise et Weinstein, *Liberty Street Economics*, 06/10/2026](https://libertystreeteconomics.newyorkfed.org/2026/10/how-fast-do-tariffs-pass-through-into-consumer-prices/).]{.wp-source}
 
 ::: {.notes}
-1 h 55 – 1 h 59. Sans les droits, les prix de ces biens auraient légèrement baissé en février 2026. Question : un droit de 10 points, combien sur les prix des biens au bout d'un an ? (Environ 2,5 %.) Transition : la recette, aire c, en données.
+1 h 55 – 1 h 59. Sans les droits, les prix de ces biens auraient légèrement baissé en février 2026 ; ce panier n'est pas l'indice de la diapo précédente. Question : un droit de 10 points, combien sur les prix des biens au bout d'un an ? (Environ 2,5 %.) Transition : la recette, aire c, en données.
 :::
 
 ## Recettes douanières américaines : quadruplées, puis amputées par les remboursements
@@ -642,6 +631,7 @@ graphe_recettes_douane(base_size = 24)
 ::: {.incremental}
 - Recettes brutes **multipliées par quatre** entre l'automne 2024 et l'automne 2025.
 - Après l'arrêt du 20/02/2026, les remboursements rendent les recettes nettes **négatives** de mai à juillet 2026.
+- Exercice 2026, recettes nettes en recul : de 194,9 à **173,2 Md\$** (−11 %).
 :::
 :::
 ::::
@@ -680,7 +670,7 @@ graphe_part_douane(base_size = 24)
 ## Remboursements : l'argent rendu va aux importateurs
 
 ::: {.incremental}
-- Écart entre recettes brutes et nettes, surtout des remboursements : **7,5 Md\$** sur l'exercice 2025, **145 Md\$** sur l'exercice 2026.
+- Remboursements : **7,5 Md\$** sur l'exercice 2025, **145 Md\$** sur l'exercice 2026.
 - La Cour du commerce international a ordonné de rembourser les **importateurs**, qui ont versé les droits.
 - Pour beaucoup, les entreprises qui ont répercuté la hausse sur leurs clients n'ont droit à aucun remboursement.
 :::
@@ -690,7 +680,7 @@ graphe_part_douane(base_size = 24)
 Qui a supporté le droit : question [**positive**]{.positif}. Qui doit être remboursé : question [**normative**]{.normatif}, que tranchent le droit et les tribunaux.
 
 ::: {.notes}
-2 h 04 – 2 h 07. Calcul de l'auteur sur le *Monthly Treasury Statement* (21/10/2026) ; Bouët, Blog du CEPII, 27/03/2026 ; Deysine, *The Conversation*, 23/02/2026. Environ 165 Md\$ à rembourser à 330 566 importateurs. Les importateurs ont pu répercuter une partie du droit sur leurs clients. Question : un consommateur qui a payé plus cher sera-t-il remboursé ? Transition : qui gagne et qui perd, groupe par groupe.
+2 h 04 – 2 h 07. Calcul de l'auteur sur le *Monthly Treasury Statement* (21/10/2026) ; Bouët, Blog du CEPII, 27/03/2026 ; Deysine, *The Conversation*, 23/02/2026. Environ 165 Md\$ à rembourser à 330 566 importateurs ; droits perçus de février 2025 à février 2026, donc en partie sur l'exercice précédent ; ouverture du guichet prévue le 20 avril 2026. Les importateurs ont pu répercuter une partie du droit sur leurs clients. Question : un consommateur qui a payé plus cher sera-t-il remboursé ? Transition : qui gagne et qui perd, groupe par groupe.
 :::
 
 ## En part du revenu, les droits pèsent trois fois plus sur les ménages modestes
@@ -710,15 +700,15 @@ graphe_cout_droits_deciles(base_size = 24)
 - 10 % les plus modestes : **1,3 %** du revenu, environ 490 \$ par an.
 - 10 % les plus aisés : **0,4 %**, environ 2 100 \$.
 - En dollars, les aisés paient plus ; en part du revenu, les modestes paient **trois fois plus**.
-- *Mécanisme* : les modestes dépensent tout leur revenu, surtout en biens (**48,9 %** contre 15,6 %, BLS 2023).
+- *Mécanisme* : les ménages modestes dépensent tout leur revenu.
 :::
 :::
 ::::
 
-[Sources : [Yale Budget Lab, 24/08/2026](https://budgetlab.yale.edu/research/state-us-tariffs) ; [Tax Policy Center, 11/09/2026](https://taxpolicycenter.org/features/tracking-trump-tariffs) ; [BLS, *Consumer Expenditure Surveys*, téléchargé le 23/10/2026](https://www.bls.gov/cex/tables.htm), calcul de l'auteur.]{.wp-source}
+[Sources : [Yale Budget Lab, 24/08/2026](https://budgetlab.yale.edu/research/state-us-tariffs) ; [Tax Policy Center, 11/09/2026](https://taxpolicycenter.org/features/tracking-trump-tariffs)]{.wp-source}
 
 ::: {.notes}
-2 h 07 – 2 h 10. Repère de 2018-2019 : les droits relevés en 2018 et en 2019 devaient coûter 831 \$ par an à un ménage américain typique, hors représailles ([Amiti, Redding et Weinstein, *Liberty Street Economics*, 23/05/2019](https://libertystreeteconomics.newyorkfed.org/2019/05/new-china-tariffs-increase-costs-to-us-households/)). Comme une taxe sur les biens de consommation, un tel droit pèse plus, en part du revenu, sur les ménages qui dépensent tout leur revenu. Les données le confirment : en 2023, les biens représentent 48,9 % du revenu après impôt des 20 % de ménages les plus modestes, 15,6 % de celui des 20 % les plus aisés (BLS, calcul de l'auteur). Les ménages qui épargnent une partie de leur revenu sont moins touchés en proportion. Les biens comptés : alimentation à domicile, alcools, produits d'entretien, meubles et équipement du logement, habillement, achats de véhicules ; tous ne sont pas importés. Le revenu des plus modestes est sous-estimé dans l'enquête, ce qui grossit le 48,9 % ; la baisse se lit aussi du 2e au 5e quintile (26,8 % à 15,6 %). Question : un étudiant qui dépense tout ce qu'il gagne est-il plus ou moins touché, en part de son revenu ? Figure : droits en vigueur au 24/08/2026, après report des achats vers d'autres fournisseurs ; coût en % du revenu après impôts et transferts. En dollars, les riches paient plus ; en part du revenu, les modestes paient plus, parce qu'ils dépensent presque tout leur revenu (dernier point). Selon une autre méthode, l'écart est plus faible. Objection : le Tax Policy Center, qui répartit la charge selon le revenu plutôt que selon la consommation, trouve 0,8 point d'impôt en plus pour les 20 % les plus modestes contre 0,6 point pour les 20 % les plus aisés. Estimations faites avant coup, qui supposent que les droits passent dans les prix ; les chiffres changent à chaque mise à jour, d'où la date. Question : pourquoi un ménage aisé peut-il payer plus en dollars et moins en part de son revenu ? Transition : les entreprises qui achètent des biens importés.
+2 h 07 – 2 h 10. Comme une taxe sur les biens de consommation, un droit de douane pèse plus, en part du revenu, sur les ménages qui dépensent tout leur revenu que sur ceux qui en épargnent une partie. Question : un étudiant qui dépense tout ce qu'il gagne est-il plus ou moins touché, en part de son revenu ? Figure : droits en vigueur au 24/08/2026, après report des achats vers d'autres fournisseurs ; coût en % du revenu après impôts et transferts. Selon une autre méthode, l'écart est plus faible. Objection : le Tax Policy Center, qui répartit la charge selon le revenu plutôt que selon la consommation, trouve un écart plus faible. Estimations faites avant coup, qui supposent que les droits passent dans les prix ; les chiffres changent à chaque mise à jour, d'où la date. Question : pourquoi un ménage aisé peut-il payer plus en dollars et moins en part de son revenu ? Transition : les entreprises qui achètent des biens importés.
 :::
 
 ## Chaîne de valeur : un bien franchit plusieurs frontières
@@ -836,18 +826,19 @@ graphe_export_ue_usa(base_size = 24)
 2 h 19 – 2 h 22. D'abord, à l'oral, les générations : l'argument de l'industrie naissante est un pari ; les consommateurs d'aujourd'hui paient plus cher pour qu'une industrie devienne compétitive demain, et ce pari n'est gagnant que si ce gain existe et si la protection est retirée ensuite. Il revient dans la controverse avec List. Question : qui décide qu'une protection doit être retirée, et quand ? Puis l'étranger : les exportateurs qui perdent leurs ventes perdent leur surplus ; en 2025, l'UE a vendu pour 554,7 Md€ de biens aux États-Unis. Graphique : données corrigées des variations saisonnières et des jours ouvrables. Le total annuel de 2025 (554,7 Md€) dépasse celui de 2024 (535,6 Md€) parce qu'il est gonflé par les livraisons anticipées du premier trimestre ; la baisse n'apparaît qu'en mensuel (les 382,9 et 407,7 Md€ sont des valeurs brutes). Une chronologie, pas l'effet du seul droit : le taux de change de l'euro et la conjoncture américaine jouent aussi. Septembre 2025 (51,4 Md€) est un mois atypique, que ces données n'expliquent pas. Question : pourquoi un exportateur livre-t-il en mars ce qu'il aurait vendu en mai ? Transition : un droit de douane d'un autre type, pour le climat.
 :::
 
-## MACF : un droit de douane pour le climat, aux perdants éloignés
+## MACF : un prélèvement à la frontière d'abord pour le climat
 
 ::: {.incremental}
-- **Fuite de carbone** : l'UE fait payer le carbone à ses industriels ; produire hors de l'UE, puis y exporter, devient tentant.
-- Le **mécanisme d'ajustement carbone aux frontières** (MACF) fait payer aux importations le carbone émis pour les produire, au prix des quotas européens : régime définitif depuis le 1^er^ janvier 2026 (ciment, acier, aluminium, engrais, électricité, hydrogène), payant en 2027.
-- Il vise à faire payer le **même prix** au carbone européen et importé. Ses perdants sont loin : le **Mozambique** tire de l'aluminium environ **un sixième** de ses exportations (2023), vendu presque tout à l'UE. Deux économistes de l'AFD proposent d'en exempter les pays les moins avancés.
+- **Fuite de carbone** : produire hors de l'UE, sans prix du carbone, puis y exporter.
+- Le **mécanisme d'ajustement carbone aux frontières** (MACF) fait payer aux importations leur carbone, au prix des quotas européens ; définitif depuis le 1^er^ janvier 2026, payant en 2027.
+- Perdants lointains : en 2023, le **Mozambique** tirait de l'aluminium **un sixième** de ses exportations.
+- Sa fonderie Mozal est toutefois **à l'arrêt** depuis mars 2026, faute d'électricité abordable.
 :::
 
-[Sources : [Commission européenne](https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en) ; [Mayer Brown](https://www.mayerbrown.com/en/insights/publications/2025/10/eu-adopts-cbam-simplification-regulation-10-key-amendments-and-challenges-ahead) ; [Godin et al.](https://theconversation.com/un-ajustement-carbone-aux-frontieres-de-lue-nest-pas-sans-risque-pour-les-pays-les-plus-pauvres-197218) ; [Comtrade](https://comtradeplus.un.org/) ; [Comext](https://ec.europa.eu/eurostat/comext/newxtweb/) (22/10/2026).]{.wp-source}
+[Sources : [Commission européenne](https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en) ; [Mayer Brown](https://www.mayerbrown.com/en/insights/publications/2025/10/eu-adopts-cbam-simplification-regulation-10-key-amendments-and-challenges-ahead) ; [Godin et al.](https://theconversation.com/un-ajustement-carbone-aux-frontieres-de-lue-nest-pas-sans-risque-pour-les-pays-les-plus-pauvres-197218) ; [Comtrade](https://comtradeplus.un.org/) ; [Comext](https://ec.europa.eu/eurostat/comext/newxtweb/) (22/10/2026) ; [Business Day, 16/03/2026](https://www.businessday.co.za/companies/company-strategy/2026-03-16-south32-puts-mozal-aluminium-on-care-and-maintenance-amid-power-woes/).]{.wp-source}
 
 ::: {.notes}
-2 h 22 – 2 h 26. De 2023 à 2025, phase de simple déclaration. Les certificats pour les importations de 2026 sont vendus à partir du 1er février 2027 ; pour le ciment, l'acier, l'aluminium et les engrais, seuls les importateurs de plus de 50 tonnes par an sont concernés. On retrouve l'incidence : qui supporte le MACF dépend de qui voit son prix changer, ici les producteurs d'aluminium du Mozambique. Question : le MACF protège-t-il une industrie ou le climat ? Exempter les pays les moins avancés, est-ce une question positive ou normative ? Transition : le bilan, secteur par secteur.
+2 h 22 – 2 h 26. De 2023 à 2025, phase de simple déclaration. Les certificats pour les importations de 2026 sont vendus à partir du 1er février 2027 ; pour le ciment, l'acier, l'aluminium et les engrais, seuls les importateurs de plus de 50 tonnes par an sont concernés. En partie un droit de douane : payé sur les importations, mais il vise le même prix du carbone ici et là-bas. Ses produits : ciment, acier, aluminium, engrais, électricité, hydrogène. L'UE achetait presque tout l'aluminium du Mozambique ; l'arrêt de Mozal tient à l'électricité, non au MACF. Deux économistes de l'AFD proposent d'exempter les pays les moins avancés. On retrouve l'incidence : qui supporte le MACF dépend de qui voit son prix changer. Question : le MACF protège-t-il une industrie ou le climat ? Exempter les pays les moins avancés, est-ce une question positive ou normative ? Transition : le bilan, secteur par secteur.
 :::
 
 ## Protection douanière : gains concentrés, coûts dispersés
@@ -869,7 +860,7 @@ graphe_export_ue_usa(base_size = 24)
 [Sources : page de cours, tableau des gagnants et des perdants ; [GAO-22-468, 2021](https://www.gao.gov/products/gao-22-468).]{.wp-source}
 
 ::: {.notes}
-2 h 26 – 2 h 29. Les gains sont concentrés : quelques producteurs, dans quelques régions, gagnent beaucoup chacun et ont intérêt à s'organiser pour réclamer la protection. Les pertes sont dispersées : des millions de ménages perdent chacun une petite somme. Industries qui achètent de l'acier : en 2018-2019, les plus exposées aux droits ont perdu des emplois par rapport aux autres (Flaaen et Pierce, 2019). Lave-linge, 2018 : prix en hausse de près de 12 %, sèche-linge non taxés autant (Flaaen, Hortaçsu et Tintelnot, 2020). Aides de 2018-2019 : compensation inégale ; en 2019, le maïs reçoit environ 3 Md\$ de plus que le dommage estimé, le soja, le sorgho et le coton moins. Dans la page : exportateurs européens, pays tiers non visés, Mozambique, et l'abrogation des *Corn Laws* en 1846 (les propriétaires fonciers perdent 3 à 5 % de leur revenu, les 90 % les moins riches gagnent ; Irwin et Chepeliev, 2020). Question : pourquoi des millions de consommateurs perdants pèsent-ils moins qu'une poignée d'aciéries ? Transition : savoir qui gagne ne dit pas s'il faut protéger ; c'est la controverse.
+2 h 26 – 2 h 29. Les gains sont concentrés : quelques producteurs, dans quelques régions, gagnent beaucoup chacun et ont intérêt à s'organiser pour réclamer la protection. Les pertes sont dispersées : des millions de ménages perdent chacun une petite somme. Industries qui achètent de l'acier : en 2018-2019, les plus exposées aux droits ont perdu des emplois par rapport aux autres (Flaaen et Pierce, 2019). Lave-linge, 2018 : prix en hausse de près de 12 %, sèche-linge non taxés autant (Flaaen, Hortaçsu et Tintelnot, 2020). Aides de 2018-2019 : compensation inégale ; en 2019, le maïs reçoit environ 3 Md\$ de plus que le dommage estimé, le soja, le sorgho et le coton moins. Dans la page : exportateurs européens, pays tiers non visés, Mozambique. Question : pourquoi des millions de consommateurs perdants pèsent-ils moins qu'une poignée d'aciéries ? Transition : savoir qui gagne ne dit pas s'il faut protéger ; c'est la controverse.
 :::
 
 ## Controverse : protéger ses producteurs, ce qui est et ce qui devrait être
@@ -886,7 +877,7 @@ graphe_export_ue_usa(base_size = 24)
 - Quel poids donner au **pouvoir d'achat**, aux **emplois** et aux **territoires**, au **rapport de force**, à la **dépendance**, au **climat** ?
 
 ::: {.notes}
-2 h 29 – 2 h 33. Sources du positif : Amiti et al., 2019 ; *Liberty Street Economics*, 12/02/2026. Normatif : savoir qui paie ne dit pas si l'objectif affiché vaut ce qu'il coûte. Rapport de force face au risque de représailles ; dépendance envers un fournisseur étranger en cas de crise ; climat quand le droit porte sur le carbone importé. Débat en amphi, 3 minutes, après le clic : quel poids donnez-vous à chacun ? Transition : un argument positif souvent mal posé, le déficit.
+2 h 29 – 2 h 31. Sources du positif : Amiti et al., 2019 ; *Liberty Street Economics*, 12/02/2026. Normatif : savoir qui paie ne dit pas si l'objectif affiché vaut ce qu'il coûte. Rapport de force face au risque de représailles ; dépendance envers un fournisseur étranger en cas de crise ; climat quand le droit porte sur le carbone importé. Débat en amphi, 1 minute, après le clic : quel poids donnez-vous à chacun ? Transition : un argument positif souvent mal posé, le déficit.
 :::
 
 ## [Analyse positive]{.positif} : un déficit bilatéral n'est pas une perte
@@ -904,15 +895,34 @@ Dans l'exemple de Ricardo, le gain vient de ce qu'on **importe** à bon prix, pa
 [Source : [Eurostat, `ext_lt_maineu`, mis à jour le 16/10/2026, téléchargé le 21/10/2026](https://ec.europa.eu/eurostat/databrowser/view/ext_lt_maineu/default/table?lang=fr) ; solde calculé par l'auteur.]{.wp-source}
 
 ::: {.notes}
-2 h 33 – 2 h 35. L'administration américaine a justifié ses droits par le déficit commercial (Deysine, 23/02/2026) : les États-Unis achètent à l'UE bien plus de biens qu'ils ne lui en vendent. Les services ne figurent pas dans ce tableau. Le déficit commercial total d'un pays a pour contrepartie une entrée de capitaux : le reste du monde prête ou investit la différence (voir Mundell, plus haut). Question : A, qui achète des vêtements à B, s'est-il appauvri ? Transition : les écoles en présence.
+2 h 31 – 2 h 33. L'administration américaine a justifié ses droits par le déficit commercial (Deysine, 23/02/2026) : les États-Unis achètent à l'UE bien plus de biens qu'ils ne lui en vendent. Les services ne figurent pas dans ce tableau. Le déficit commercial total d'un pays a pour contrepartie une entrée de capitaux : le reste du monde prête ou investit la différence. Question : A, qui achète des vêtements à B, s'est-il appauvri ? Transition : les écoles en présence.
 :::
 
-## Libre-échange et protectionnisme éducateur : même mécanisme, désaccord sur l'emploi
+## [Analyse positive]{.positif} : cinq objectifs, des preuves très inégales
+
+| Objectif | Observé | Coût | Autre instrument |
+|:---|:---|:---|:---|
+| Recettes | brutes +57 %, nettes −11 % | payé surtout sur place | autres impôts |
+| Industrie | lave-linge : 1\ 800 emplois | 815\ 000 \$ par emploi et par an | aide publique |
+| Négociation | accords, dont UE | représailles | non évalué |
+| Sécurité | non évalué | prix plus élevés | non évalué |
+| Climat | non évalué | exportateurs pauvres | quotas gratuits |
+
+: {tbl-colwidths="[18,32,28,22]"}
+
+[Sources : [Trésor](https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/) ; [*Liberty Street*, 12/02/2026](https://libertystreeteconomics.newyorkfed.org/2026/02/who-is-paying-for-the-2025-u-s-tariffs/) ; [AEA](https://www.aeaweb.org/research/washing-machines-2018-tariffs-effect) ; [Guimbard](https://theconversation.com/le-mur-tarifaire-de-donald-trump-brique-apres-brique-288065) ; [Commission européenne](https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en).]{.wp-source}
+
+::: {.notes}
+2 h 33 – 2 h 36. Lecture : « non évalué » signale qu'aucune étude n'est citée ici, non que l'effet est nul. Recettes : exercice 2026. Industrie : aussi le blocus napoléonien (avance durable de la filature de coton) et les industries les plus exposées aux droits de 2018-2019 (emplois perdus). Représailles : 23 milliards de dollars d'aides agricoles en 2018-2019. Quotas gratuits : le MACF les remplace peu à peu. Question : quel objectif défendriez-vous, et avec quelle preuve ? Transition : les écoles en présence.
+:::
+
+## Libre-échange et protectionnisme éducateur : même mécanisme, désaccord sur l'emploi {.smaller}
 
 ::: {.incremental}
-- **Libre-échange** (Ricardo, puis les néoclassiques) : l'échange enrichit les pays ; mieux vaut compenser les perdants que taxer tout le monde.
+- **Libre-échange** (Ricardo, puis les néoclassiques) : l'échange enrichit les pays ; compenser les perdants plutôt que taxer tous.
 - **Protectionnisme éducateur** (Friedrich List, XIX^e^ siècle) : protéger **temporairement** les « industries naissantes », jusqu'à ce qu'elles soient compétitives.
-- **Limites, selon les critiques** : compensation partielle en pratique ([Autor et al., 2013](https://doi.org/10.1257/aer.103.6.2121)) ; représailles, secteurs choisis par les mieux organisés, rentes protégées.
+- **Exemple** : le blocus napoléonien abrite la filature de coton ; avance durable ([Juhász, 2018](https://doi.org/10.1257/aer.20151730)).
+- **Limites** : compensation partielle ; représailles, secteurs choisis par les mieux organisés.
 :::
 
 . . .
@@ -920,7 +930,7 @@ Dans l'exemple de Ricardo, le gain vient de ce qu'on **importe** à bon prix, pa
 Le mécanisme du droit de douane (aires a, b, c, d) est **largement admis** ; le désaccord porte sur ce que vaut un **emploi industriel préservé**, comparé au surcoût payé par des millions d'acheteurs.
 
 ::: {.notes}
-2 h 35 – 2 h 39. Compenser les perdants : aides, formation, politiques régionales. Frédéric Bastiat refusait de répondre à la protection par la protection, selon une phrase qu'on lui attribue : « Ce n'est pas parce que les étrangers ont des côtes rocheuses que nous devons mettre des rochers dans nos ports » (cité par La finance pour tous, « Le protectionnisme », 07/04/2025). Limites du protectionnisme : risque de protéger des rentes plutôt que des industries d'avenir (*ibid.*). Question : quelle école vous convainc, et pourquoi ? Puis, au dernier clic, sur quoi porte vraiment le désaccord : le graphique du droit de douane (« Droit de douane (3/3) »). Les écoles s'accordent sur les aires a, b, c, d ; elles divergent sur le poids donné à l'aire a (les producteurs protégés et leurs emplois) face à la perte des consommateurs. Question : combien seriez-vous prêts à payer de plus vos vêtements pour garder une usine dans votre région ? Transition : qui a le pouvoir de fixer ces droits.
+2 h 36 – 2 h 39. Compenser les perdants : aides, formation, politiques régionales (compensation partielle en pratique, Autor et al., 2013). Image contre les représailles : jeter des rochers dans nos ports parce que d'autres nations ont des côtes rocheuses (Joan Robinson, 1937, après Beveridge, 1931 ; souvent attribuée à Bastiat). Le blocus n'est pas un droit de douane, mais le mécanisme est celui de List ; l'avance dure jusque dans la seconde moitié du XIXe siècle, pas au-delà. Limites du protectionnisme : risque de protéger des rentes plutôt que des industries d'avenir. Question : quelle école vous convainc, et pourquoi ? Puis, au dernier clic, sur quoi porte vraiment le désaccord : le graphique du droit de douane (« Droit de douane (3/3) »). Les écoles s'accordent sur les aires a, b, c, d ; elles divergent sur le poids donné à l'aire a (les producteurs protégés et leurs emplois) face à la perte des consommateurs. Question : combien seriez-vous prêts à payer de plus vos vêtements pour garder une usine dans votre région ? Transition : qui a le pouvoir de fixer ces droits.
 :::
 
 ## Et le droit ? Le Congrès aux États-Unis, l'Union en Europe
@@ -940,15 +950,16 @@ Dans l'UE, la politique commerciale est une **compétence exclusive de l'Union**
 ## À retenir
 
 ::: {.retenir}
-- Coûts d'opportunité différents : l'échange enrichit, même un pays moins productif partout (Ricardo).
-- L'ouverture enrichit le pays, pas tous ses habitants : le facteur rare y perd (Stolper-Samuelson).
-- Petit pays : prix de Pw à Pw + t ; le droit transfère du revenu et en détruit une partie.
-- Part payée par l'étranger : baisse de son prix hors droit ÷ droit, de 0 à 14 % en 2018 et 2025.
+- Coûts d'opportunité différents : l'échange enrichit (Ricardo).
+- Pas tous les habitants : le facteur rare perd (Stolper-Samuelson).
+- Petit pays : prix de Pw à Pw + t ; transferts et perte sèche.
+- Part payée par l'étranger (2018, 2025) : 0 à 14 %.
+- **Réponse** : des recettes et une protection, surtout aux frais des acheteurs ; le revenu du pays n'y gagne que sous conditions (grand pays sans représailles, industrie naissante devenue compétitive).
 - L'objectif vaut-il son coût : une question [normative]{.normatif}.
 :::
 
 ::: {.notes}
-2 h 41 – 2 h 43. Reprendre la question de départ : à quoi servent les droits de douane ? Des recettes, une protection, un rapport de force, une sécurité, le climat ; mais le droit est payé surtout dans le pays qui le lève. Le libre-échange s'oppose au protectionnisme éducateur de List. Vidéos à regarder après la séance : Dessine-moi l'éco, « Qu'est-ce que l'avantage comparatif ? » ; Arte, *Le Dessous des cartes*, « Taxes Trump : la politique de l'incertitude ». Transition : le plan de dissertation.
+2 h 41 – 2 h 43. Reprendre la question de départ : à quoi servent les droits de douane ? Des recettes, une protection, un rapport de force, une sécurité, le climat ; mais le droit est payé surtout dans le pays qui le lève. Mundell : le droit freine les biens, le capital peut prendre le relais. Le libre-échange s'oppose au protectionnisme éducateur de List. Vidéos à regarder après la séance : Dessine-moi l'éco, « Qu'est-ce que l'avantage comparatif ? » ; Arte, *Le Dessous des cartes*, « Taxes Trump : la politique de l'incertitude ». Transition : le plan de dissertation.
 :::
 
 ## Plan de dissertation : ce que dit l'outil, ce qu'il ne tranche pas

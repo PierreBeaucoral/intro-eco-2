@@ -17,6 +17,7 @@ source(here::here("R/cm4.R"))   # même fichier que la page de cours
 ## Le plafonnement des loyers des nouveaux baux (2019)
 
 - Depuis le 1^er^ juillet 2019 à Paris, puis à Lille, Lyon, Montpellier, Bordeaux et dans plusieurs communes de Seine-Saint-Denis, le loyer d'un nouveau bail est plafonné par le préfet : 9 territoires et 70 communes en octobre 2026.
+- Au renouvellement, le locataire peut demander la baisse d'un loyer au-dessus du plafond ([Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F1314)).
 
 . . .
 
@@ -54,7 +55,7 @@ graphe_taux_effort(base_size = 24)
 ::::
 
 ::: {.notes}
-0 h 04 – 0 h 10. Secteur libre = parc privé, hors logement social. Logement = loyer, charges, eau, énergie, assurance. France métropolitaine, données 2023 (Insee, *France, portrait social*, 18/11/2025). Question : pourquoi le secteur social est-il toujours plus bas ? Autre indicateur, à l'oral (figure dans le support de cours, section « Effets de répartition ») : Eurostat compte les personnes dont le logement coûte plus de 40 % du revenu disponible, aides déduites. France, 2025 : 18,7 % des locataires au prix du marché, 10,7 % à loyer réduit ou gratuit, 6,4 % de l'ensemble, 1,1 % des propriétaires avec emprunt et 1,6 % sans (Eurostat, EU-SILC, ilc_lvho07c, consulté le 22/10/2026). Précautions : pour les propriétaires qui remboursent un emprunt, seuls les intérêts sont comptés, pas le remboursement du capital : leur taux est mécaniquement bas ; statuts au sens d'Eurostat, qui ne coïncident pas avec le secteur libre et le secteur social de l'Insee ; des personnes, pas des ménages ; ce seuil de 40 % et le taux d'effort médian (29,6 %) sont deux mesures différentes, sur des années différentes : ne pas les mettre côte à côte. Transition : avant la théorie, trois rappels.
+0 h 04 – 0 h 10. Secteur libre = parc privé, hors logement social. Logement = loyer, charges, eau, énergie, assurance. France métropolitaine, données 2023 (Insee, *France, portrait social*, 18/11/2025). Question : pourquoi le secteur social est-il toujours plus bas ? Transition : avant la théorie, trois rappels.
 :::
 
 ## Rappel (1/2) : équilibre, prix plafond et prix plancher
@@ -149,6 +150,10 @@ Le **surplus du consommateur** additionne, pour tous les acheteurs, l'écart ent
 
 Leur somme, le **surplus total**, mesure le gain que l'échange procure à l'ensemble des participants.
 
+. . .
+
+Trois locataires prêts à payer 1 200, 1 100 et 1 000 €, loyer de 1 000 € : surplus de 200 + 100 + 0 = **300 €**.
+
 ::: {.notes}
 0 h 27 – 0 h 31. Lien avec le rappel : le prix maximal qu'on est prêt à payer, c'est le consentement à payer, la hauteur de la demande. Question : un locataire prêt à payer 1 200 € qui paie 1 000 €, quel est son surplus ? (200 € par mois.) Transition : quand une intervention réduit ce surplus total.
 :::
@@ -199,8 +204,9 @@ graphe_construction_parc(base_size = 24)
 
 ::: {.column width="40%"}
 ::: {.incremental}
-- Logements mis en chantier chaque année, en % du parc : entre **0,68 %** (2024) et **1,55 %** (2006) depuis 2000 ; **0,69 %** en 2025.
-- L'offre, c'est pour l'essentiel le parc déjà construit : elle change lentement, au rythme de ce flux.
+- Mises en chantier en % du parc, depuis 2000 : de **0,68 %** (2024) à **1,55 %** (2006) ; **0,69 %** en 2025.
+- Le parc total change lentement.
+- L'offre **locative** peut baisser plus vite : un logement quitte la location sans chantier.
 :::
 :::
 ::::
@@ -228,7 +234,7 @@ Lecture : la ligne 1 est la même aux deux horizons ; ce qui change, c'est la li
 0 h 41 – 0 h 44. Lire le tableau ligne par ligne, colonne de gauche puis de droite. Rationnement hors prix à court terme. Question avant le clic : quelle ligne change d'un horizon à l'autre ? Transition : que montrent les évaluations, aux États-Unis d'abord ?
 :::
 
-## Diamond, McQuade et Qian (2019) : San Francisco, offre locative −15 %
+## Diamond, McQuade et Qian (2019) : bailleurs concernés, offre −15 %
 
 ::: {.auteur}
 **Rebecca Diamond, Tim McQuade et Franklin Qian** (2019), [*American Economic Review*](https://www.aeaweb.org/articles?id=10.1257/aer.20181289) · économie empirique. En 1994, une loi étend l'encadrement à une partie des immeubles de San Francisco, et pas aux autres : on peut comparer les deux groupes.
@@ -236,7 +242,7 @@ Lecture : la ligne 1 est la même aux deux horizons ; ce qui change, c'est la li
 
 . . .
 
-- Les locataires protégés déménagent 20 % moins souvent.
+- Les locataires protégés déménagent 20 % moins souvent : rester chez soi est aussi un bénéfice.
 - Les bailleurs concernés réduisent de 15 % l'offre de logements à louer, ce qui a probablement fait monter les loyers du marché à long terme.
 
 ::: {.notes}
@@ -260,7 +266,7 @@ Lecture : la ligne 1 est la même aux deux horizons ; ce qui change, c'est la li
 - Plus de la moitié sur des logements **voisins, jamais encadrés**.
 
 ::: {.notes}
-0 h 47 – 0 h 51. Chiffre tiré du résumé du document de travail NBER de 2012 : près d'un quart de la hausse totale. Question avant le second point : pourquoi les voisins ? Un parc encadré mal entretenu dévalorisait tout le quartier (Chapelle et Fack, mai 2026, § 3.1.2.3). Transition : ces résultats valent-ils pour la France ?
+0 h 47 – 0 h 51. Chiffre tiré du résumé du document de travail NBER de 2012 : près d'un quart de la hausse totale. Question avant le second point : pourquoi les voisins ? L'encadrement freinait l'investissement des bailleurs et modifiait qui habitait où ; l'investissement dans les logements n'explique pourtant qu'une petite part de la hausse (résumé du document de travail, 2012). Transition : ces résultats valent-ils pour la France ?
 :::
 
 ## Évaluations américaines : un cas différent du dispositif français
@@ -406,7 +412,7 @@ Q en milliers de logements, P = loyer mensuel en euros.
 1 h 11 – 1 h 15. Lire le tableau ligne par ligne : l'offre de long terme est plus élastique que celle de court terme. Faire trouver l'équilibre avant le clic. Pour ceux qui aiment l'algèbre (facultatif) : demande Q = 200 − 0,1 P, offre de long terme Q = 0,1 P, offre de court terme Q = 80 + 0,02 P. Transition : on commence par le long terme.
 :::
 
-## Exemple chiffré (2/6) : à long terme, 40 000 ménages sans logement
+## Exemple chiffré (2/6) : à long terme, une pénurie de 40 000 logements
 
 :::: {.columns}
 ::: {.column width="60%"}
@@ -571,13 +577,13 @@ graphe_plancher(base_size = 24, etape = 1)
 ::: {.column width="40%"}
 ::: {.incremental}
 - Le miroir du plafond : un prix plancher fixé **au-dessus** de P\*.
-- SMIC depuis le 1^er^ juin 2026 : **12,31 €** brut de l'heure, soit 1 867,02 € brut par mois pour 35 heures par semaine ([Service-public.fr, consulté le 21/10/2026](https://www.service-public.gouv.fr/particuliers/vosdroits/F2300)).
+- SMIC depuis le 1^er^ décembre 2026 : **12,51 €** brut de l'heure, soit 1 897,35 € brut par mois pour 35 heures par semaine ([Service-Public, 26/11/2026](https://entreprendre.service-public.gouv.fr/actualites/A17008)).
 :::
 :::
 ::::
 
 ::: {.notes}
-1 h 44 – 1 h 46. Arrêté du 22 mai 2026. Attention aux rôles : ici, les acheteurs sont les employeurs (demande de travail), les vendeurs sont les travailleurs (offre de travail). Graphique théorique, géométrie fictive. Question : sur ce marché, qui achète et qui vend ? Transition : le plancher.
+1 h 44 – 1 h 46. Décret du 25 novembre 2026. Attention aux rôles : ici, les acheteurs sont les employeurs (demande de travail), les vendeurs sont les travailleurs (offre de travail). Graphique théorique, géométrie fictive. Question : sur ce marché, qui achète et qui vend ? Transition : le plancher.
 :::
 
 ## Prix plancher (2/3) : Pmin au-dessus de P\*, un excès d'offre
@@ -604,7 +610,7 @@ graphe_plancher(base_size = 24, etape = 2)
 1 h 46 – 1 h 49. Symétrie : sous plafond, la quantité est fixée par les vendeurs (Qo) ; sous plancher, par les acheteurs (Qd). Question : sous un plancher, qui décide de la quantité échangée ? Transition : la perte sèche, et une limite du modèle.
 :::
 
-## Prix plancher (3/3) : perte sèche, sauf pouvoir de marché des employeurs
+## Prix plancher (3/3) : une perte sèche si le marché est concurrentiel
 
 :::: {.columns}
 ::: {.column width="60%"}
@@ -655,7 +661,7 @@ graphe_salaire_minimum(base_size = 24)
 [Source : [OCDE, DSD_EARNINGS@MIN2AVE, salariés à temps plein](https://data-explorer.oecd.org/) (consulté le 22/10/2026).]{.wp-source}
 
 ::: {.notes}
-1 h 52 – 1 h 55. Salaire médian brut des salariés à temps plein (OCDE). Allemagne : salaire minimum légal depuis 2015 seulement. États-Unis : minimum fédéral, 7,25 $ de l'heure ; beaucoup d'États ont un minimum plus élevé. La série s'arrête en 2025 : le SMIC de 12,31 € du 1^er^ juin 2026 n'y figure pas. Le graphique montre la hauteur du plancher, pas son effet sur l'emploi. Question : un plancher plus haut par rapport au salaire médian a-t-il plus de chances d'être contraignant ? Transition : retour au logement, au cas français.
+1 h 52 – 1 h 55. Salaire médian brut des salariés à temps plein (OCDE). Allemagne : salaire minimum légal depuis 2015 seulement. États-Unis : minimum fédéral, 7,25 $ de l'heure ; beaucoup d'États ont un minimum plus élevé. La série s'arrête en 2025 : le SMIC de 12,51 € du 1^er^ décembre 2026 n'y figure pas. Le graphique montre la hauteur du plancher, pas son effet sur l'emploi. Question : un plancher plus haut par rapport au salaire médian a-t-il plus de chances d'être contraignant ? Transition : retour au logement, au cas français.
 :::
 
 ## Application (1/3) : un plafond français assez haut et souvent dépassé
@@ -663,11 +669,12 @@ graphe_salaire_minimum(base_size = 24)
 ::: {.incremental}
 - **Loyer de référence** : loyer médian des logements comparables (secteur, nombre de pièces, époque, vide ou meublé), fixé chaque année par le préfet.
 - **Plafond** : le loyer de référence **majoré de 20 %** ([Chapelle et Fack, § 1.1.1](https://www.clcv.org/storage/app/media/RAPPORT%20FACK%20CHAPELLE.pdf)). Au loyer médian, il est au-dessus de P\*.
+- **Loyers différents** : le plafond ne mord que sur les plus chers, d'où une baisse possible.
 - **Dépassements** : sur environ 270 000 baux (2020-2024), plus d'un tiers au-dessus du plafond : 35,6 % à Paris, 43,5 % à Bordeaux (§ 2.2.4).
 :::
 
 ::: {.notes}
-1 h 55 – 1 h 58. On est loin de l'exemple chiffré, où le plafond est 20 % sous P\* pour tous les logements. Le dépassement peut être légal (un « complément de loyer », justifié par un confort ou une situation exceptionnels) ou non. Question : un plafond souvent dépassé est-il contraignant ? Transition : alors, quel effet sur les loyers ?
+1 h 55 – 1 h 58. On est loin de l'exemple chiffré, où le plafond est 20 % sous P\* pour tous les logements. Le dépassement peut être légal (un « complément de loyer », justifié par un confort ou une situation exceptionnels) ou non ; ce respect incomplet peut réduire l'effet mesuré. Question : un plafond souvent dépassé est-il contraignant ? Transition : alors, quel effet sur les loyers ?
 :::
 
 ## Application (2/3) : une baisse des loyers de 2 à 5 %
@@ -691,7 +698,8 @@ graphe_salaire_minimum(base_size = 24)
 
 . . .
 
-- Plafonds plus durs : à Berlin (9,8 € par m² au plus), de 1 500 annonces par semaine en 2019 à 300 en 2020 ([Hahn et al., 2024](https://doi.org/10.1287/mnsc.2023.4775)) ; à San Francisco, offre −15 %.
+- Plafonds plus durs : à Berlin (9,8 € par m² au plus), de 1 500 annonces par semaine en 2019 à 300 en 2020 ([Hahn et al., 2024](https://doi.org/10.1287/mnsc.2023.4775)) ; à San Francisco, offre des bailleurs concernés −15 %.
+- Les annonces sont un flux, pas le parc loué (un stock).
 
 ::: {.notes}
 2 h 01 – 2 h 05. Court terme et plafond peu contraignant : on est dans le panneau A, où la théorie elle-même prévoit des effets faibles. Berlin : cité par Chapelle et Fack, § 3.1.2.3. Question : pourquoi des annonces en moins ne prouvent-elles pas une offre en moins ? Transition : une comparaison tentante entre pays.
@@ -777,24 +785,24 @@ graphe_locataires(base_size = 24)
 2 h 13 – 2 h 18. Citation du rapport : « pour un euro de baisse de loyer, environ un tiers est financé par l'État » (§ 5.1) : un loyer plus bas réduit le revenu imposable du bailleur. Hors Île-de-France : « pour deux euros distribués aux 10 % les plus modestes, un euro est redistribué aux 10 % les plus aisés » (§ 4.4.3) ; à Paris, une part importante des gains va à des locataires aisés. Rappel de la diapo d'ouverture sur le taux d'effort (Insee, *France, portrait social*, 18/11/2025) : 42,3 % pour les locataires les plus modestes du secteur libre, 21,6 % pour les plus aisés. Questions : qui paie la part de l'État ? (Les contribuables.) Pourquoi le ciblage est-il meilleur en Seine-Saint-Denis qu'à Paris ? Quel instrument viserait directement les locataires les plus modestes ? Transition : les autres effets de répartition.
 :::
 
-## Répartition par génération et territoire : les nouveaux arrivants perdent
+## Répartition par génération et territoire : qui ne trouve pas perd
 
 ::: {.incremental}
-- **Génération** : le plafond protège les locataires en place ; perdants potentiels : étudiants, jeunes actifs, ménages qui déménagent pour un emploi.
+- **Génération** : gagnent ceux qui obtiennent ou gardent un logement sous plafond ; si l'offre reculait, perdraient ceux qui n'en trouvent pas (étudiants, jeunes actifs, mobilité).
 - **Territoire** : 70 communes, où la demande dépasse nettement l'offre ; les loyers des communes voisines ne semblent pas avoir réagi à court terme (§ 3.6).
 - **Genre** : aucune source ouverte pour cette séance ne chiffre l'effet.
 :::
 
 ::: {.notes}
-2 h 18 – 2 h 20. À San Francisco, les bénéficiaires sont en moyenne plus âgés, mieux installés et relativement aisés (Diamond, McQuade et Qian, 2019). Dans l'exemple chiffré : les 40 000 ménages qui ne trouvent rien. À Cambridge, à l'inverse, l'encadrement pesait sur la valeur des logements voisins non encadrés. Question : dans l'amphi, êtes-vous plutôt locataires en place ou nouveaux arrivants ? Transition : au-delà des ménages, quels agents et quels secteurs gagnent ou perdent ?
+2 h 18 – 2 h 20. À San Francisco, les bénéficiaires, les locataires en place, sont en moyenne plus âgés, mieux installés et relativement aisés (Diamond, McQuade et Qian, 2019). Dans l'exemple chiffré : 40 000 demandes non satisfaites, mais 20 000 ménages seulement perdent leur logement ; les 20 000 autres ne louaient pas à 1 000 €. À Cambridge, à l'inverse, l'encadrement pesait sur la valeur des logements voisins non encadrés. Question : dans l'amphi, êtes-vous plutôt déjà logés ou à la recherche d'un logement ? Transition : au-delà des ménages, quels agents et quels secteurs gagnent ou perdent ?
 :::
 
-## Par agent : les locataires en place gagnent, les bailleurs paient
+## Par agent : les locataires sous plafond gagnent, les bailleurs paient
 
 | Agent ou secteur | Gagne ou perd | Mécanisme |
 |---|---|---|
 | Locataires logés sous plafond | Gagne | Rectangle de transfert |
-| Ménages qui cherchent | Perd | Pénurie, rationnement hors prix |
+| Ménages qui ne trouvent pas | Perd | Pénurie, rationnement hors prix |
 | Bailleurs, État | Perd | Transfert, impôt en moins |
 | Meublés de tourisme | Gagne à long terme, si des bailleurs s'y reportent | Logements retirés de la location longue |
 | Bâtiment | Perd, à long terme | Moins de construction, si l'offre recule |
@@ -804,14 +812,14 @@ graphe_locataires(base_size = 24)
 Loi de 1948 : en 2003, plus de 25 % de ces logements à loyer réglementé sont « sans confort », contre 2,5 % des résidences principales ([Sénat, 15/10/2003](https://www.senat.fr/rap/r03-022/r03-0221.pdf)).
 
 ::: {.notes}
-2 h 20 – 2 h 22. Les gains vont tout de suite aux locataires déjà logés ; les pertes s'étendent avec l'horizon (panneau B). Loi de 1948 : 246 000 logements en 2003 ; loyers trop faibles pour financer des travaux, selon le rapport ; 2,5 % porte sur l'ensemble des résidences principales, plus récentes en moyenne. Levier politique (page) : un plafond fait payer les bailleurs et l'État, une aide au logement les contribuables, mais elle peut finir en partie dans les loyers (Fack, 2005). Les villes qui appliquent l'encadrement demandent sa pérennisation, les fédérations de propriétaires et d'agents immobiliers son arrêt. Question : pourquoi les bailleurs s'organisent-ils plus facilement que les locataires ? (Les coûts sont concentrés sur eux, les gains dispersés entre de nombreux locataires.) Transition : faut-il donc encadrer ?
+2 h 20 – 2 h 22. Les gains vont tout de suite aux locataires logés sous plafond ; les pertes s'étendent avec l'horizon (panneau B). Loi de 1948 : 246 000 logements en 2003 ; loyers trop faibles pour financer des travaux, selon le rapport ; 2,5 % porte sur l'ensemble des résidences principales, plus récentes en moyenne. Levier politique (page) : un plafond fait payer les bailleurs et l'État, une aide au logement les contribuables, mais elle peut finir en partie dans les loyers (Fack, 2005). Les villes qui appliquent l'encadrement demandent sa pérennisation, les fédérations de propriétaires et d'agents immobiliers son arrêt. Question : pourquoi les bailleurs s'organisent-ils plus facilement que les locataires ? (Les coûts sont concentrés sur eux, les gains dispersés entre de nombreux locataires.) Transition : faut-il donc encadrer ?
 :::
 
-## Controverse : protéger les locataires d'aujourd'hui, ou ceux de demain
+## Controverse : protéger les locataires logés, ou ceux qui cherchent
 
 [**Analyse positive**]{.positif} (ce qui est : mécanismes et effets, vérifiables)
 
-- Plafond contraignant : pénurie et perte sèche, plus grandes si l'offre est élastique.
+- Marché concurrentiel, plafond contraignant : pénurie et perte sèche, plus grandes si l'offre est élastique.
 - France : loyers −2 à −5 %, environ 700 M€ transférés par an.
 - Effet sur l'offre ni démontré ni écarté.
 
@@ -819,11 +827,11 @@ Loi de 1948 : en 2003, plus de 25 % de ces logements à loyer réglementé sont 
 
 [**Analyse normative**]{.normatif} (ce qui devrait être : dépend de jugements de valeur)
 
-- Efficacité ou équité ; locataires en place ou ménages de demain.
+- Efficacité ou équité ; locataires logés ou ménages qui cherchent.
 - Bailleurs ou contribuables ; prolonger ou arrêter tant que le doute subsiste.
 
 ::: {.notes}
-2 h 22 – 2 h 28. Le mécanisme est largement admis ; là où les plafonds sont plus durs ou plus anciens, les annonces (Berlin) ou l'offre (San Francisco) ont reculé. Débat en amphi après le clic, 4 minutes, quatre groupes, un par question normative : accepter une perte sèche pour un transfert ? Qui protéger ? Qui doit payer, les bailleurs ou les contribuables par des aides au logement ? Prolonger tant qu'aucun effet négatif n'est démontré, ou arrêter tant qu'il n'est pas écarté ? Question : lequel des trois points positifs une nouvelle étude pourrait-elle changer ? Transition : cette dernière question divise deux institutions.
+2 h 22 – 2 h 28. Le mécanisme est largement admis ; là où les plafonds sont plus durs ou plus anciens, les annonces (Berlin) ou l'offre des bailleurs concernés (San Francisco) ont reculé. Débat en amphi après le clic, 4 minutes, quatre groupes, un par question normative : accepter une perte sèche pour un transfert ? Qui protéger ? Qui doit payer, les bailleurs ou les contribuables par des aides au logement ? Prolonger tant qu'aucun effet négatif n'est démontré, ou arrêter tant qu'il n'est pas écarté ? Question : lequel des trois points positifs une nouvelle étude pourrait-elle changer ? Transition : cette dernière question divise deux institutions.
 :::
 
 ## Deux études, deux lectures : à qui revient la charge de la preuve
@@ -850,6 +858,7 @@ L'une : aucun effet écarté ; l'autre : aucun effet trouvé. Choisir la charge 
 
 - [**Arnott** (1995)](https://doi.org/10.1257/jep.9.1.99) : les logements sont si différents que les bailleurs ont un pouvoir de marché.
 - [**Arnott et Igarashi** (2000)](https://doi.org/10.1016/S0166-0462%2800%2900033-8) : un encadrement **modéré** peut améliorer l'efficacité, s'il exempte le neuf et autorise des hausses indexées.
+- Miroir du monopsone : face à un pouvoir de marché, un prix maximal bien placé peut augmenter la quantité échangée.
 
 . . .
 
@@ -887,22 +896,21 @@ Mêmes questions : le plafond est-il contraignant ? L'offre est-elle élastique 
 - Loi n° 2026-1072 du 21/11/2026 : dix ans d'expérimentation au lieu de huit, jusqu'en novembre 2028, dans les 70 communes ([Sénat, dossier législatif](https://www.senat.fr/dossier-legislatif/ppl25-217.html) ; [texte adopté, 21/10/2026](https://www.senat.fr/leg/tas26-014.html)).
 
 ::: {.notes}
-2 h 36 – 2 h 39. Texte définitif : celui du Sénat, adopté sans modification par l'Assemblée en deuxième lecture ; loi publiée au *Journal officiel* du 22/11/2026. Les collectivités peuvent sortir du dispositif avant le terme. Date exacte de fin (23 ou 24/11/2028) à relire sur Légifrance, article 140 consolidé. Question : pourquoi le Sénat a-t-il préféré une prolongation à une pérennisation ? (L'effet sur l'offre n'est pas écarté : voir « Deux études, deux lectures ».) Transition : ce qu'il faut retenir.
+2 h 36 – 2 h 39. Texte définitif : celui du Sénat, adopté sans modification par l'Assemblée en deuxième lecture ; loi publiée au *Journal officiel* du 22/11/2026. Les collectivités peuvent sortir du dispositif avant le terme. Date exacte de fin (23 ou 24/11/2028) à relire sur Légifrance, article 140 consolidé. Pour les juristes : en cours de bail, le loyer n'est révisable qu'une fois par an, si le bail le prévoit, selon l'indice de référence des loyers (IRL) de l'Insee. Question : pourquoi le Sénat a-t-il préféré une prolongation à une pérennisation ? (L'effet sur l'offre n'est pas écarté : voir « Deux études, deux lectures ».) Transition : ce qu'il faut retenir.
 :::
 
 ## À retenir
 
 ::: {.retenir}
-- Un prix plafond n'a d'effet que s'il est fixé sous le prix d'équilibre.
-- Un plafond contraignant crée une pénurie : les logements se répartissent hors du prix.
-- Le rectangle est un transfert des bailleurs aux locataires logés ; le triangle, une perte sèche.
-- Plus l'offre est élastique, plus pénurie et perte sèche sont grandes.
+- Un plafond n'agit que sous P\* ; en concurrence, il crée alors une pénurie.
+- Transfert aux locataires logés, perte sèche ; les pertes grandissent avec l'élasticité de l'offre.
 - France : loyers −2 à −5 %, ciblage variable, effet sur l'offre ni démontré ni écarté.
-- Le SMIC est le miroir du plafond : un plancher crée un excès d'offre, sauf si les employeurs ont un pouvoir de marché.
+- SMIC, le miroir : excès d'offre, mais sous pouvoir de marché un plancher modéré peut augmenter l'emploi.
+- **Faut-il encadrer ?** Plafond proche du marché, à court terme : coût faible. Bas et durable, offre élastique : coût élevé, à comparer à une aide au logement. La valeur du transfert : [normatif]{.normatif}.
 :::
 
 ::: {.notes}
-2 h 39 – 2 h 43. Reprendre la question d'ouverture : faut-il encadrer les loyers ? Séparer le positif du normatif. Question : lequel de ces six points vous a le plus surpris ? Transition : le plan de dissertation.
+2 h 39 – 2 h 43. Reprendre la question d'ouverture : faut-il encadrer les loyers ? Séparer le positif du normatif. Question : lequel de ces cinq points vous a le plus surpris ? Transition : le plan de dissertation.
 :::
 
 ## Plan de dissertation : ce que dit l'outil, ce qu'il ne tranche pas
@@ -913,14 +921,14 @@ Mêmes questions : le plafond est-il contraignant ? L'offre est-elle élastique 
 
 [**I. Ce que dit l'outil (positif)**]{.positif}
 
-- A. Un plafond contraignant crée pénurie et perte sèche, croissantes avec l'élasticité de l'offre.
+- A. En concurrence, un plafond contraignant crée pénurie et perte sèche, croissantes avec l'élasticité de l'offre.
 - B. En France : loyers −2 à −5 %, environ 700 M€ transférés par an, effet sur l'offre ni démontré ni écarté.
 
 . . .
 
 [**II. Ce qu'il ne tranche pas (normatif)**]{.normatif}
 
-- A. Efficacité ou équité ; locataires en place ou ménages de demain.
+- A. Efficacité ou équité ; locataires logés ou ménages qui cherchent.
 - B. Bailleurs ou contribuables ; à qui revient la charge de la preuve.
 
 ::: {.notes}

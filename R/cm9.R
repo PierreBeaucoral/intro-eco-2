@@ -172,6 +172,7 @@ graphe_tarif <- function(chiffres = TRUE, base_size = 16, etape = 4) {
 # 3. Incidence dans un grand pays (Exemple 3 de la page)
 #    Même droit t = 10 €, mais les exportateurs étrangers baissent leur prix
 #    hors droit de 20 € à 19 € : ils paient 1 € du droit, les acheteurs 9 €.
+#    Variante (point 5) : baisse de 2 €, le pays gagne.
 # ---------------------------------------------------------------------------
 baisse_export_cm9 <- 1
 part_etranger_cm9 <- 100 * baisse_export_cm9 / tarif_cm9$t           # 10 %
@@ -518,8 +519,8 @@ mobilites_an_cm9 <- function(col, an) mobilites_cm9[[col]][match(an, mobilites_c
 graphe_mobilites <- function(base_size = 16) {
   diapo <- base_size > 16   # diapos : titres de panneaux et source plus courts
   cols <- c("commerce_pct_pib", "ide_pct_pib", "migrants_pct_pop")
-  panneaux <- if (diapo) c("Biens : commerce (% du PIB)", "Capitaux : IDE (% du PIB)", "Travail : migrants (% de la pop.)") else
-    c("Biens : commerce, exportations + importations (% du PIB mondial)",
+  panneaux <- if (diapo) c("Biens et services : commerce (% du PIB)", "Capitaux : IDE (% du PIB)", "Travail : migrants (% de la pop.)") else
+    c("Biens et services : exportations + importations (% du PIB mondial)",
       "Capitaux : entrées nettes d'IDE (% du PIB mondial)",
       "Travail : stock de migrants (% de la population mondiale)")
   en_facteur <- function(i) factor(panneaux[i], levels = panneaux)
@@ -773,4 +774,21 @@ stopifnot(
   sum(!is.na(mobilites_cm9$migrants_pct_pop)) == 8,                                    # 1990-2020 tous les 5 ans, puis 2024
   max(mobilites_cm9$commerce_pct_pib) < 85, max(mobilites_cm9$ide_pct_pib) < 7.5,
   max(mobilites_cm9$migrants_pct_pop, na.rm = TRUE) < 6                                # dans les axes
+)
+
+# Audit du 23/12/2026 : chiffres ajoutés ou corrigés dans la page
+stopifnot(
+  # exemple 3, point 5 : baisse de 2 €, prix intérieur 28 €
+  proche(qd_cm9(28) - qo_cm9(28), 44), proche(2 * 44, 88),
+  proche(2 * (28 - tarif_cm9$pm)^2 / 2, 64),                           # b + d
+  proche(88 - 64, 24),                                                 # gain du pays
+  # recettes nettes : 194,9 -> 173,2 Md$, soit -11 %
+  proche(round(100 * (total_exercice("net", 2026) / total_exercice("net", 2025) - 1)), -11),
+  # prix : septembre 2026, et jamais sous janvier 2025 depuis le 2 avril 2025
+  proche(round(prix_cm9$import_100[prix_cm9$date == as.Date("2026-09-01")], 1), 106.0),
+  proche(round(prix_cm9$conso_100[prix_cm9$date == as.Date("2026-09-01")], 1), 101.7),
+  min(prix_cm9$import_100[prix_cm9$date >= as.Date("2025-04-01")], na.rm = TRUE) >= 100,
+  # revenu, 1er et 5e quintiles : dépense totale / revenu, part des biens dans la dépense
+  proche(round(cex_cm9$depense_pct_rev_apres[cex_cm9$annee == 2023 & cex_cm9$groupe %in% c("Q1", "Q5")]), c(209, 71)),
+  proche(cex_cm9$biens_pct_depense[cex_cm9$annee == 2023 & cex_cm9$groupe %in% c("Q1", "Q5")], c(23.4, 21.9))
 )

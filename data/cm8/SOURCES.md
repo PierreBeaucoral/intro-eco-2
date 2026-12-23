@@ -98,3 +98,15 @@ Taux d'intérêt des obligations d'État à dix ans (critère de convergence de 
 - **Traitement** : aucun, valeurs telles que publiées. La division par 1 000 (graphique) et le cumul 2010-2017 (−282 633) se font dans `R/cm8.R`.
 - **Utilisé par** : `R/cm8.R` (`demo_cm8`, `graphe_soldes_demographiques()`, vérifications `stopifnot()`), donc `cours/cm8.qmd` (`fig-soldes-demographiques`) et `slides/cm8.qmd`.
 - **Attention** : `CNMIGRAT` est calculé par différence (variation de la population moins solde naturel) ; il absorbe les corrections des recensements (2011, 2021) : le chiffre de 2021 (−35 140) est à vérifier auprès d'ELSTAT avant d'être commenté.
+
+## Pages citées dans le texte, ajoutées le 23/12/2026 (consultées ce jour, aucune donnée téléchargée)
+
+- BCE, taux directeurs : https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html
+- BCE, discours du 26/07/2012 : https://www.ecb.europa.eu/press/key/date/2012/html/sp120726.en.html
+- BCE, communiqué OMT du 06/09/2012 : https://www.ecb.europa.eu/press/pr/date/2012/html/pr120906_1.en.html
+- BCE, détention de titres du SMP, 21/02/2013 : https://www.ecb.europa.eu/press/pr/date/2013/html/pr130221_1.en.html
+- BCE, programme d'achats, 22/01/2015 : https://www.ecb.europa.eu/press/pr/date/2015/html/pr150122_1.en.html
+- BCE, entretien d'I. Schnabel, 04/04/2020 : https://www.ecb.europa.eu//press/inter/date/2020/html/ecb.in200404~5233e69a1f.en.html
+- FMI, IMF Survey, 30/09/2010 : https://www.imf.org/external/pubs/ft/survey/so/2010/RES093010A.htm
+- Encyclopædia Universalis, juillet 2015 : https://www.universalis.fr/evenement/5-30-juillet-2015-union-europeenne-grece-compromis-europeen-sur-un-troisieme-plan-d-aide-a-la-grece/
+- Règlement (UE) n° 472/2013, article 16 (copie britannique) : https://www.legislation.gov.uk/eur/2013/472/article/16

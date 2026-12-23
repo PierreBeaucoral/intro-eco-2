@@ -15,7 +15,7 @@ Porte sur : CM 8
 ## Objectifs
 
 - **Calculer** l'effet d'une variation de la dépense publique sur le PIB avec le multiplicateur, et l'effet d'une coupe sur le ratio dette / PIB.
-- **Expliquer** pourquoi le ratio dette / PIB de la Grèce a monté de 2010 à 2013, avec la règle k × d ; comprendre, avec l'effet boule de neige, pourquoi il peut ensuite baisser.
+- **Expliquer** pourquoi le ratio dette / PIB de la Grèce a monté de 2010 à 2013, et dire ce que montre la règle k × d (compatible avec cette hausse, sans le prouver) ; comprendre, avec l'effet boule de neige, pourquoi il peut ensuite baisser.
 - **Argumenter** sur le bilan de l'austérité en séparant ce que l'analyse établit ([positif]{.positif}) de ce qui relève d'un jugement ([normatif]{.normatif}).
 
 ## À préparer avant la séance
@@ -53,11 +53,11 @@ En 2013, le taux de chômage de la zone euro est de 12,2 %. En euros, la dette 
 
 Au printemps 2010, le FMI publie, pour 26 pays européens, une prévision de croissance et une prévision d'austérité. Deux économistes du FMI, Olivier Blanchard et Daniel Leigh, comparent ensuite la croissance réalisée en 2010 et 2011 à la croissance prévue. Résultat : plus un pays prévoyait une austérité forte, plus sa croissance a été inférieure aux prévisions. Pour chaque point de PIB d'austérité prévue en plus, le PIB a été inférieur d'environ 1 % à la prévision. Si les prévisions supposaient un multiplicateur d'environ 0,5, le vrai multiplicateur était de l'ordre de 1,5 au début de la crise.
 
-Pourquoi si élevé ? Les auteurs rappellent trois raisons. Les taux d'intérêt étaient déjà au plancher : la banque centrale ne pouvait pas les baisser pour compenser. Le système financier fonctionnait mal : ménages et entreprises dépensaient selon leur revenu du moment, sans pouvoir emprunter. Enfin, l'économie avait beaucoup de capacités de production inutilisées. Pour la Grèce s'ajoute un point : membre de la zone euro, elle ne pouvait pas dévaluer sa monnaie pour vendre moins cher à l'étranger.
+Pourquoi si élevé ? Les auteurs rappellent trois raisons. Les banques centrales ne pouvaient guère compenser. Le système financier fonctionnait mal : ménages et entreprises dépensaient selon leur revenu du moment, sans pouvoir emprunter. Enfin, l'économie avait beaucoup de capacités de production inutilisées. Pour la Grèce s'ajoute un point : membre de la zone euro, elle ne pouvait pas dévaluer sa monnaie pour vendre moins cher à l'étranger, et la BCE ne fixe pas son taux pour ce seul pays (1 % en 2010, puis relevé deux fois en 2011, [BCE, taux directeurs](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html)).
 
 Les auteurs ajoutent qu'il n'existe pas de multiplicateur unique, valable partout et toujours, et que leurs résultats « n'impliquent pas que la consolidation budgétaire soit indésirable » : ils mesurent le coût de l'austérité à court terme, pas son bien-fondé.
 
-[Source : texte rédigé par l'enseignant d'après O. Blanchard et D. Leigh, « Growth Forecast Errors and Fiscal Multipliers », *American Economic Review*, 103(3), 117-120, 2013, <https://www.aeaweb.org/articles?id=10.1257/aer.103.3.117> ; version longue : NBER *Working Paper* n° 18779, février 2013, <https://www.nber.org/papers/w18779> ; citation traduite par l'enseignant.]{.wp-source}
+[Source : texte rédigé par l'enseignant d'après O. Blanchard et D. Leigh, « Growth Forecast Errors and Fiscal Multipliers », *American Economic Review*, 103(3), 117-120, 2013, <https://www.aeaweb.org/articles?id=10.1257/aer.103.3.117> ; version longue : NBER *Working Paper* n° 18779, février 2013, <https://www.nber.org/papers/w18779> ; citation traduite par l'enseignant ; précision sur le taux de la BCE : enseignant.]{.wp-source}
 :::
 
 ::: {.wp-document data-label="Document 3"}

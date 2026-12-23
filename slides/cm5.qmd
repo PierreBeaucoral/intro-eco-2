@@ -333,7 +333,7 @@ graphe_externalite(base_size = 24)
 1. Marché : 12 − Q = 4, **Q\* = 8**.
 2. Cms = 4 + 2 = **6 €**.
 3. Optimum : 12 − Q = 6, **Q° = 6** : 2 000 trajets de trop.
-4. Perte sèche = ½ × 2 × 2 = **2 000 € par jour**.
+4. Perte sèche = ½ × 2 000 × 2 = **2 000 € par jour**.
 :::
 :::
 ::::
@@ -382,10 +382,18 @@ graphe_externalite(taxe = TRUE, base_size = 24)
 
 ::: {.column width="40%"}
 ::: {.incremental}
-- Recette, le rectangle gris : 2 × 6 = **12 000 € par jour**.
-- Conducteurs : 12 000 € de taxe et 2 000 € de surplus perdu.
-- Riverains : 2 × 2 000 = 4 000 € de pollution en moins.
-- Société : 4 000 − 2 000 = **+2 000 €**, la perte sèche supprimée.
+- Recette, le rectangle gris : 2 € × 6 000 = **12 000 € par jour**.
+:::
+
+::: {.fragment}
+
+| Qui | Gain ou perte |
+|---|---|
+| Conducteurs (taxe et surplus) | −14 000 € |
+| État | +12 000 € |
+| Riverains | +4 000 € |
+| **Société** | **+2 000 €** |
+
 :::
 :::
 ::::
@@ -431,11 +439,12 @@ Une ZFE n'interdit pas les trajets les moins utiles, elle interdit des vignettes
 ::: {.incremental}
 1. Ces conducteurs perdent chacun 10 − 4 = 6 €, soit 12 000 € par jour.
 2. La pollution évitée reste de 4 000 €.
-3. Bilan : 4 000 − 12 000 = **−8 000 €** par jour.
+3. Bilan : 4 000 − 12 000 = **−8 000 €** par jour.
+4. C'est un cas extrême, où les trajets disparaissent ; qui change de voiture et roule autant subit seulement le coût du remplacement.
 :::
 
 ::: {.notes}
-1 h 20 – 1 h 25. Faire calculer avant chaque clic. Question : qui, parmi vos proches, serait écarté par une ZFE sans pouvoir prendre le train ou le bus ? Ce cas reviendra dans les effets de répartition : la norme demande l'effort selon l'âge de la voiture, pas selon la valeur du trajet ni la pollution émise. Transition : troisième instrument, la subvention.
+1 h 20 – 1 h 25. Faire calculer avant chaque clic. Question : qui, parmi vos proches, serait écarté par une ZFE sans pouvoir prendre le train ou le bus ? La norme demande l'effort selon la vignette, pas selon les kilomètres parcourus. Transition : troisième instrument, la subvention.
 :::
 
 ## Exemple chiffré (4/4) : la subvention fait payer le contribuable
@@ -445,30 +454,31 @@ L'État paie 2 € par trajet évité.
 ::: {.incremental}
 1. Rouler coûte alors 4 € plus les 2 € auxquels on renonce : 6 € par trajet.
 2. On retombe à 6 000 trajets, comme avec la taxe.
-3. Mais c'est le contribuable qui paie : 2 × 2 000 = **4 000 € par jour**.
+3. Mais c'est le contribuable qui paie : 2 × 2 000 = **4 000 € par jour**.
+4. Les conducteurs qui renoncent gagnent 4 000 − 2 000 = 2 000 € ; société : 2 000 − 4 000 + 4 000 = **+2 000 €**.
 :::
 
 ::: {.notes}
 1 h 25 – 1 h 28. Renoncer à 2 € de prime est un coût, comme payer 2 € de taxe : c'est le raisonnement à la marge. Question : qui, dans l'amphi, paie cette subvention ? (Tous les contribuables.) Transition : le tableau récapitulatif.
 :::
 
-## Même objectif, quatre payeurs : l'instrument répartit le coût
+## Trois instruments, ou rien : qui supporte le coût
 
-| Instrument | Qui paie ? | Budget public |
-|---|---|---|
-| Taxe t = 2 € | les conducteurs : 12 000 € de taxe et 2 000 € de surplus | +12 000 € |
-| Norme bien ciblée | les conducteurs écartés : 2 000 € | 0 |
-| Subvention de 2 € | les contribuables : 4 000 € | −4 000 € |
-| Rien (8 000 trajets) | les riverains : 16 000 € de pollution | 0 |
+| Instrument | Qui paie ? | Budget public | Bilan pour la société |
+|---|---|---|---|
+| Taxe t = 2 € | les conducteurs : 12 000 € de taxe et 2 000 € de surplus | +12 000 € | +2 000 € |
+| Norme bien ciblée | les conducteurs écartés : 2 000 € | 0 | +2 000 € |
+| Subvention de 2 € | les contribuables : 4 000 € | −4 000 € | +2 000 € |
+| Rien (8 000 trajets) | les riverains : 16 000 € de pollution | 0 | 0 (référence) |
 
-: Chiffres fictifs, montants par jour ; 6 000 trajets avec les trois instruments.
+: Chiffres fictifs, montants par jour ; 6 000 trajets avec les trois instruments.
 
 . . .
 
-Les riverains gardent 12 000 € de pollution par jour ; comme le dit Coase, choisir l'instrument, c'est d'abord répartir le coût.
+Les riverains gardent 12 000 € de pollution par jour ; dans l'esprit de Coase, choisir l'instrument, c'est aussi répartir le coût.
 
 ::: {.notes}
-1 h 28 – 1 h 34. Avec les trois instruments, les riverains subissent encore 2 × 6 000 = 12 000 € de pollution par jour : l'optimum n'est pas zéro pollution. C'est l'idée de Coase : le choix de l'instrument est d'abord un choix de répartition. Question à l'amphi : quel instrument choisiriez-vous, et pourquoi ? Noter les réponses, on y revient dans la controverse. Lecture du tableau, ligne par ligne. Taxe : principe pollueur-payeur ; les pollueurs paient le dommage qu'ils causent encore (12 000 €), qui égale exactement le dommage restant : l'État pourrait les rendre aux riverains. Norme : les pollueurs ne paient que l'effort de réduction (2 000 €) ; les riverains gardent 12 000 € de pollution à leur charge. Subvention : le contribuable paie. Rien : les riverains paient tout. Transition : jusqu'ici, la ville connaissait la demande ; et si elle la connaît mal ?
+1 h 28 – 1 h 34. Avec les trois instruments, les riverains subissent encore 2 × 6 000 = 12 000 € de pollution par jour : l'optimum n'est pas zéro pollution. Dans l'esprit de Coase, le choix de l'instrument est aussi un choix de répartition. Question à l'amphi : quel instrument choisiriez-vous, et pourquoi ? Noter les réponses, on y revient dans la controverse. Lecture du tableau, ligne par ligne. Taxe : principe pollueur-payeur ; les pollueurs paient le dommage qu'ils causent encore (12 000 €), qui égale exactement le dommage restant : l'État pourrait les rendre aux riverains. Norme : les pollueurs ne paient que l'effort de réduction (2 000 €) ; les riverains gardent 12 000 € de pollution à leur charge. Subvention : le contribuable paie. Rien : les riverains paient tout. Transition : jusqu'ici, la ville connaissait la demande ; et si elle la connaît mal ?
 :::
 
 ## Prix ou quantité (1/3) : la ville connaît mal la demande
@@ -548,24 +558,24 @@ graphe_weitzman(base_size = 24)
 
 ::: {.incremental}
 - **Dommage constant** (Dm = 2 € toujours) : le vrai optimum est 5 000 trajets si la demande est basse, 7 000 si elle est haute. La taxe tombe juste ; la norme se trompe de 1 000 trajets à chaque fois.
-- Chaque erreur coûte un petit triangle : ½ × 1 × 1 = **500 € de perte par jour**.
+- Chaque erreur coûte un petit triangle : ½ × 1 000 × 1 = **500 € de perte par jour**.
 - **Dommage qui grimpe vite au-delà de 6 000 trajets** : dépasser coûte très cher ; la norme, qui garantit 6 000, l'emporte.
 :::
 
 ::: {.notes}
-1 h 43 – 1 h 47. Avec la norme : trop de trajets si la demande est basse, trop peu si elle est haute. Exemple de dommage qui grimpe : dépasser un seuil légal entraîne une sanction. C'est le résultat de Weitzman. Question : pour un dommage constant, pourquoi la taxe tombe-t-elle juste quelle que soit la demande ? Transition : une application, le dioxyde d'azote.
+1 h 43 – 1 h 47. Avec la norme : trop de trajets si la demande est basse, trop peu si elle est haute. Exemple de dommage qui grimpe : passé un seuil de concentration, chaque trajet de plus abîme beaucoup plus la santé. C'est le résultat de Weitzman. Question : pour un dommage constant, pourquoi la taxe tombe-t-elle juste quelle que soit la demande ? Transition : une application, le dioxyde d'azote.
 :::
 
-## Application : le NO₂ appelle une norme, le CO₂ un prix
+## Application : NO₂ et CO₂, la forme du dommage décide
 
 ::: {.incremental}
 - **NO₂** : le droit européen fixe des **valeurs limites** de concentration ; la France a été condamnée par la Cour de justice de l'Union européenne pour les avoir dépassées « de manière systématique et persistante » ([*The Conversation*, 11/06/2026](https://theconversation.com/zfe-de-la-suppression-au-sursis-une-saga-juridique-qui-na-pas-encore-dit-son-dernier-mot-284844)).
-- Au-delà du seuil, la sanction rend le dépassement très coûteux : argument de Weitzman pour un instrument qui garantit le résultat.
+- Chez Weitzman, ce qui compte est le dommage (Dm), pas l'amende, un transfert : s'il grimpe vite au-delà d'un seuil, mieux vaut garantir la quantité.
 - **CO₂** : le dommage d'une tonne de plus est à peu près constant, car il dépend du stock mondial ; cela plaide pour un prix.
 :::
 
 ::: {.notes}
-1 h 47 – 1 h 49. Une ZFE n'est qu'une approximation de cet instrument : elle interdit des vignettes sans plafonner les émissions. Question : pourquoi une tonne de CO₂ émise à Lyon fait-elle le même dommage qu'à Pékin ? Transition : les ZFE marchent-elles ? Il faut savoir mesurer.
+1 h 47 – 1 h 49. Le seuil juridique n'est qu'un substitut du seuil sanitaire. Une ZFE n'approche cet instrument que de loin : elle interdit des vignettes sans plafonner les émissions. Question : pourquoi une tonne de CO₂ émise à Lyon fait-elle le même dommage qu'à Pékin ? Transition : les ZFE marchent-elles ? Il faut savoir mesurer.
 :::
 
 ## Contrefactuel et effet propre : comparer avec la situation sans politique
@@ -590,7 +600,8 @@ Chiffres fictifs. Émissions des villes à ZFE : de 100 à 61 en cinq ans. Ville
 ::: {.incremental}
 1. *Première différence*, l'avant-après dans chaque groupe : −39 % avec ZFE, −34 % sans ; le parc se renouvelle partout.
 2. *Seconde différence*, l'écart entre les groupes : −39 − (−34) = **−5 points**.
-3. L'effet propre de la ZFE est donc de 5 points, et non de 39 % : ce sont les **doubles différences**.
+3. L'effet propre de la ZFE est donc de 5 points, et non de 39 % : ce sont les **doubles différences**.
+4. Hypothèse : sans ZFE, les deux groupes auraient évolué de la même façon.
 :::
 
 ::: {.notes}
@@ -650,7 +661,7 @@ graphe_effet_zfe(base_size = 24)
 ::::
 
 ::: {.notes}
-1 h 57 – 2 h 01. En gris, le contrefactuel : 26 intercommunalités comparables sans ZFE. Sondage à main levée avant le clic du point d'attention : que répondre à quelqu'un qui dit « les émissions d'oxydes d'azote ont baissé de 38,9 % grâce aux ZFE » ? Ce raisonnement est faux : elles auraient baissé de 34,3 % sans ZFE, le parc se renouvelle de toute façon ; la ZFE n'explique que 4,6 points sur 38,9. « La ZFE ne sert à rien » est faux aussi : l'effet est petit, mais mesuré et différent de zéro. Comparer un avant et un après ne suffit jamais : il faut un contrefactuel. L'intervalle de confiance est la fourchette dans laquelle le contrefactuel se situe très probablement. Pour les trois polluants, la barre bleue sort de la fourchette grise : l'effet est mesuré. Question : quelle part de la baisse des oxydes d'azote revient à la ZFE ? Transition : même logique sur le parc automobile.
+1 h 57 – 2 h 01. En gris, le contrefactuel : 26 intercommunalités comparables sans ZFE. Sondage à main levée avant le clic du point d'attention : que répondre à quelqu'un qui dit « les émissions d'oxydes d'azote ont baissé de 38,9 % grâce aux ZFE » ? Ce raisonnement est faux : elles auraient baissé de 34,3 % sans ZFE, le parc se renouvelle de toute façon ; la ZFE n'explique que 4,6 points sur 38,9. « La ZFE ne sert à rien » est faux aussi : l'effet est petit, mais mesuré et différent de zéro. Comparer un avant et un après ne suffit jamais : il faut un contrefactuel. L'Insee juge l'hypothèse des doubles différences satisfaite pour la plupart des indicateurs, dont le parc ; une réserve de ce cours : des voitures revendues hors zone pourraient arriver chez les témoins et grossir l'effet. Les achats changent jusqu'à deux ans avant la ZFE ; la comparaison part de trois ans avant, donc avant cette anticipation. Pour les oxydes d'azote, l'intervalle de confiance situe l'effet entre 1,1 et 8,3 points (notre calcul). L'intervalle de confiance est la fourchette dans laquelle le contrefactuel se situe très probablement. Pour les trois polluants, la barre bleue sort de la fourchette grise : l'effet est mesuré. Question : quelle part de la baisse des oxydes d'azote revient à la ZFE ? Transition : même logique sur le parc automobile.
 :::
 
 ## Parc automobile : l'essentiel du verdissement se serait produit sans ZFE
@@ -677,10 +688,10 @@ graphe_parc_zfe(base_size = 24)
 ::::
 
 ::: {.notes}
-2 h 01 – 2 h 04. Exception : les Crit'Air 2, dont le parc baisse alors qu'il aurait augmenté sans ZFE. Effets : +5,8 points pour les Crit'Air 1 et électriques, −4,5 points pour les Crit'Air 3. Question : pourquoi les plus vieilles voitures disparaissent-elles même sans ZFE ? Transition : la baisse des émissions a-t-elle commencé avec les ZFE ?
+2 h 01 – 2 h 04. Exception : les Crit'Air 2, dont le parc baisse alors qu'il aurait augmenté sans ZFE. Effets : +5,8 points pour les Crit'Air 1 et électriques, −4,5 points pour les Crit'Air 3. Crit'Air 2 : l'Insee observe aussi un recul des achats de diesels neufs, classés Crit'Air 2, mais juge ce résultat fragile, car il était déjà plus marqué dans les futures ZFE avant la mesure. Question : pourquoi les plus vieilles voitures disparaissent-elles même sans ZFE ? Transition : la baisse des émissions a-t-elle commencé avec les ZFE ?
 :::
 
-## Émissions des voitures : une baisse continue depuis 1990, avant les ZFE
+## Émissions des voitures : une baisse engagée depuis 1990, avant les ZFE
 
 :::: {.columns}
 ::: {.column width="60%"}
@@ -698,7 +709,7 @@ graphe_emissions_voitures(base_size = 24)
 
 ::: {.fragment}
 
-- La baisse « sans ZFE » estimée par l'Insee prolonge cette tendance de trente ans.
+- La baisse « sans ZFE » estimée par l'Insee prolonge cette tendance, avec un palier pour les NOx : indice 35,5 en 2011, 35,6 en 2016.
 :::
 :::
 ::::
@@ -714,7 +725,7 @@ graphe_emissions_voitures(base_size = 24)
 D'après l'Insee ([Insee Analyses n° 124, 27/08/2026](https://www.insee.fr/fr/statistiques/9031856)) :
 
 ::: {.incremental}
-- **La vignette, pas le kilomètre** : les voitures des résidents ne roulent pas significativement moins ; la ZFE change **quelle** voiture on conduit, pas **combien** on roule.
+- **La vignette, pas le kilomètre** : les voitures des résidents ne roulent pas significativement moins ; la ZFE change **quelle** voiture on conduit, pas **combien** on roule. Leur nombre recule très légèrement (1,3 %), difficile à attribuer à la seule ZFE.
 - **Des voitures qui partaient déjà** : les Crit'Air 5 et non classées pesaient environ 6 % du parc trois ans avant (223 400 voitures sur 3,6 millions).
 - **Peu de contrôles** : environ 12 600 contraventions liées aux ZFE en 2019, 2 300 en 2024.
 :::
@@ -760,82 +771,27 @@ graphe_parc_critair(base_size = 24)
 - Une partie des voitures polluantes est revendue d'occasion dans des territoires sans restriction, non voisins de la zone.
 :::
 
-. . .
-
-**Changer d'instrument, c'est changer de perdants** : une taxe sur le carburant ou au kilomètre frapperait d'autres ménages.
-
 ::: {.notes}
-2 h 11 – 2 h 17. C'est l'exemple chiffré 3/4 (étape 7 de l'exemple de la page) : la norme demande l'effort selon l'âge de la voiture, pas selon la pollution émise. Sur huit villes étudiées, employés et ouvriers sont les plus touchés dans six (C. Liotta, *The Conversation*, 27/11/2024) ; une ZFE visant les Crit'Air 3 à 5 ferait perdre à certaines catégories plus de 20 % des emplois accessibles dans quatre villes sur huit. Gains de santé : surtout aux plus riches à Paris, l'inverse à Bruxelles, selon Liotta ; « également répartis » en région parisienne, selon une étude citée par Poulhès ; la question reste ouverte. Par territoire : dans les communes proches, le parc verdit comme ailleurs (Insee, 27/08/2026) ; le centre respire, des territoires éloignés héritent des vieilles voitures. Question : quels ménages une taxe sur le carburant toucherait-elle ? Transition : les données de l'Insee sur le carburant.
+2 h 11 – 2 h 17. La norme demande l'effort selon la vignette, pas selon les kilomètres parcourus. Sur huit villes étudiées, employés et ouvriers sont les plus touchés dans six (C. Liotta, *The Conversation*, 27/11/2024) ; une ZFE visant les Crit'Air 3 à 5 ferait perdre à certaines catégories plus de 20 % des emplois accessibles dans quatre villes sur huit. Gains de santé : surtout aux plus riches à Paris, l'inverse à Bruxelles, selon Liotta ; « également répartis » en région parisienne, selon une étude citée par Poulhès ; la question reste ouverte. Par territoire : dans les communes proches, le parc verdit comme ailleurs (Insee, 27/08/2026) ; le centre respire, des territoires éloignés héritent des vieilles voitures. Question : un prix toucherait-il les mêmes ménages qu'une interdiction ? Transition : la comparaison avec Londres.
 :::
 
-## Exposition au carburant : ruraux plus touchés, part doublée au printemps 2026
+## ZFE ou péage : mêmes voitures, autres payeurs
 
-:::: {.columns}
-::: {.column width="60%"}
-```{r}
-#| fig-width: 8
-#| fig-height: 5.4
-#| fig-alt: "Barres horizontales : part des ménages avec voiture consacrant plus d'un mois de revenu par an au carburant. En bleu, aux prix de 2021 : urbain 9,0 %, rural 13,5 %, ensemble 10,6 %. En ambre, aux prix du printemps 2026 : urbain 18,8 %, rural 29,0 %, ensemble 22,4 %, environ deux fois plus qu'en 2021."
-graphe_carburant(base_size = 24)
-```
-:::
+Londres, ULEZ : un prix, 12,50 £ par jour pour les vieux véhicules ([Transport for London](https://tfl.gov.uk/modes/driving/ultra-low-emission-zone)).
 
-::: {.column width="40%"}
-- Part des ménages avec voiture qui consacrent plus d'un mois de revenu par an au carburant.
-
-::: {.incremental}
-- Prix de 2021 : rural 13,5 %, urbain 9,0 %, ensemble 10,6 %.
-- Scénario Insee, prix du printemps 2026 : rural **29,0 %**, urbain 18,8 % ; l'écart passe de 4,5 à **10,2 points**.
-:::
-:::
-::::
-
-::: {.notes}
-2 h 17 – 2 h 20. Insee Première n° 2125, 08/09/2026. Bleu : aux prix de 2021 ; ambre : scénario de l'Insee à revenus et kilomètres de 2021, aux prix du printemps 2026 (2,0 € le litre d'essence, 2,2 € le gazole). Question : pourquoi les ruraux sont-ils plus exposés ? (Plus de kilomètres, moins de transports en commun.) Le rapport entre rural et urbain reste voisin de 1,5. Question : pourquoi parler de scénario et non d'observation ? L'Insee parle d'un « léger creusement » de l'écart. Une taxe sur le carburant pèserait donc plus souvent sur les ménages ruraux, en proportion ; en nombre, les ménages très exposés restent plus nombreux dans les intercommunalités urbaines (tableau complémentaire 3). Transition : ces prix sont-ils encore ceux d'aujourd'hui ?
-:::
-
-## Prix à la pompe : en octobre 2026, au-dessus du scénario de l'Insee
-
-:::: {.columns}
-::: {.column width="60%"}
-```{r}
-#| fig-width: 8
-#| fig-height: 5.4
-#| fig-alt: "Prix hebdomadaires à la pompe en France de 2019 à octobre 2026, gazole en bleu et sans plomb 95 en ambre : bond en mars 2026, dans la bande grise du printemps 2026, puis nouvelle hausse jusqu'à 2,35 € pour le gazole et 2,23 € pour le sans plomb 95 la semaine du 19 octobre."
-graphe_prix_carburants(base_size = 24)
-```
-:::
-
-::: {.column width="40%"}
-- Printemps 2026, en gris : en moyenne 2,04 € le litre de sans plomb 95, 2,14 € le gazole, proche du scénario.
-
-::: {.fragment}
-
-- Semaine du 19 octobre : gazole **2,35 €**, sans plomb 95 **2,23 €**.
-- Les parts du scénario 2026 de l'Insee sont un plancher, pas un plafond.
-:::
-:::
-::::
-
-[Source : [Commission européenne, *Weekly Oil Bulletin*](https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en), prix toutes taxes (consulté le 22/10/2026).]{.wp-source}
-
-::: {.notes}
-2 h 20 – 2 h 22. Moyennes nationales pondérées, toutes taxes, pas des relevés de station. Scénario de l'Insee : 2,0 € le litre d'essence, 2,2 € le gazole. À revenus et kilomètres inchangés, des prix plus élevés ne peuvent qu'accroître la part des ménages très exposés. Question : quels ménages ces nouvelles hausses touchent-elles le plus ? Transition : et selon l'âge ?
-:::
-
-## Par génération : une taxe sur le carburant pèserait surtout sur les actifs
-
-::: {.incremental}
-- Parmi les ménages très exposés au prix du carburant, 77,9 % ont au moins un membre en emploi, contre 70,9 % pour l'ensemble des ménages motorisés.
-- Les ménages sans emploi de 65 ans ou plus n'en représentent que 10,2 %, contre 24,3 % ([Insee Première n° 2125](https://www.insee.fr/fr/statistiques/9037833), données 2021).
-:::
+| | ZFE : interdiction | ULEZ : péage |
+|---|---|---|
+| Trajet très utile en vieille voiture | impossible sans la remplacer, sauf dérogation | possible en payant |
+| Recette publique | aucune | oui, qui peut financer des aides |
+| Ménage modeste à vieille voiture | remplace ou renonce | paie, remplace ou renonce |
 
 . . .
 
-La charge tomberait surtout sur les actifs qui roulent loin pour travailler.
+- Dans le modèle, avec un péage de 2 € = Dm, les salariés écartés paieraient 2 € au lieu de perdre 6 €.
+- **Changer d'instrument, c'est changer de perdants.**
 
 ::: {.notes}
-2 h 22 – 2 h 24. Pour les ménages de 65 ans ou plus, l'âge est celui de la personne de référence. Question : qui, dans votre entourage, roule loin pour travailler ? Transition : résumer la chaîne de causalité d'une ZFE.
+2 h 17 – 2 h 23. Comparaison à dommage égal : la pollution locale. Le modèle ne dit pas que 12,50 £ soit le bon montant. En 2023, quatre arrondissements périphériques et le comté du Surrey perdent leur recours contre l'extension de la ULEZ à presque tout le Grand Londres, en vigueur le 29 août ; prime à la casse de 110 millions de livres (Mairie de Londres, 28/07/2023). Une taxe sur le carburant viserait autre chose : voir le complément de la page. Question : qui préfère le péage, qui préfère l'interdiction ? Transition : résumer la chaîne de causalité d'une ZFE.
 :::
 
 ## Chaîne de causalité d'une ZFE : coûts et bénéfices ne coïncident pas {.smaller}
@@ -854,19 +810,20 @@ La charge tomberait surtout sur les actifs qui roulent loin pour travailler.
 Le coût d'adaptation tombe à l'étape 2, le bénéfice sanitaire à l'étape 4 : ce ne sont pas toujours les mêmes personnes.
 
 ::: {.notes}
-2 h 24 – 2 h 26. Question : à quelle étape une aide publique devrait-elle intervenir ? Transition : l'accompagnement existant, le leasing social.
+2 h 23 – 2 h 25. Question : à quelle étape une aide publique devrait-elle intervenir ? Transition : l'accompagnement existant, le leasing social.
 :::
 
 ## Leasing social : une subvention financée par les certificats d'économies d'énergie
 
 ::: {.incremental}
-- En 2025, 50 000 aides pour louer une voiture électrique, jusqu'à 5 700 € pour les ménages très modestes ; environ 49 600 utilisées ([*L'Info durable*, 30/12/2025](https://www.linfodurable.fr/voitures-electriques-quelques-heures-de-la-fin-2025-le-leasing-social-na-pas-fait-le-plein-53945)).
+- En 2025, 50 000 aides pour louer une voiture électrique ; environ 49 600 utilisées ([*L'Info durable*, 30/12/2025](https://www.linfodurable.fr/voitures-electriques-quelques-heures-de-la-fin-2025-le-leasing-social-na-pas-fait-le-plein-53945)).
+- Jusqu'à 7 000 € par véhicule, 27 % du prix au plus, pour des ménages modestes qui roulent beaucoup pour travailler ([Justice.fr](https://www.justice.fr/fiche/location-sociale-voitures-electriques-2e-edition-leasing-social)).
 - 350 M€ financés par les certificats d'économies d'énergie, et non par l'impôt : les vendeurs d'énergie peuvent en répercuter le coût sur tous les consommateurs (incidence).
 - Risque d'**effet d'aubaine** : le parc verdit fortement même sans ZFE.
 :::
 
 ::: {.notes}
-2 h 26 – 2 h 28. Chiffres d'après le ministère de la Transition écologique. Pour ses bénéficiaires, c'est une subvention ; mais ce n'est pas l'impôt qui la finance. Effet d'aubaine : une partie des aides finance des achats qui auraient eu lieu de toute façon. Les chiffres de l'Insee ne permettent pas de le mesurer : leur contrefactuel est « sans ZFE », pas « sans aide », et les intercommunalités témoins reçoivent elles aussi les aides nationales. Transition : au-delà des ménages, quels secteurs et quels agents gagnent ou perdent ?
+2 h 25 – 2 h 28. Chiffres d'après le ministère de la Transition écologique. Pour ses bénéficiaires, c'est une subvention ; mais ce n'est pas l'impôt qui la finance. Effet d'aubaine : une partie des aides finance des achats qui auraient eu lieu de toute façon. Les chiffres de l'Insee ne permettent pas de le mesurer : leur contrefactuel est « sans ZFE », pas « sans aide », et les intercommunalités témoins reçoivent elles aussi les aides nationales. Transition : au-delà des ménages, quels secteurs et quels agents gagnent ou perdent ?
 :::
 
 ## Par agent et par secteur : la zone gagne, les vieux véhicules perdent {.smaller}
@@ -881,12 +838,8 @@ Le coût d'adaptation tombe à l'étape 2, le bénéfice sanitaire à l'étape 4
 
 : Source : [Insee, 27/08/2026](https://www.insee.fr/fr/statistiques/9031856) ; [SDES, 10/07/2026](https://www.statistiques.developpement-durable.gouv.fr/66-millions-de-vehicules-utilitaires-legers-en-circulation-au-1er-janvier-2026).
 
-. . .
-
-Londres, 2023 : la ULEZ fait payer 12,50 £ par jour aux vieux véhicules ; cinq collectivités périphériques perdent leur recours ([Transport for London](https://tfl.gov.uk/modes/driving/ultra-low-emission-zone) ; [Mairie de Londres, 28/07/2023](https://www.london.gov.uk/landmark-high-court-win-mayor-means-ulez-expansion-will-go-ahead)).
-
 ::: {.notes}
-2 h 28 – 2 h 30. Au 1er janvier 2026, chiffres du SDES (10/07/2026) : 33,0 % = 16,6 % de Crit'Air 3 + 16,4 % de Crit'Air 4, 5 ou non classés. Le levier politique : la norme fait payer les propriétaires de vieux véhicules, la taxe tous les conducteurs, la subvention le contribuable ou, avec les CEE, les consommateurs d'énergie. Les pertes sont concentrées et visibles, les gains de santé diffus : les perdants s'organisent plus facilement (la CAPEB réclame des dérogations pour les professionnels ; l'Académie nationale de médecine défend le maintien des ZFE). Londres : un prix plutôt qu'une interdiction ; recours rejeté en juillet 2023, extension le 29 août ; prime à la casse de 110 millions de livres. Décembre 2018 : la hausse de la taxe carbone prévue pour 2019 est annulée face aux « gilets jaunes ». Question à l'amphi : qui s'organise le plus facilement, ceux qui perdent beaucoup chacun ou ceux qui gagnent un peu chacun ? Transition : faut-il garder les ZFE ?
+2 h 28 – 2 h 30. Au 1er janvier 2026, chiffres du SDES (10/07/2026) : 33,0 % = 16,6 % de Crit'Air 3 + 16,4 % de Crit'Air 4, 5 ou non classés. Le levier politique : la norme fait payer les propriétaires de vieux véhicules, la taxe tous les conducteurs, la subvention le contribuable ou, avec les CEE, les consommateurs d'énergie. Les pertes sont concentrées et visibles, les gains de santé diffus : les perdants s'organisent plus facilement (la CAPEB réclame des dérogations pour les professionnels ; l'Académie nationale de médecine défend le maintien des ZFE). Décembre 2018 : la hausse de la taxe carbone prévue pour 2019 est annulée face aux « gilets jaunes ». Question à l'amphi : qui s'organise le plus facilement, ceux qui perdent beaucoup chacun ou ceux qui gagnent un peu chacun ? Transition : faut-il garder les ZFE ?
 :::
 
 ## Controverse : garder les ZFE, et qui doit en payer le coût
@@ -934,14 +887,14 @@ Londres, 2023 : la ULEZ fait payer 12,50 £ par jour aux vieux véhicules ; cin
 ::: {.retenir}
 - Externalité négative : Cms = Cm + Dm dépasse le coût privé ; le marché produit trop.
 - La taxe pigouvienne (t = Dm) mène à Q° ; sa recette est un transfert, pas une perte.
-- Taxe, norme, subvention : même quantité, payeurs différents (Coase).
+- Taxe, norme, subvention : même quantité, payeurs différents (dans l'esprit de Coase).
 - Dommage qui grimpe vite : fixer la quantité ; dommage constant : fixer le prix (Weitzman).
 - Effet propre contre un contrefactuel : 4,6 points sur 38,9 % ([Insee, 2026](https://www.insee.fr/fr/statistiques/9031856)).
-- Qui doit payer relève d'un jugement ; l'analyse dit qui paie.
+- Qui paie : le pollueur (taxe), l'écarté (norme), le contribuable (subvention), le riverain (rien). [**Analyse normative**]{.normatif} : qui **doit** payer relève d'un jugement.
 :::
 
 ::: {.notes}
-2 h 40 – 2 h 43. Question : « Avec la norme, qui paie ? » Reprendre la question de départ : le pollueur paie avec la taxe, le pollueur écarté avec la norme, le contribuable avec la subvention, le riverain si l'on ne fait rien. Transition : le plan de dissertation.
+2 h 40 – 2 h 43. Question : « Avec la norme, qui paie ? » Reprendre la question de départ. Transition : le plan de dissertation.
 :::
 
 ## Plan de dissertation : ce que dit l'outil, ce qu'il ne tranche pas

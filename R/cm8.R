@@ -600,4 +600,18 @@ stopifnot(
   with(demo_cm8, all(solde_naturel[annee >= 2011] < 0)),
   with(demo_cm8, all(solde_naturel[annee >= 2021] >= -64000 & solde_naturel[annee >= 2021] <= -55000))
 )
+# Réponse à la question (page et diapos) : PIB avant et après le premier plan, écarts de taux,
+# années où le ratio baisse malgré un taux apparent supérieur à la croissance
+ecart_tx <- function(an) r1(tx("grece", an) - tx("allemagne", an))
+stopifnot(
+  proche(r1(var_pct(gr("pib_reel", 2008), gr("pib_reel", 2009))), -4.1),
+  proche(r1(var_pct(gr("pib_reel", 2009), gr("pib_reel", 2013))), -23.9),
+  proche(r1(var_pct(gr("pib_reel", 2010), gr("pib_reel", 2018))), -15.9),
+  proche(vapply(c(2012, 2014, 2015, 2018), ecart_tx, numeric(1)), c(21.0, 5.8, 9.2, 3.8)),
+  proche(r1(gr("dette", 2012) - gr("dette", 2011)), -11.0),
+  proche(r1(gr("dette", 2015) - gr("dette", 2014)), -3.1),
+  decomposition_dette(2012)$ecart > 0, decomposition_dette(2015)$ecart > 0,
+  # 2011 sans croissance : i × d - s, près de 10 points
+  abs(dec_2011$i / 100 * gr("dette", 2010) - dec_2011$s - 10) < 0.5
+)
 rm(v)

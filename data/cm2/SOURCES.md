@@ -90,12 +90,12 @@
 - **Contenu** : part des fumeurs réguliers, en % des adultes, par sexe, pour chaque enquête de 1953 à 2024. Une ligne par enquête.
   - `annee` : année de l'enquête ;
   - `hommes_pct`, `femmes_pct` : lignes (1) et (4) du tableau ;
-  - `enquete` : organisme commanditaire (SEITA, INSEE, INPES, Santé publique France).
+  - `enquete` : organisme commanditaire (SEITA, INSEE, INPES, Santé publique France), sauf 2023 : enquête EROPP (OFDT).
 - **Source** : C. Hill (2026), tableau 2.1, p. 34, même fichier PDF que `cigarettes_tabac_rouler_hill.csv` (même URL, même SHA-256).
 - **Téléchargé et lu le** : 22/10/2026 (`pdftotext -layout`, valeurs recopiées à la main puis vérifiées par `_drafts/donnees/cm2/extraction.R`).
-- **Traitement** : aucun.
+- **Traitement** : aucune valeur modifiée. Le 23/12/2026, l'étiquette `enquete` de 2023 est passée de « Santé publique France » à « EROPP (OFDT) » : le tableau 2.1 de Hill place 2023 dans la colonne Santé publique France, mais le graphique 4 de l'OFDT (PDF p. 12) donne « Baromètre 2000-2022, 2024, EROPP 2023 » et la bibliographie de Hill cite l'édition 2023 de l'enquête EROPP. `_drafts/donnees/cm2/extraction.R` n'a pas été modifié.
 - **Utilisé par** : `R/cm2.R` (`fumeurs_cm2`, `fumeurs_annee()`, `graphe_fumeurs_sexe()`), donc `cours/cm2.qmd` (figure `fig-fumeurs-sexe`) et `slides/cm2.qmd`.
 - **Attention** :
-  - les enquêtes changent de champ et de définition au fil du temps ; depuis 2017 (Santé publique France), les valeurs sont celles du tabagisme quotidien des 18-75 ans et coïncident avec le graphique 4 de l'OFDT (2026) ;
+  - les enquêtes changent de champ et de définition au fil du temps ; depuis 2017, les valeurs sont celles du tabagisme quotidien des 18-75 ans (2023 : EROPP, non strictement comparable au Baromètre) et coïncident avec le graphique 4 de l'OFDT (2026) ;
   - il n'y a pas d'enquête entre 1953 et 1980 ;
   - pour 2014, le tableau donne 32,9 % (hommes) et 24,4 % (femmes), soit environ 28,5 % en moyenne pondérée : plus que les « environ 25 % en 2014 » cités dans la page d'après *La finance pour tous* (l'OFDT situe les 25 % en 2021). Corrigé le 22/10/2026 : la page et la diapo d'ouverture donnent désormais « environ 25 % en 2021 à 18 % en 2024 » (Santé publique France, citée par l'OFDT, 2026, p. 13).

@@ -428,12 +428,28 @@ stopifnot(
   nrow(livraisons_cm1) == 19, !anyNA(livraisons_cm1),
   max(livraisons_cm1$mois) == "2026-07",
   proche(round(var_livraisons(1:2), 1), -6.0),
-  proche(round(var_livraisons(3:7), 1), -4.9),
-  # « jusqu'à 40 % de plus » : plus haut du gazole de mars à juillet (13/04) rapporté au 23/02
-  proche(round(var_pct(prix_semaine("gazole", "2026-02-23"),
-                       max(prix_pompe_cm1$gazole[prix_pompe_cm1$date >= as.Date("2026-03-01") &
-                                                 prix_pompe_cm1$date <= as.Date("2026-07-31")]))), 40)
+  proche(round(var_livraisons(3:7), 1), -4.9)
 )
+# Par carburant : gazole -8,0 % (janv.-févr.) puis -7,2 % (mars-juillet), essence +1,2 %
+local({
+  var_carburant <- function(carburant, mois) {
+    tot <- function(a) sum(livraisons_cm1[[carburant]][livraisons_cm1$annee == a &
+                                                        livraisons_cm1$num_mois %in% mois])
+    round(var_pct(tot("2025"), tot("2026")), 1)
+  }
+  stopifnot(proche(var_carburant("gazole_routier", 1:2), -8.0),
+            proche(var_carburant("gazole_routier", 3:7), -7.2),
+            proche(var_carburant("essence", 3:7), 1.2))
+})
+# Plafond TotalEnergies sur le gazole (2,25 €) : moyenne nationale au-dessous du
+# 27/07 au 31/08 (2,17 à 2,23 €), au-dessus à partir de la semaine du 07/09
+local({
+  g <- prix_pompe_cm1$gazole / 1000
+  avant <- g[prix_pompe_cm1$date >= as.Date("2026-07-27") &
+               prix_pompe_cm1$date <= as.Date("2026-08-31")]
+  stopifnot(identical(round(range(avant), 2), c(2.17, 2.23)),
+            all(g[prix_pompe_cm1$date >= as.Date("2026-09-07")] > 2.25))
+})
 
 # ---------------------------------------------------------------------------
 # 7. Schéma « du baril à la pompe » (tableau @tbl-baril-pompe de la page)
@@ -775,3 +791,36 @@ stopifnot(
   with(merge(prix_pompe_cm1, prix_pompe_long_cm1, by = "date"),
        length(date) == 41 && all(abs(gazole.y * 1000 - gazole.x) < 1) && all(abs(essence.y * 1000 - essence.x) < 1))
 )
+
+# Prix moyens de mars à juillet 2026 sur ceux de mars à juillet 2025 : gazole
+# +29 %, essence +16 % ; avec e = -0,3, on attendrait environ -9 % et -5 %
+local({
+  moyenne <- function(carburant, annee) {
+    d <- prix_pompe_long_cm1
+    mean(d[[carburant]][d$date >= as.Date(paste0(annee, "-03-01")) &
+                          d$date <= as.Date(paste0(annee, "-07-31"))])
+  }
+  hausse <- vapply(c("gazole", "essence"),
+                   function(k) var_pct(moyenne(k, 2025), moyenne(k, 2026)), numeric(1))
+  stopifnot(identical(unname(round(hausse)), c(29, 16)),
+            identical(unname(round(0.3 * round(hausse))), c(9, 5)))
+})
+
+# Écart gazole - essence hors taxes (second choc, raffinage), écart essence - brut,
+# et hausses du 23/02 au 12/10 : brut +87 %, hors taxes +57 % (essence)
+local({
+  d <- brut_ht_cm1
+  g_e <- d$gazole_ht - d$essence_ht
+  le <- function(jour) g_e[d$date == as.Date(jour)]
+  entre <- function(a, b) d$date >= as.Date(a) & d$date <= as.Date(b)
+  a_la <- function(col, jour) d[[col]][d$date == as.Date(jour)]
+  stopifnot(
+    round(max(g_e[d$date < as.Date("2026-02-28")]), 2) <= 0.03,
+    proche(round(le("2026-04-13"), 2), 0.31),
+    proche(round(le("2026-06-29"), 2), 0.03),
+    all(abs(g_e[entre("2026-08-01", "2026-10-12")] - 0.20) <= 0.025),
+    identical(round(range(d$ecart_essence[entre("2026-05-11", "2026-10-05")]), 2), c(0.45, 0.55)),
+    proche(round(var_pct(a_la("brut", "2026-02-23"), a_la("brut", "2026-10-12"))), 87),
+    proche(round(var_pct(ht_euro95[["2026-02-23"]], ht_euro95[["2026-10-12"]])), 57)
+  )
+})

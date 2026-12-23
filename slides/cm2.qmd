@@ -97,7 +97,7 @@ Pour le tabac : un fumeur dépendant a **peu de substituts à court terme**.
 
 La **dépense totale** des acheteurs est P × Q ; c'est aussi la recette des vendeurs. Quand le prix monte :
 
-- **peu élastique** (|e| < 1) : la quantité baisse moins vite que le prix ne monte, la dépense **augmente** ;
+- **peu élastique** (|e| < 1) : la quantité baisse moins vite que le prix ne monte ; pour une petite hausse, la dépense **augmente** ;
 - **élastique** (|e| > 1) : la quantité baisse plus vite, la dépense **diminue**.
 :::
 
@@ -158,7 +158,7 @@ L'**incidence fiscale** est la répartition réelle de la charge d'une taxe entr
 :::
 
 ::: {.notes}
-0 h 34 – 0 h 38. Pour le tabac : incidence légale sur les vendeurs, en amont du buraliste ; incidence économique surtout sur les fumeurs, car ils sont le côté le moins élastique. Question : qui verse la TVA au restaurant ? Qui la supporte ? Transition : un produit addictif échappe-t-il à cette logique ?
+0 h 34 – 0 h 38. Pour le tabac : incidence légale sur les vendeurs, en amont du buraliste ; incidence économique surtout sur les fumeurs, selon le modèle, car ils sont le côté le moins élastique. Question : qui verse la TVA au restaurant ? Qui la supporte ? Transition : un produit addictif échappe-t-il à cette logique ?
 :::
 
 ## Becker et Murphy (1988) : un fumeur qui anticipe les prix futurs
@@ -224,7 +224,7 @@ Une **internalité** est un coût qu'une personne s'impose à elle-même, dans l
 :::
 
 ::: {.incremental}
-- **Becker et Murphy** : le fumeur choisit en connaissance de cause ; la taxe ne se justifie que par le coût imposé aux **autres**.
+- **Becker et Murphy** : le fumeur choisit en connaissance de cause ; on en déduit que la taxe ne se justifie que par le coût imposé aux **autres**.
 - **Gruber et Kőszegi** : la taxe doit aussi corriger l'internalité, plus élevée d'au moins un dollar par paquet aux États-Unis.
 :::
 
@@ -439,7 +439,7 @@ Marché fictif, Q en millions de paquets, P en euros. Offre : Q = 16 P − 60. D
 ## Exemple chiffré : demande peu élastique, les acheteurs paient 80 %
 
 ::: {.incremental}
-3. Taxe t = 5 €, le vendeur garde P − 5 : l'offre devient Q = 16 (P − 5) − 60 = 16 P − 140.
+3. Taxe t = 5 € : le vendeur ne garde que P − 5, et l'offre devient Q = 16 (P − 5) − 60 = 16 P − 140.
 4. Cas A : 140 − 4 P = 16 P − 140, soit 20 P = 280 : **P\*′ = 14 €**, Q\*′ = 140 − 4 × 14 = **84**. Le vendeur garde **9 €**.
 5. Partage : l'acheteur paie 4 € de plus (**80 %**), le vendeur garde 1 € de moins (20 %).
 6. Recette : 5 × 84 = **420 M€**, dont 336 payés par les acheteurs et 84 par les vendeurs.
@@ -596,8 +596,12 @@ Taux au 1^er^ janvier 2026, paquet de 20 cigarettes ([Hill, 2026, tableau 5.2](h
 7. L'État reçoit donc **0,72 €** de cet euro.
 :::
 
+::: {.fragment}
+Réserve : le modèle d'incidence suppose des vendeurs qui subissent le prix ; l'élasticité de l'offre du tabac n'est pas mesurée ici.
+:::
+
 ::: {.notes}
-1 h 55 – 1 h 59. Taux de remise : Hill, 2026, tableau 6. Question : qui a intérêt à une hausse du prix de vente ? La chaîne de la séance : la taxe monte le prix (incidence), la quantité baisse de e × la hausse en % (peu au début, plus à long terme), la dépense et la recette montent si |e| < 1. Transition : la réaction dans le temps.
+1 h 55 – 1 h 59. Taux de remise : Hill, 2026, tableau 6. Question : qui a intérêt à une hausse du prix de vente ? La chaîne de la séance : la taxe monte le prix (incidence), la quantité baisse de e × la hausse en % (peu au début, plus à long terme), la dépense et la recette montent, pour une petite hausse, si |e| < 1. Transition : la réaction dans le temps.
 :::
 
 ## Court et long terme (1/3) : la demande de court terme est raide
@@ -689,18 +693,47 @@ graphe_conso_tabac(base_size = 24)
 :::
 
 ::: {.column width="40%"}
-- Prix **× 4,6**, quantités **÷ 2,8**, dépense **+64 %** ; corrigé de l'inflation, prix réel **× 2,9**.
+- Prix **× 4,6**, quantités **÷ 2,8**, dépense **+64 %** ; prix réel **× 2,9**.
 
 ::: {.fragment}
 
-- Effet pour moitié sur le **nombre de fumeurs**, pour moitié sur la **quantité fumée** (OMS, 2012 ; [Hill, 2026](https://www.gustaveroussy.fr/sites/default/files/impact_prix_consommation_tabac_2026.pdf)).
-- Oui, en partie : d'autres mesures ont joué, c'est une **corrélation**, pas une expérience.
+- La formule en % donnerait −0,34 : elle trompe sur de très grandes variations. Dépense réelle presque stable (+3 %) : réaction proche de l'unité.
+- D'autres mesures ont joué : **corrélation**, pas expérience.
 :::
 :::
 ::::
 
 ::: {.notes}
-2 h 06 – 2 h 11. Mêmes faits chez Hill (2026, chapitre 4), sur 2006-2025 : prix réel du tabac (corrigé de l'inflation) × 2,1, ventes de cigarettes des buralistes par adulte ÷ 2,6. Prix en général : +59 % sur 2000-2025 (Eurostat, IPCH, février 2026), d'où le prix réel × 2,9 ; dépense réelle presque stable (+3 %). Moitié-moitié « selon la plupart des experts » (Hill, 2026, § 4.3) ; ceux qui arrêtent sont surtout des adultes. Autres mesures : campagnes, interdiction de vente aux mineurs. Question : pourquoi une corrélation ne suffit-elle pas à prouver l'effet du prix ? La dépense est le prix multiplié par la quantité : P × Q sur une même figure. En 2020, frontières fermées, les quantités ne baissent presque pas (−0,2 %). Les quantités baissent presque autant que le prix réel monte : à long terme, la réaction est bien plus forte que d'une année sur l'autre, mais elle mêle l'effet du prix et celui des autres mesures. Transition : ventes ou consommation ?
+2 h 06 – 2 h 09. Mêmes faits chez Hill (2026, chapitre 4), sur 2006-2025 : prix réel du tabac (corrigé de l'inflation) × 2,1, ventes de cigarettes des buralistes par adulte ÷ 2,6. Prix en général : +59 % sur 2000-2025 (Eurostat, IPCH, février 2026), d'où le prix réel × 2,9 ; dépense réelle presque stable (+3 %). Autres mesures : campagnes, interdiction de vente aux mineurs. Question : pourquoi une corrélation ne suffit-elle pas à prouver l'effet du prix ? La dépense est le prix multiplié par la quantité : P × Q sur une même figure. En 2020, frontières fermées, les quantités ne baissent presque pas (−0,2 %). Les quantités baissent presque autant que le prix réel monte : à long terme, la réaction est bien plus forte que d'une année sur l'autre, mais elle mêle l'effet du prix et celui des autres mesures. Transition : et le nombre de fumeurs ?
+:::
+
+## Part des fumeurs : stable de 2000 à 2016, puis en recul
+
+:::: {.columns}
+::: {.column width="60%"}
+```{r}
+#| fig-width: 8
+#| fig-height: 5.4
+#| fig-alt: "Part des fumeurs réguliers par sexe, de 1953 à 2024 : les hommes passent de 72 % à 20,4 %, les femmes de 17 % à 16,2 % après un sommet d'environ 26 % en 2000 et 2010. Segment en tirets entre 1953 et 1980, trait vertical en tirets en 2017."
+graphe_fumeurs_sexe(base_size = 24)
+```
+:::
+
+::: {.column width="40%"}
+- 2000-2016 : prix réel **+85 %**, quantités **−40 %** ; hommes 33,7 → 33,0 %, femmes 26,4 → 26,0 %.
+
+::: {.fragment}
+
+- 2021-2024 : hommes 27,8 → **20,4 %**, femmes 23,0 → **16,2 %**.
+- Le prix réduit les ventes ; son effet sur les fumeurs est plus tardif, moins sûr.
+:::
+:::
+::::
+
+[Source : sondages SEITA, Insee, Inpes puis Santé publique France (2023 : [OFDT](https://www.ofdt.fr/sites/ofdt/files/2026-05/note-bilan-tabac-2026.pdf)), compilés par [C. Hill (2026), tableau 2.1](https://www.gustaveroussy.fr/sites/default/files/impact_prix_consommation_tabac_2026.pdf) (consulté le 22/10/2026).]{.wp-source}
+
+::: {.notes}
+2 h 09 – 2 h 12. Selon la plupart des experts, une hausse de prix agit pour moitié sur le nombre de fumeurs (surtout des adultes qui arrêtent) et pour moitié sur la quantité fumée (OMS, 2012 ; Hill, 2026, § 4.3) : ces séries cadrent mal avec ce partage. Fumé moins ou acheté ailleurs ? Ces chiffres ne tranchent pas. Chaque point est une enquête ; aucune entre 1953 et 1980 (tirets). Depuis 2017 (trait vertical), tabagisme quotidien des 18-75 ans ; le point 2023 vient de l'enquête EROPP de l'OFDT et ne se compare pas directement aux autres (OFDT, 2026, graphique 4). 2021 et 2024 viennent du Baromètre de Santé publique France. Question : des ventes en baisse prouvent-elles qu'il y a moins de fumeurs ? Transition : ventes ou consommation ?
 :::
 
 ## Fuites : les ventes des buralistes ne sont pas la consommation
@@ -712,7 +745,7 @@ graphe_conso_tabac(base_size = 24)
 :::
 
 ::: {.notes}
-2 h 11 – 2 h 13. Le 17,7 % vient de l'étude TAFE des douanes et de la MILDECA, citée par le ministère de l'Action et des Comptes publics (réponse à la question écrite n° 04515). Question : le tabac à rouler est-il un substitut ? Transition : les ventes de tabac à rouler.
+2 h 12 – 2 h 14. Le 17,7 % vient de l'étude TAFE des douanes et de la MILDECA, citée par le ministère de l'Action et des Comptes publics (réponse à la question écrite n° 04515). Question : le tabac à rouler est-il un substitut ? Transition : les ventes de tabac à rouler.
 :::
 
 ## Tabac à rouler : ventes en hausse jusqu'en 2016, puis en recul
@@ -728,7 +761,7 @@ graphe_cigarettes_rouler(base_size = 24)
 :::
 
 ::: {.column width="40%"}
-- 2000-2016 : cigarettes à l'indice **54**, tabac à rouler à **161** (+61 %).
+- 2000-2016 : cigarettes à l'indice **54**, tabac à rouler à **161** ; en tonnes, −30,9 et +3,4 milliers, soit 11 % de la baisse.
 
 ::: {.fragment}
 
@@ -740,7 +773,7 @@ graphe_cigarettes_rouler(base_size = 24)
 [Source : [C. Hill (2026), tableau 1.1](https://www.gustaveroussy.fr/sites/default/files/impact_prix_consommation_tabac_2026.pdf), ventes en tonnes, France métropolitaine (consulté le 22/10/2026).]{.wp-source}
 
 ::: {.notes}
-2 h 13 – 2 h 15. Rapport de prix entre 20 cigarettes et 16 grammes de tabac à rouler : 2,7 en 2000, 1,3 en 2025 (Hill, 2026). Petit rebond en 2020, frontières fermées. L'année 2023 n'est pas tracée : la ligne du tableau source montre un rebond que les autres sources ne confirment pas (probable coquille). Question : pourquoi le tabac à rouler recule-t-il à son tour ? (Son prix rattrape celui des cigarettes.) Transition : l'autre substitut, acheter à l'étranger.
+2 h 14 – 2 h 16. Rapport de prix entre 20 cigarettes et 16 grammes de tabac à rouler : 2,7 en 2000, 1,3 en 2025 (Hill, 2026). Petit rebond en 2020, frontières fermées. L'année 2023 n'est pas tracée : la ligne du tableau source montre un rebond que les autres sources ne confirment pas (probable coquille). Question : pourquoi le tabac à rouler recule-t-il à son tour ? (Son prix rattrape celui des cigarettes.) Transition : l'autre substitut, acheter à l'étranger.
 :::
 
 ## Prix du tabac en 2025 : France 191, moyenne de l'UE 100
@@ -768,7 +801,7 @@ graphe_prix_europe(base_size = 24)
 [Source : [Eurostat, prc_ppp_ind_1](https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind_1/default/table), poste « Tabac », 2025 (consulté le 22/10/2026).]{.wp-source}
 
 ::: {.notes}
-2 h 15 – 2 h 17. Indice de l'ensemble des produits du tabac, pas le prix d'un paquet ; prix en euros, sans correction du pouvoir d'achat. France 2,35 fois plus chère que l'Espagne. Question : quels fumeurs ont intérêt à acheter de l'autre côté de la frontière ? Transition : ce que ces fuites font à la recette.
+2 h 16 – 2 h 18. Indice de l'ensemble des produits du tabac, pas le prix d'un paquet ; prix en euros, sans correction du pouvoir d'achat. France 2,35 fois plus chère que l'Espagne. Question : quels fumeurs ont intérêt à acheter de l'autre côté de la frontière ? Transition : ce que ces fuites font à la recette.
 :::
 
 ## Droit de consommation : sommet en 2020, puis recul en euros constants
@@ -789,12 +822,13 @@ graphe_recettes_tabac(base_size = 24)
 ::: {.fragment}
 
 - 2020, gonflé par les frontières fermées, est une mauvaise base. Depuis 2019 : **stable** en euros courants (12,60 puis 12,74 Md€), **−13 %** en euros constants.
+- 2019-2025 : prix réel +26 %, quantités −31 % : rapport −1,2, loin de −0,5 à −0,3.
 :::
 :::
 ::::
 
 ::: {.notes}
-2 h 17 – 2 h 21. Une demande peu élastique est une bonne assiette. Deux lectures, qui peuvent se cumuler : moins de fumeurs (le but sanitaire) ou plus d'achats hors réseau (une fuite). Les données ne permettent pas de trancher : Hill reproche à l'État de ne pas s'être donné les moyens de mesurer ces achats de façon indépendante. Transition : une erreur de mesure fréquente.
+2 h 18 – 2 h 21. Une demande peu élastique est une bonne assiette. Deux lectures, qui peuvent se cumuler : moins de fumeurs (le but sanitaire) ou plus d'achats hors réseau (une fuite). Les données ne permettent pas de trancher : Hill reproche à l'État de ne pas s'être donné les moyens de mesurer ces achats de façon indépendante. Transition : une erreur de mesure fréquente.
 :::
 
 ## Point d'attention : ne pas calculer une élasticité sur les seules ventes légales
@@ -813,13 +847,15 @@ Si une partie des fumeurs achète en Belgique ou au marché noir, les ventes des
 2 h 21 – 2 h 23. Question : avec quelles données mesurerait-on la consommation ? (Enquêtes auprès des fumeurs.) Transition : qui gagne, qui perd ?
 :::
 
-## Génération et revenu : jeunes plus sensibles, taxe régressive
+## Génération, revenu, genre : jeunes plus sensibles, taxe régressive
 
 ::: {.incremental}
 - **Jeunes** : plus sensibles que leurs aînés (budget plus petit, dépendance moins installée). Lycéens fumeurs quotidiens : 30,8 % en 2010, **5,6 %** en 2024 ([AFP, 28/05/2026](https://www.cbnews.fr/node/101206)).
 - Taxe **régressive** : un paquet à 13,50 € pèse plus lourd dans un petit budget.
+- Fumeurs quotidiens en 2024 : ouvriers **25,1 %**, cadres 11,8 % ([OFDT, 2026](https://www.ofdt.fr/sites/ofdt/files/2026-05/note-bilan-tabac-2026.pdf)).
 - En théorie, les modestes devraient réagir davantage ; les données françaises ne le montrent pas ([Hill, 2026, § 4.3](https://www.gustaveroussy.fr/sites/default/files/impact_prix_consommation_tabac_2026.pdf)).
 - Pour qui n'arrive pas à arrêter : une **perte de pouvoir d'achat**.
+- Genre : 55 points d'écart en 1953, 4 en 2024.
 :::
 
 ::: {.notes}
@@ -851,36 +887,7 @@ graphe_ventes_frontaliers(base_size = 24)
 [Source : DGDDI, exploitation OFDT ([Douchet, 2026, graphique 2](https://www.ofdt.fr/publication/2026/tabagisme-et-arret-du-tabac-en-2025-2681)), France continentale (consulté le 22/10/2026).]{.wp-source}
 
 ::: {.notes}
-2 h 27 – 2 h 29. Ventes enregistrées, pas consommation : une partie de la baisse est une fuite, non un arrêt du tabac. Près des frontières, le paquet est moins cher de l'autre côté ; les buralistes frontaliers perdent des ventes, compensés par des aides (Hill, 2026, § 7.6). En 2025, la baisse sur un an est presque la même des deux côtés, ce que l'OFDT attribue aux hausses de taxes belges et luxembourgeoises (Douchet, 2026) : de 2024 à 2025, l'indice de niveau des prix du tabac par rapport à la moyenne de l'UE passe de 135,7 à 144,4 en Belgique, de 84,0 à 87,5 au Luxembourg (Eurostat). Question : pourquoi 2020 ressemble-t-il à une expérience ? Transition : l'écart entre hommes et femmes.
-:::
-
-## Tabagisme par sexe : un écart de 55 points en 1953, 4 en 2024
-
-:::: {.columns}
-::: {.column width="60%"}
-```{r}
-#| fig-width: 8
-#| fig-height: 5.4
-#| fig-alt: "Part des fumeurs réguliers par sexe, de 1953 à 2024 : les hommes passent de 72 % à 20,4 %, les femmes de 17 % à 16,2 % après un sommet d'environ 26 % en 2000 et 2010. Segment en tirets entre 1953 et 1980, trait vertical en tirets en 2017."
-graphe_fumeurs_sexe(base_size = 24)
-```
-:::
-
-::: {.column width="40%"}
-- Hommes : baisse presque continue, de 72 % en 1953 à **20,4 %** en 2024.
-
-::: {.fragment}
-
-- Femmes : 16 % en 1980, 26,6 % en 2010, puis **16,2 %** en 2024.
-- 2023-2024 : chute nette pour les deux sexes.
-:::
-:::
-::::
-
-[Source : sondages SEITA, Insee, Inpes puis Santé publique France, compilés par [C. Hill (2026), tableau 2.1](https://www.gustaveroussy.fr/sites/default/files/impact_prix_consommation_tabac_2026.pdf) (consulté le 22/10/2026).]{.wp-source}
-
-::: {.notes}
-2 h 29 – 2 h 30. Sondages Seita, Insee, Inpes puis Santé publique France. Chaque point est une enquête ; aucune entre 1953 et 1980 (tirets). Le champ change : depuis 2017 (trait vertical), tabagisme quotidien des 18-75 ans. 2023 → 2024 : 25,4 → 20,4 % chez les hommes, 20,9 → 16,2 % chez les femmes. Question : pourquoi les femmes ont-elles commencé à fumer plus tard ? Transition : qui gagne et qui perd, agent par agent.
+2 h 27 – 2 h 30. Ventes enregistrées, pas consommation : une partie de la baisse est une fuite, non un arrêt du tabac. Près des frontières, le paquet est moins cher de l'autre côté ; les buralistes frontaliers perdent des ventes, compensés par des aides (Hill, 2026, § 7.6). En 2025, la baisse sur un an est presque la même des deux côtés, ce que l'OFDT attribue aux hausses de taxes belges et luxembourgeoises (Douchet, 2026). Question : pourquoi 2020 ressemble-t-il à une expérience ? Transition : qui gagne et qui perd, agent par agent.
 :::
 
 ## Fumeurs et buralistes perdent, État et substituts gagnent {.smaller}
@@ -893,34 +900,34 @@ graphe_fumeurs_sexe(base_size = 24)
 ::: {.column width="70%"}
 | Agent ou secteur | Gagne ou perd, et pourquoi |
 |---|---|
-| Fumeurs qui continuent | Perd : moins élastiques, ils paient l'essentiel |
+| Fumeurs qui continuent | Perd : moins élastiques, ils paient l'essentiel (modèle) |
 | État | Gagne : 82,5 % du prix, 12,74 Md€ en 2025 ; l'avantage s'effrite |
-| Assurance maladie | Gagne à long terme : 16,5 Md€ de soins en 2019, contre 13 Md€ de taxes |
+| Assurance maladie | Gagne à court terme, discuté à long terme ; 2019 : soins 16,5 Md€, taxes 13 Md€ |
 | Buralistes | Ambigu : 32 850 en 2002, 22 800 en 2025 ; perd près des frontières |
 | Vendeurs étrangers, contrebande | Gagne : écart de prix |
 | Aide à l'arrêt, vapotage | Gagne : substituts nicotiniques +7 % en 2025 |
 
-: Source : synthèse de la page ([Kopp, OFDT, 2023](https://en.ofdt.fr/sites/ofdt/files/2023-08/field_media_document-3235-doc_num--explnum_id-34082-.pdf) ; [Douchet, OFDT, 2026](https://www.ofdt.fr/sites/ofdt/files/2026-05/note-bilan-tabac-2026.pdf)).
+: Source : synthèse de la page ([Barendregt et al., 1997](https://repub.eur.nl/pub/8722) ; [Kopp, OFDT, 2023](https://en.ofdt.fr/sites/ofdt/files/2023-08/field_media_document-3235-doc_num--explnum_id-34082-.pdf) ; [Douchet, OFDT, 2026](https://www.ofdt.fr/sites/ofdt/files/2026-05/note-bilan-tabac-2026.pdf)).
 :::
 ::::
 
 ::: {.notes}
-2 h 30 – 2 h 33. État : 12,74 Md€ de droit de consommation, hors TVA. Buralistes : Hill, 2026, tableau 6 ; 4 999 références au catalogue des douanes en 2026 ; la remise du buraliste suit le prix (environ 1,39 € sur 13,50 €), la taxe part à l'État. Fabricants : moins de 1 € par paquet, mais ils fixent les prix. Non-fumeurs : moins de tabagisme passif ; OMS : plus de 7 millions de morts par an dans le monde, dont 1,6 million de non-fumeurs exposés (*La finance pour tous*, 24/07/2026). Protocole du 2 février 2018 : fonds de transformation des buralistes d'environ 20 millions d'euros par an (*JO* AN, 31/07/2018). Pertes concentrées sur un réseau organisé en confédération, gains de santé diffus et lointains : les buralistes négocient des compensations (protocoles de 2018 et du 19 janvier 2023 ; aide à la transformation plafonnée à 33 000 € par bureau, jusqu'à fin 2027). Contre les fuites, le levier est européen : refonte de la directive sur les accises proposée le 16 juillet 2025, que le Conseil doit adopter à l'unanimité. Question : pourquoi les buralistes obtiennent-ils des compensations, et pas les fumeurs ? Transition : faut-il continuer ?
+2 h 30 – 2 h 33. État : 12,74 Md€ de droit de consommation, hors TVA. Buralistes : Hill, 2026, tableau 6 ; 4 999 références au catalogue des douanes en 2026 ; la remise du buraliste suit le prix (environ 1,39 € sur 13,50 €), la taxe part à l'État. Fabricants : moins de 1 € par paquet, mais ils fixent les prix. Non-fumeurs : moins de tabagisme passif ; OMS : plus de 7 millions de morts par an dans le monde, dont 1,6 million de non-fumeurs exposés (*La finance pour tous*, 24/07/2026). Pertes concentrées sur un réseau organisé en confédération, gains de santé diffus et lointains : les buralistes négocient des compensations. Contre les fuites, le levier est européen : rapprocher les accises des voisins. Question : pourquoi les buralistes obtiennent-ils des compensations, et pas les fumeurs ? Transition : faut-il continuer ?
 :::
 
 ## Controverse : continuer ou non à augmenter le prix du tabac
 
 [**Analyse positive**]{.positif} (ce qui est : mécanismes et effets, vérifiables)
 
-- Les ventes baissent, moins que le prix ne monte (e entre −0,5 et −0,3), davantage à long terme et chez les jeunes.
-- La taxe pèse surtout sur les **fumeurs** ; elle nourrit des **fuites** mal mesurées.
+- Les ventes baissent, moins que le prix ne monte (e entre −0,5 et −0,3), davantage à long terme et chez les jeunes ; le nombre de fumeurs, plus tard.
+- La taxe pèse, selon le modèle, surtout sur les **fumeurs** ; elle nourrit des **fuites** mal mesurées.
 
 . . .
 
 [**Analyse normative**]{.normatif} (ce qui devrait être : dépend de jugements de valeur)
 
 - Faut-il protéger le fumeur contre lui-même ? C'est la question du **paternalisme**.
-- Comment peser la santé de ceux qui arrêtent et le pouvoir d'achat de ceux qui continuent ?
+- Comment peser santé des uns et pouvoir d'achat des autres ?
 
 ::: {.notes}
 2 h 33 – 2 h 37. Débat en amphi, 3 minutes, après le clic. Fumeur jugé pleinement rationnel : la taxe ne couvre que le coût imposé aux autres ; fumeur qui n'arrive pas à tenir ses résolutions : une taxe plus forte se défend. L'OMS juge que la taxe peut devenir « un outil de politique publique favorable aux pauvres » si une partie des recettes finance l'aide au sevrage des ménages modestes (OMS, 2012, citée par Hill, 2026, § 7.6). Transition : les positions en présence.
@@ -929,7 +936,7 @@ graphe_fumeurs_sexe(base_size = 24)
 ## Positions en présence : l'effet du prix est admis par tous
 
 ::: {.incremental}
-- *École de Chicago* ([Becker et Murphy](https://doi.org/10.1086/261558)) : informer, et taxer les seuls dommages causés aux autres.
+- *École de Chicago* ([Becker et Murphy](https://doi.org/10.1086/261558)) : on en déduit qu'il faut informer, et taxer les seuls dommages causés aux autres ([Gruber et Kőszegi, 2002](https://econpapers.repec.org/RePEc:nbr:nberwo:8777)).
 - *Économie comportementale* ([Gruber et Kőszegi](https://doi.org/10.1162/003355301753265570)) : taxe plus élevée, qui corrige aussi l'internalité.
 - *Santé publique* (OMS ; [Hill, 2026](https://www.gustaveroussy.fr/sites/default/files/impact_prix_consommation_tabac_2026.pdf)) : la hausse des prix est « de loin le moyen le plus efficace ».
 - *Buralistes* : marché parallèle ; limiter la hausse des accises à l'inflation ([*JO Sénat*, 08/05/2025](https://www.senat.fr/questions/base/2025/qSEQ250504515.html)).
@@ -960,16 +967,16 @@ La France a ratifié la **Convention-cadre de l'OMS** pour la lutte antitabac, d
 ## À retenir
 
 ::: {.retenir}
-- Tabac : e entre −0,5 et −0,3 ; +10 % de prix, −3 à −5 % de ventes.
-- Demande peu élastique : une hausse de prix augmente la dépense et la recette fiscale.
-- La charge d'une taxe retombe sur le côté le moins élastique : surtout les fumeurs.
-- L'addiction n'annule pas l'effet du prix : plus élastique à long terme et chez les jeunes.
+- Tabac : e entre −0,5 et −0,3 ; plus élastique à long terme et chez les jeunes.
+- Demande peu élastique : une petite hausse de prix augmente dépense et recette.
+- La charge retombe sur le côté le moins élastique : selon le modèle, les fumeurs.
 - Ventes légales ≠ consommation : les fuites réduisent l'effet sanitaire et la recette.
+- Réponse [positive]{.positif} : une hausse durable réduit nettement les ventes, moins la consommation s'il y a des fuites ; arrêt plus tardif, moins sûr.
 - Protéger le fumeur (internalité) ou les autres (externalité) : un jugement [normatif]{.normatif}.
 :::
 
 ::: {.notes}
-2 h 41 – 2 h 43. Reprendre le pari de l'ouverture : le fumeur dépendant réagit-il au prix ? Oui, peu à court terme, davantage à long terme. Transition : le plan de dissertation.
+2 h 41 – 2 h 43. Reprendre le pari de l'ouverture : le fumeur dépendant réagit-il au prix ? Oui, peu à court terme, davantage à long terme ; les ventes réagissent plus nettement que le nombre de fumeurs. Transition : le plan de dissertation.
 :::
 
 ## Plan de dissertation : ce que dit l'outil, ce qu'il ne tranche pas
@@ -980,8 +987,8 @@ La France a ratifié la **Convention-cadre de l'OMS** pour la lutte antitabac, d
 
 [**I. Ce que dit l'outil (positif)**]{.positif}
 
-- A. Élasticité et addiction : les ventes baissent moins que le prix ne monte, davantage à long terme.
-- B. Incidence : la taxe pèse surtout sur les fumeurs ; les fuites réduisent l'effet.
+- A. Élasticité et addiction : les ventes baissent moins que le prix ne monte, davantage à long terme ; les fumeurs arrêtent plus tard.
+- B. Incidence : selon le modèle, la taxe pèse surtout sur les fumeurs ; les fuites réduisent l'effet.
 
 . . .
 

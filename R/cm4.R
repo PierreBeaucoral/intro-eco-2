@@ -489,8 +489,10 @@ stopifnot(
 # Prix plancher : excès d'offre au-dessus de P*
 stopifnot(proche(plancher_cm4$q_eq, 10), plancher_cm4$qd < plancher_cm4$q_eq,
           plancher_cm4$qo > plancher_cm4$q_eq)
-# SMIC au 01/06/2026 : 12,31 € brut de l'heure, 1 867,02 € brut par mois (35 h)
-stopifnot(proche(round(12.31 * 35 * 52 / 12, 2), 1867.02))
+# SMIC au 01/12/2026 : 12,51 € brut de l'heure, 1 897,35 € brut par mois (35 h)
+stopifnot(proche(round(12.51 * 35 * 52 / 12, 2), 1897.35))
+# Mini-exemple du surplus : trois locataires, loyer de 1 000 €
+stopifnot(proche(sum(c(1200, 1100, 1000) - 1000), 300))
 # Eurostat : hausses 2015-2025 citées dans la page
 stopifnot(
   nrow(loyers_ipch_cm4) == 11, !anyNA(loyers_ipch_cm4),

@@ -82,7 +82,7 @@ source_m3 <- labs(caption = "Source : BCE, Data Portal, séries BSI (consulté l
 
 ::: {.rappel}
 - **Monnaie** : ce que tout le monde accepte en paiement ; elle sert à échanger, à compter les valeurs (unité de compte) et à garder du pouvoir d'achat pour plus tard (réserve de valeur).
-- **Bilan** : à une date donnée, ce qu'un agent possède (**actif**) et la façon dont il l'a financé (**passif** : dettes et fonds propres). Total de l'actif = total du passif.
+- **Bilan** : ce qu'un agent possède (**actif**) et la façon dont il l'a financé (**passif** : dettes et **fonds propres**, la part des actionnaires). Total de l'actif = total du passif.
 - **Taux d'intérêt** : le prix d'un emprunt, en % de la somme empruntée, par an.
 - [**Positif**]{.positif} : ce qui est ou sera ; [**normatif**]{.normatif} : ce qui devrait être, à partir de valeurs.
 :::
@@ -333,10 +333,10 @@ graphe_m3_credits(base_size = 24, etape = 1) + source_m3
 ::::
 
 ::: {.notes}
-1 h 00 – 1 h 03. Lire l'axe : il s'agit de la croissance sur un an, pas du niveau. Une croissance négative veut dire que la monnaie a diminué. Question : « Que faut-il pour que la monnaie diminue ? » (Plus de remboursements que de crédits nouveaux.) Transition : on ajoute les crédits.
+1 h 00 – 1 h 03. Lire l'axe : il s'agit de la croissance sur un an, pas du niveau. Une croissance négative veut dire que la monnaie a diminué. Question : « Que faut-il pour que la monnaie diminue ? » (Par exemple, plus de remboursements que de crédits nouveaux ; ce n'est pas la seule cause.) Transition : on ajoute les crédits.
 :::
 
-## Crédits et monnaie évoluent ensemble depuis 2019
+## Crédits et M3 : des mouvements proches depuis 2019
 
 :::: {.columns}
 ::: {.column width="60%"}
@@ -359,7 +359,7 @@ graphe_m3_credits(base_size = 24, etape = 2) + source_m3
 ::::
 
 ::: {.notes}
-1 h 03 – 1 h 06. Entreprises = sociétés non financières. Faire repérer à l'amphi le moment où les trois courbes plongent ensemble. Transition : qu'est-ce qui s'est passé à l'été 2022 ?
+1 h 03 – 1 h 06. Entreprises = sociétés non financières. Faire repérer à l'amphi le moment où les trois courbes baissent. Transition : qu'est-ce qui s'est passé à l'été 2022 ?
 :::
 
 ## Après la hausse des taux de juillet 2022, crédit et monnaie ralentissent
@@ -378,58 +378,30 @@ graphe_m3_credits(base_size = 24) + source_m3
 - 27 juillet 2022 : la BCE relève ses taux pour la première fois depuis 2011 (raisons : CM 7).
 
 ::: {.incremental}
-- Moins de crédits nouveaux, des remboursements qui continuent : de la monnaie est **détruite**.
+- Août 2023 : M3 recule, mais les crédits augmentent encore (ménages **+1,1 %**, entreprises **+0,7 %**).
 - Août 2026 : ménages **+3,1 %**, entreprises **+4,2 %** ([BCE, 25/09/2026](https://www.ecb.europa.eu/press/stats/md/html/ecb.md2608~406f8d243d.en.html)).
 :::
 :::
 ::::
 
 ::: {.notes}
-1 h 06 – 1 h 09. Hausse décidée le 21 juillet, effective le 27. M3 recule de −1,3 % sur un an en août 2023 ; août 2026 provisoire (communiqué BCE du 25/09/2026). Question : « Pourquoi des taux plus élevés réduisent-ils la demande de crédit ? » Transition : peut-on parler de preuve ?
+1 h 06 – 1 h 09. Hausse décidée le 21 juillet, effective le 27. M3 recule de −1,3 % sur un an en août 2023 ; août 2026 provisoire (communiqué BCE du 25/09/2026). Question : « Pourquoi des taux plus élevés réduisent-ils la demande de crédit ? » Transition : le crédit explique-t-il tout ?
 :::
 
-## Lecture du graphique : un mouvement commun, pas une preuve
+## Lecture du graphique : le crédit n'explique pas tout
 
-- Ce n'est pas une preuve au sens strict : d'autres causes jouent en même temps.
+- Le crédit ne crée presque plus de monnaie nouvelle, mais cela ne suffit pas à expliquer le recul de M3.
 
 . . .
 
-- La banque centrale crée aussi des dépôts quand elle achète des titres sur les marchés ([Banque d'Angleterre, 2014](https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy)) : une autre source de monnaie, absente du graphique.
+- Autres causes : l'Eurosystème (BCE et banques centrales nationales) réduit ses titres ; les banques émettent des obligations longues, hors de M3 ([BCE, *Bulletin économique* n° 7, 2023](https://www.ecb.europa.eu/press/economic-bulletin/html/eb202307.en.html)).
 
 . . .
 
-- Mais le mouvement commun du crédit et de la monnaie est celui que prévoit la théorie : **quand le crédit cale, la création monétaire cale**.
+- Crédit et monnaie ralentissent ensemble, comme le prévoit la théorie : ce n'est pas une preuve.
 
 ::: {.notes}
-1 h 09 – 1 h 11. Distinguer corrélation et causalité : la théorie prévoit le mouvement, le graphique ne le prouve pas seul. Question : « Quelle autre cause pourrait faire baisser M3 en même temps ? » Transition : l'autre source de monnaie, les achats de titres par la BCE.
-:::
-
-## Achats de titres par la BCE (2015-2022) : les réserves des banques montent avec eux
-
-:::: {.columns}
-::: {.column width="60%"}
-```{r}
-#| fig-width: 8
-#| fig-height: 5.4
-#| fig-alt: "Trois lignes, 2007 à 2026, en milliards d'euros : titres achetés par la BCE, en bleu, de près de zéro à près de 5 000 milliards à la mi-2022, puis 3 311 en octobre 2026 ; réserves des banques, en ambre, de 300 milliards fin 2014 à 4 799 fin 2022, puis 2 291 ; billets, en gris, en lente hausse jusqu'à 1 633 milliards."
-graphe_bce_titres(base_size = 24) + labs(caption = NULL)
-```
-:::
-
-::: {.column width="40%"}
-- Fin 2014 → juin 2022 : titres détenus de 217 à **4 964 Md€**.
-- Réserves des banques : de 300 à **4 799 Md€** (octobre 2022).
-
-::: {.fragment}
-- Depuis, les deux reculent : 3 311 et 2 291 Md€ au 16/10/2026.
-:::
-:::
-::::
-
-[Source : [BCE, Data Portal, bilan hebdomadaire de l'Eurosystème (consulté le 22/10/2026)](https://data.ecb.europa.eu/data/datasets/ILM).]{.wp-source}
-
-::: {.notes}
-1 h 11 – 1 h 14. Les réserves sont la monnaie de banque centrale de la définition (billets et réserves). Titres et réserves vont ensemble sans bouger à l'euro près : comme en 2011-2012 (prêts à trois ans), en 2020-2022 la BCE prête aussi beaucoup aux banques, et les réserves baissent quand celles-ci remboursent. Le dépôt créé chez le vendeur non bancaire du titre n'est pas sur ce graphique. Les billets sont tous ceux qu'émet l'Eurosystème (1 633 Md€), pas les billets et pièces de M3. Question : « Quand la BCE achète une obligation à une banque, avec quoi la paie-t-elle ? » (Des réserves.) Transition : première énigme résolue ; reste la seconde, la chute d'une banque.
+1 h 09 – 1 h 14. Distinguer corrélation et causalité. La banque centrale crée aussi des dépôts quand elle achète des titres sur les marchés (Banque d'Angleterre, 2014) : une autre source de monnaie, absente du graphique ; le complément de la page montre ces achats dans le bilan de la BCE. Question : « Qui achète une obligation longue de sa banque : son dépôt compte-t-il encore dans M3 ? » (Non.) Transition : première énigme résolue ; reste la seconde, la chute d'une banque.
 :::
 
 ## Diamond et Dybvig (1983) : dépôts courts, prêts longs, risque de panique
@@ -460,7 +432,7 @@ Si chacun craint que les autres retirent, tous se précipitent : une banque sain
 
 ::: {#def-transformation}
 ## Transformation des échéances
-La **transformation** consiste à financer des prêts longs (un crédit immobilier sur 20 ans, une obligation à 10 ans) avec des ressources courtes (des dépôts retirables à tout moment). Elle est utile aux déposants comme aux emprunteurs, mais elle rend la banque fragile.
+La **transformation** consiste à financer des prêts longs (un crédit immobilier sur 20 ans, une obligation à 10 ans, c'est-à-dire un titre de dette remboursé au bout de 10 ans) avec des ressources courtes (des dépôts retirables à tout moment). Elle est utile aux déposants comme aux emprunteurs, mais elle rend la banque fragile.
 :::
 
 . . .
@@ -477,11 +449,15 @@ La **transformation** consiste à financer des prêts longs (un crédit immobili
 ## Liquidité et solvabilité
 
 ::: {.incremental}
-- Une banque est **solvable** si ce qu'elle possède vaut plus que ce qu'elle doit : ses fonds propres sont positifs.
+- Une banque est **solvable** si ce qu'elle possède vaut au moins autant que ce qu'elle doit : ses fonds propres ne sont pas négatifs.
 - Elle est **liquide** si elle peut payer tout de suite ce qu'on lui réclame.
 - Une banque solvable peut manquer de liquidité : ses prêts finiront par être remboursés, mais pas aujourd'hui.
 :::
 :::
+
+. . .
+
+- **Prêteur en dernier ressort** : la banque centrale prête à une banque solvable mais à court de liquidité, contre des actifs en garantie, sans vente à la hâte ([BCE, 26/08/2019](https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what-is-a-lender-of-last-resort.en.html)).
 
 ::: {.notes}
 1 h 21 – 1 h 24. Analogie : un propriétaire d'appartement sans argent liquide est riche mais ne peut pas payer tout de suite. Question : « La banque A de Léa est-elle solvable ? » (Oui : fonds propres de 1 000.) Transition : quand le manque de liquidité devient une ruée.
@@ -508,6 +484,7 @@ Une **panique bancaire** est une ruée des déposants qui veulent retirer leur a
 ::: {.incremental}
 - Une banque fictive : 100 déposants, qui ont chacun déposé 100 €.
 - Réserves : **1 000 €** ; prêts aux entreprises : **9 000 €**, remboursés dans un an avec 10 % d'intérêts.
+- Pour simplifier, pas de fonds propres : 10 000 € d'actif, 10 000 € de dépôts.
 - Contrat de dépôt : « 100 € tout de suite, ou 110 € dans un an. »
 - Chaque année, 10 déposants ont besoin de leur argent tout de suite.
 - Vendus en urgence, les prêts ne rapportent que **la moitié** de leur montant.
@@ -727,7 +704,26 @@ graphe_svb(base_size = 24, etape = 1)
 ::::
 
 ::: {.notes}
-1 h 56 – 1 h 59. Sources : Réserve fédérale, 28/04/2023 ; The Conversation, 13/03/2023. Quand les taux montent, les nouvelles obligations rapportent plus que les anciennes : celles-ci perdent de la valeur si on doit les vendre avant l'échéance. Environ 17 milliards de dollars de moins-values latentes. Grandes banques : moyenne pondérée des banques américaines de plus de 100 milliards de dollars d'actifs, hors les plus grandes. Transition : et le passif ?
+1 h 56 – 1 h 58. Sources : Réserve fédérale, 28/04/2023 ; The Conversation, 13/03/2023. Quand les taux montent, les nouvelles obligations rapportent plus que les anciennes : celles-ci perdent de la valeur si on doit les vendre avant l'échéance. Environ 17 milliards de dollars de moins-values latentes. Grandes banques : moyenne pondérée des banques américaines de plus de 100 milliards de dollars d'actifs, hors les plus grandes. Transition : pourquoi une obligation perd-elle de la valeur ?
+:::
+
+## Obligations : quand les taux montent, leur prix baisse
+
+- Une ancienne obligation, achetée 100 €, paiera 101 € dans un an.
+
+. . .
+
+- Les nouvelles rapportent 4 % : elle ne vaut plus qu'environ **97 €** (97 × 1,04 ≈ 101).
+- Tant qu'on ne vend pas, la perte est **latente**.
+
+. . .
+
+- SVB, fin 2022 : environ **17 Md$** de pertes latentes, du même ordre que les fonds propres de la banque (**15,5 Md$**).
+
+[Sources : [*The Conversation*, 13/03/2023](https://theconversation.com/faillite-de-la-silicon-valley-bank-pourquoi-les-risques-dune-nouvelle-crise-financiere-restent-limites-201650) ; [Inspection générale de la Réserve fédérale, 25/09/2023](https://oig.federalreserve.gov/reports/board-material-loss-review-silicon-valley-bank-sep2023.pdf).]{.wp-source}
+
+::: {.notes}
+1 h 58 – 2 h 01. Faire calculer 97 × 1,04 à l'amphi (100,88). Question : « Pourquoi personne n'achète-t-il l'ancienne obligation au prix fort ? » (On obtient mieux ailleurs.) Une perte latente devient réelle quand on doit vendre avant l'échéance. Transition : et le passif de SVB ?
 :::
 
 ## SVB fin 2022 (2/2) : 94 % des dépôts non garantis
@@ -752,7 +748,7 @@ graphe_svb(base_size = 24)
 ::::
 
 ::: {.notes}
-1 h 59 – 2 h 02. Garantie américaine : The Conversation, 13/03/2023. Faire le lien avec le jeu : des dépôts prompts à partir et un actif peu liquide, deux ingrédients de la panique. Question : « Qui, chez SVB, avait le plus intérêt à retirer le premier ? » Transition : le troisième ingrédient, la rumeur.
+2 h 01 – 2 h 04. Garantie américaine : The Conversation, 13/03/2023. Faire le lien avec le jeu : des dépôts prompts à partir et un actif peu liquide, deux ingrédients de la panique. Question : « Qui, chez SVB, avait le plus intérêt à retirer le premier ? » Transition : le troisième ingrédient, la rumeur.
 :::
 
 ## SVB, mars 2023 : une rumeur rapide, une garantie étendue après coup
@@ -767,35 +763,7 @@ graphe_svb(base_size = 24)
 [Sources : [Réserve fédérale, 28/04/2023](https://www.federalreserve.gov/publications/files/svb-review-20230428.pdf), notre traduction ; [*The Conversation*, 13/03/2023](https://theconversation.com/faillite-de-la-silicon-valley-bank-pourquoi-les-risques-dune-nouvelle-crise-financiere-restent-limites-201650) et [23/03/2023](https://theconversation.com/garantir-les-depots-bancaires-de-facon-illimitee-une-nouvelle-arme-contre-les-crises-202278).]{.wp-source}
 
 ::: {.notes}
-2 h 02 – 2 h 04. SVB n'était donc pas une banque parfaitement saine. La garantie a été étendue après coup, pour éviter que la panique ne gagne d'autres banques. Question : « Selon Diamond et Dybvig, une garantie annoncée avant le 9 mars aurait-elle changé quelque chose ? » Transition : la panique a-t-elle gagné d'autres banques ?
-:::
-
-## Mars 2023 : les dépôts quittent les petites banques américaines, pas les grandes
-
-:::: {.columns}
-::: {.column width="60%"}
-```{r}
-#| fig-width: 8
-#| fig-height: 5.4
-#| fig-alt: "Deux lignes hebdomadaires, janvier à juin 2023, indice 100 le 8 mars : les 25 plus grandes banques, en bleu, passent à 100,5 le 15 mars puis oscillent autour de 99,5 ; les autres banques, en rouge, chutent à 97,1 le 15 mars et 96,3 le 29 mars, puis remontent lentement vers 97,5. Tirets le 10 mars, fermeture de SVB."
-graphe_depots_us(base_size = 24) + labs(caption = NULL)
-```
-:::
-
-::: {.column width="40%"}
-- Du 8 au 15 mars 2023, banques hors des 25 plus grandes : **−2,9 %** de dépôts (149 Md$).
-- 25 plus grandes : +0,5 %.
-
-::: {.fragment}
-- Une partie des déposants semble se replier vers les plus grandes banques.
-:::
-:::
-::::
-
-[Source : [Réserve fédérale, H.8](https://www.federalreserve.gov/releases/h8/current/), via [FRED](https://fred.stlouisfed.org/series/DPSSCBW027SBOG), données corrigées des variations saisonnières (consulté le 22/10/2026).]{.wp-source}
-
-::: {.notes}
-2 h 04 – 2 h 07. Indice 100 le mercredi 8 mars, veille des retraits chez SVB. Creux des petites banques le 29 mars (96,3) ; fin juin, encore 2,5 % sous le niveau du 8 mars. Les grandes banques perdaient déjà des dépôts avant (101,9 début janvier). Séries révisées : le communiqué du 24/03/2023 donnait −2,2 % et +0,6 % pour la même semaine. Les banques-relais de SVB et de Signature sont comptées parmi les autres banques (H.8, 31/03/2023) : une partie de la baisse vient des deux banques en faillite elles-mêmes. Lien avec Pichet (controverse) : les grandes banques ont peu souffert. Question : « Pourquoi un déposant inquiet va-t-il vers une très grande banque ? » Transition : qui gagne, qui perd quand la garantie s'applique ?
+2 h 04 – 2 h 07. SVB n'était donc pas une banque parfaitement saine. La garantie a été étendue après coup, pour éviter que la panique ne gagne d'autres banques. Question : « Selon Diamond et Dybvig, une garantie annoncée avant le 9 mars aurait-elle changé quelque chose ? » Transition : qui est protégé, qui est exposé ?
 :::
 
 ## Effets de répartition : petits déposants couverts, gros déposants exposés
@@ -827,7 +795,7 @@ graphe_depots_us(base_size = 24) + labs(caption = NULL)
 2 h 09 – 2 h 10. Revenir sur Léa : le scooter tout de suite, plutôt qu'après un été d'épargne. Question : « Pourquoi le gain de la banque n'est-il pas égal aux intérêts ? » Transition : agent par agent, qui gagne et qui perd quand une banque tombe ?
 :::
 
-## Gagnants et perdants : actionnaires et créanciers paient d'abord les faillites
+## Gagnants et perdants : actionnaires et créanciers paient d'abord les faillites {.smaller}
 
 | Agent ou secteur | Gagne ou perd | Mécanisme |
 |---|---|---|
@@ -836,6 +804,8 @@ graphe_depots_us(base_size = 24) + labs(caption = NULL)
 | Gros déposants | Perd, sauf sauvetage | Non couverts au-delà |
 | Actionnaires, créanciers | Perd | Absorbent les pertes en premier |
 | Autres banques | Perd | Financent les sauvetages |
+| Contribuables | Perd, en dernier recours | Sauvetage public |
+| Crédit refusé | Perd | Pas d'achat sans épargne |
 
 . . .
 
@@ -844,7 +814,7 @@ graphe_depots_us(base_size = 24) + labs(caption = NULL)
 [Sources : [Réserve fédérale, Trésor et FDIC, 12/03/2023](https://www.federalreserve.gov/newsevents/pressreleases/monetary20230312b.htm) ; [FDIC, 16/11/2023](https://www.fdic.gov/news/fact-sheets/special-assessment-final-rule-11-07-23.html).]{.wp-source}
 
 ::: {.notes}
-2 h 10 – 2 h 12. Tableau complet dans la page (8 lignes, avec le mobile money). SVB et Signature Bank : tous les déposants protégés ; les actionnaires et certains créanciers ne le sont pas ; les pertes du fonds de garantie sont couvertes par une contribution spéciale des banques, aucune de moins de 5 milliards de dollars d'actifs. Levier politique : trois payeurs possibles (Banque de France, 28/10/2024) : les actionnaires puis les créanciers (renflouement interne, bail-in), un fonds de résolution alimenté par les autres banques, l'État en dernier recours (renflouement public, bail-out) ; le coût d'un sauvetage se répartit entre de nombreuses banques. Les gros déposants se font entendre : le 10 mars 2023, des investisseurs de la tech réclament publiquement une intervention de l'État (Fortune, 13/03/2023). Chypre, 28 avril 2013 : Bank of Cyprus convertit en actions 37,5 % de la part des dépôts au-delà de 100 000 € et en bloque 22,5 % de plus. Question : « Qui a payé pour les déposants non garantis de SVB : le contribuable, les autres banques ou les déposants eux-mêmes ? » (Les autres banques.) Transition : ce privilège des banques est-il juste ?
+2 h 10 – 2 h 12. Tableau complet dans la page (10 lignes, avec le mobile money). SVB et Signature Bank : tous les déposants protégés ; les actionnaires et certains créanciers ne le sont pas ; les pertes du fonds de garantie sont couvertes par une contribution spéciale des banques, aucune de moins de 5 milliards de dollars d'actifs. Levier politique : trois payeurs possibles (Banque de France, 28/10/2024) : les actionnaires puis les créanciers (renflouement interne, bail-in), un fonds de résolution alimenté par les autres banques, l'État en dernier recours (renflouement public, bail-out) ; le coût d'un sauvetage se répartit entre de nombreuses banques. Les gros déposants se font entendre : le 10 mars 2023, des investisseurs de la tech réclament publiquement une intervention de l'État (Fortune, 13/03/2023). Chypre, 28 avril 2013 : Bank of Cyprus convertit en actions 37,5 % de la part des dépôts au-delà de 100 000 € et en bloque 22,5 % de plus ; au final, le 30 juillet 2013, 47,5 % sont convertis. Question : « Qui a payé pour les déposants non garantis de SVB : le contribuable, les autres banques ou les déposants eux-mêmes ? » (Les autres banques.) Transition : ce privilège des banques est-il juste ?
 :::
 
 ## Controverse : création monétaire bancaire et privilège des banques
@@ -852,7 +822,7 @@ graphe_depots_us(base_size = 24) + labs(caption = NULL)
 [**Analyse positive**]{.positif} (ce qui est : mécanismes et effets, vérifiables)
 
 - Les banques créent l'essentiel de la monnaie en prêtant ; un remboursement la détruit.
-- Chaque dépôt nouveau a pour contrepartie une dette de l'emprunteur. Limites : rentabilité, réglementation, politique monétaire.
+- Chaque dépôt né d'un crédit a pour contrepartie une dette de l'emprunteur. Limites : rentabilité, réglementation, politique monétaire.
 
 . . .
 
@@ -862,7 +832,24 @@ graphe_depots_us(base_size = 24) + labs(caption = NULL)
 - Qui doit choisir qui reçoit du crédit : les banques, la banque centrale, l'État ?
 
 ::: {.notes}
-2 h 12 – 2 h 18. Sources : Banque d'Angleterre, 2014 ; La finance pour tous, 2026. Réserver la création monétaire à la puissance publique, ou laisser la concurrence et la réglementation encadrer ce privilège ? L'analyse ne tranche pas : la réponse dépend de valeurs. Faire voter l'amphi après le clic. Transition : deux écoles s'opposent sur la description elle-même.
+2 h 12 – 2 h 15. Sources : Banque d'Angleterre, 2014 ; La finance pour tous, 2026. Réserver la création monétaire à la puissance publique, ou laisser la concurrence et la réglementation encadrer ce privilège ? L'analyse ne tranche pas : la réponse dépend de valeurs. Faire voter l'amphi après le clic. Transition : un vote a eu lieu en Suisse.
+:::
+
+## Suisse, 2018 : la « Monnaie pleine » soumise au vote
+
+[**Analyse normative**]{.normatif} : deux positions
+
+- L'initiative réservait la création de monnaie à la banque centrale ; elle a été rejetée le 10 juin 2018.
+
+::: {.incremental}
+- **Pour** : les comptes de paiement, entièrement couverts à la banque centrale, seraient à l'abri d'une faillite.
+- **Contre**, selon le gouvernement : un crédit sans doute plus cher, et un système jamais essayé.
+:::
+
+[Sources : [admin.ch](https://www.admin.ch/fr/pour-une-monnaie-a-labri-des-crises) ; [brochure officielle, en allemand](https://www.bk.admin.ch/dam/de/sd-web/XYB0qQIc--BA/Volksabstimmung_Erlaeuterung_10_06_2018%20BRF.pdf).]{.wp-source}
+
+::: {.notes}
+2 h 15 – 2 h 18. Initiative populaire « Pour une monnaie à l'abri des crises ». Question : « Quel argument vous semble le plus fort, et sur quelle valeur repose-t-il ? » L'analyse ne tranche pas. Transition : deux écoles s'opposent sur la description elle-même.
 :::
 
 ## Deux écoles : monnaie exogène ou monnaie endogène
@@ -897,7 +884,7 @@ graphe_depots_us(base_size = 24) + labs(caption = NULL)
 ## Et le droit : le Fonds de garantie des dépôts et de résolution
 
 ::: {.droit}
-Le Fonds de garantie des dépôts est créé par la loi n° 99-532 du 25 juin 1999 (article 65), après la défaillance du Crédit martiniquais. Devenu **FGDR**, il rembourse jusqu'à **100 000 € par client et par établissement**, sous **7 jours ouvrables** depuis la directive européenne 2014/49/UE.
+Le Fonds de garantie des dépôts est créé par la loi n° 99-532 du 25 juin 1999 (article 65), après la défaillance du Crédit martiniquais. Devenu **FGDR**, il rembourse jusqu'à **100 000 € par client et par établissement**, sous **7 jours ouvrables** depuis le 1^er^ juin 2016 ([FGDR, rapport annuel 2016](https://www.garantiedesdepots.fr/sites/default/files/fgdr_-_rapport_annuel_2016.pdf)).
 :::
 
 . . .
@@ -905,18 +892,18 @@ Le Fonds de garantie des dépôts est créé par la loi n° 99-532 du 25 juin 19
 - Depuis la loi n° 2018-700 du 3 août 2018, les sommes confiées à un émetteur de monnaie électronique sont aussi protégées jusqu'à 100 000 €, si elles sont placées sur un compte à part dans une banque.
 
 ::: {.notes}
-2 h 32 – 2 h 35. Loi relative à l'épargne et à la sécurité financière. Directive du 16 avril 2014, transposée fin 2015 (FGDR, consulté le 21/10/2026). Question pour les juristes : « Pourquoi une directive européenne fixe-t-elle le délai de remboursement ? » Transition : ce qu'il faut retenir.
+2 h 32 – 2 h 35. Loi relative à l'épargne et à la sécurité financière. Directive européenne 2014/49/UE du 16 avril 2014, transposée fin 2015 (FGDR, consulté le 21/10/2026). Question pour les juristes : « Pourquoi une directive européenne fixe-t-elle le délai de remboursement ? » Transition : ce qu'il faut retenir.
 :::
 
 ## À retenir
 
 ::: {.retenir}
 - La monnaie, ce sont surtout des dépôts : billets et pièces font environ 9 % de M3 ([BCE, août 2026](https://data.ecb.europa.eu/data/datasets/BSI)).
-- Ce sont les crédits qui font les dépôts : une banque crée de la monnaie en prêtant, et un remboursement la détruit.
-- La création monétaire a des limites, surtout les taux de la banque centrale.
-- Une banque solvable peut quand même manquer de liquidité.
-- Une panique bancaire est auto-réalisatrice ; chez SVB, elle a achevé une banque fragilisée.
-- La garantie des dépôts empêche la panique ; jusqu'où garantir relève d'un jugement [normatif]{.normatif}.
+- Les crédits font les dépôts : prêter crée de la monnaie, rembourser la détruit.
+- La banque centrale limite la création de monnaie surtout par ses taux.
+- Une banque solvable peut manquer de liquidité ; une panique auto-réalisatrice peut l'emporter.
+- **Réponse** : surtout des crédits ; sans garantie ni prêteur en dernier ressort, la confiance suffit à faire vivre ou tomber une banque solvable. SVB était déjà fragilisée.
+- La garantie empêche la panique ; jusqu'où garantir relève d'un jugement [normatif]{.normatif}.
 :::
 
 ::: {.notes}

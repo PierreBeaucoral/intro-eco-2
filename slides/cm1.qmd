@@ -213,7 +213,8 @@ graphe_choc_offre(base_size = 24, etape = 1)
 :::
 
 ::: {.column width="40%"}
-- Avant le 28 février, le marché des carburants est à l'équilibre E.
+- Deux marchés liés : le brut, mondial, est un coût pour les carburants vendus en France.
+- Avant le 28 février, ce second marché est à l'équilibre E.
 - Au prix P\*, les vendeurs offrent Q\* et les acheteurs demandent Q\*.
 - Ni pénurie, ni surproduction : rien ne pousse le prix à bouger.
 :::
@@ -506,14 +507,14 @@ graphe_brent(base_size = 24)
 ::: {.column width="40%"}
 ::: {.incremental}
 - Plus haut : **138,21 \$** le 7 avril, contre 69 \$ en moyenne en 2025.
-- Retour sous 70 \$ début juillet, puis remontée : 130,80 \$ le 15 septembre.
-- Au-dessus de 125 \$ en octobre : 126,55 \$ le 14.
+- Trafic en reprise, accord provisoire le 17 juin ([AFP](https://www.connaissancedesenergies.org/afp/nouveaux-echanges-de-frappes-au-moyen-orient-washington-reprend-son-blocus-des-ports-iraniens-260715) ; [*Euronews*, 24/06](https://fr.euronews.com/2026/06/24/le-brent-passe-sous-74-dollars-une-premiere-depuis-le-debut-de-la-guerre-en-iran)) : retour de l'offre, réel et attendu ; moins de 70 \$ début juillet.
+- Le conflit reprend : 130,80 \$ le 15 septembre, 126,55 \$ le 14 octobre.
 :::
 :::
 ::::
 
 ::: {.notes}
-1 h 42 – 1 h 45. Le prix bondit dès la fermeture du détroit ; 105,32 \$ le 23 juillet, 135,51 \$ le 2 octobre. Question : où voit-on le choc d'offre sur ce graphique ? (Le bond juste après la ligne du 28 février.) Transition : du baril au litre, que paie-t-on ?
+1 h 42 – 1 h 45. Le prix bondit dès la fermeture du détroit ; 105,32 \$ le 23 juillet, 135,51 \$ le 2 octobre. Question : où voit-on le choc d'offre sur ce graphique ? (Le bond juste après la ligne du 28 février.) La baisse de juin teste le modèle dans l'autre sens : quand l'offre revient, ou qu'on s'y attend, le prix redescend. Transition : du baril au litre, que paie-t-on ?
 :::
 
 ## Du baril à la pompe : la hausse vient du prix hors taxes
@@ -529,6 +530,7 @@ graphe_brent(base_size = 24)
 
 - L'accise, montant fixe par litre, ne bouge pas ; la TVA, pourcentage du prix, amplifie la hausse.
 - Le choc naît en amont de la chaîne, que l'État ne fixe pas.
+- En pourcentage : brut +87 % en euros, hors taxes +57 %, pompe +29 % (accise fixe).
 
 [Source : [Commission européenne, *Weekly Oil Bulletin*](https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en) ; calcul de l'auteur (consulté le 21/10/2026).]{.wp-source}
 
@@ -552,7 +554,7 @@ Deux déplacements de l'offre, le brut puis le raffinage : gazole **+41 %**, ess
 1 h 50 – 1 h 53. Le prix du diesel augmente plus que l'effet mécanique du brut. Troisième fait de l'ouverture résolu. Question : sur le graphique théorique, combien de fois O se déplace-t-il pour le gazole ? (Deux fois.) Transition : le second choc se voit mieux sans les taxes.
 :::
 
-## Gazole hors taxes : l'écart au brut s'ouvre après le 28 février
+## Gazole hors taxes : l'écart avec l'essence mesure le second choc
 
 :::: {.columns}
 ::: {.column width="60%"}
@@ -565,8 +567,8 @@ graphe_gazole_brut(base_size = 24)
 :::
 
 ::: {.column width="40%"}
-- Avant le 28/02 : essence et gazole hors taxes coûtent 0,35 à 0,42 € de plus que le litre de brut.
-- Semaine du 13/04 : écart de 0,34 € pour l'essence, de 0,65 € pour le gazole.
+- Avant le 28/02 : essence et gazole hors taxes presque au même prix, 0,35 à 0,42 € au-dessus du brut.
+- Gazole moins essence : 0,31 € le 13/04, 0,03 € fin juin, environ 0,20 € d'août à octobre.
 
 ::: {.fragment}
 
@@ -578,7 +580,7 @@ graphe_gazole_brut(base_size = 24)
 [Sources : [Commission européenne, *Weekly Oil Bulletin*](https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en) (hors taxes) ; [EIA](https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=D) (Brent) ; [BCE](https://data.ecb.europa.eu/data/datasets/EXR) (euro-dollar) ; calcul de l'auteur, consulté le 22/10/2026.]{.wp-source}
 
 ::: {.notes}
-1 h 53 – 1 h 56. On retire les taxes pour comparer au brut, converti en euros par litre. En août, l'écart du gazole s'ouvre encore (0,75 € la semaine du 31 août) : moratoire russe, raffineries endommagées. En juillet, l'écart de l'essence gonfle aussi (0,53 €) : le prix ne baisse pas aussi vite qu'il monte (S. Ruel, *The Conversation*). Question : où voit-on le second choc d'offre ? (Dans l'écart entre le gazole et l'essence après le 28 février.) Transition : et la quantité, a-t-elle beaucoup baissé ?
+1 h 53 – 1 h 56. On retire les taxes pour comparer au brut, converti en euros par litre. L'écart entre essence et brut s'élargit aussi : de la mi-mai au début d'octobre, il reste entre 0,45 et 0,55 € ; on compare donc le gazole à l'essence, pas au brut. Question : où voit-on le second choc d'offre ? (Dans l'écart entre le gazole et l'essence après le 28 février.) Transition : et la quantité, a-t-elle beaucoup baissé ?
 :::
 
 ## Demande peu élastique : presque autant de litres, beaucoup plus cher
@@ -612,15 +614,15 @@ graphe_livraisons(base_size = 24)
 
 ::: {.column width="40%"}
 ::: {.incremental}
-- Mars à juillet 2026 : **−4,9 %** sur un an, alors que le gazole a coûté jusqu'à 40 % de plus.
-- Janvier et février, avant la guerre : déjà **−6,0 %**.
-- La part de la baisse due au prix est donc faible.
+- Mars à juillet 2026, sur un an : **−4,9 %** ; prix du gazole +29 %, de l'essence +16 %.
+- Attendu (e ≈ −0,3) : −9 % et −5 %. Observé : −7,2 % et +1,2 %.
+- Gazole avant la guerre : déjà −8,0 %. Effet du prix **non identifiable**.
 :::
 :::
 ::::
 
 ::: {.notes}
-1 h 59 – 2 h 03. Eurostat, consulté le 21/10/2026. Ce sont des livraisons aux stations et aux clients, pas des litres passés à la pompe : elles incluent les variations de stocks, la ruée de mars et la tendance. Elles ne font pas apparaître les −12 % : on ne peut pas en tirer l'élasticité. Question : pourquoi comparer au même mois de 2025 ? Transition : début mars, une ruée dans les stations.
+1 h 59 – 2 h 03. Eurostat, consulté le 21/10/2026. Ce sont des livraisons aux stations et aux clients, pas des litres passés à la pompe : elles incluent les variations de stocks, la ruée de mars et la tendance. Rien n'est tenu égal : on ne peut pas en tirer l'élasticité. Question : pourquoi comparer au même mois de 2025 ? Transition : début mars, une ruée dans les stations.
 :::
 
 ## Mars 2026 : les anticipations déplacent la demande vers la droite
@@ -651,7 +653,7 @@ Du 11 au 20 septembre 2026, la consommation chute de 30 % ; le gazole passe d'en
 2 h 05 – 2 h 09. Sources : *The Conversation*, 13/10/2026 (−30 % et record de 2,41 €/L le 20 septembre, moyenne nationale) ; AFP, d'après les données gouvernementales, 10/09/2026 (2,30 €/L). Ces prix journaliers ne viennent pas de la série hebdomadaire. L'article y voit une réaction au prix. Sondage avant le clic : e = −6, est-ce crédible ? Transition : pourquoi des stations à sec ? Le plafond de TotalEnergies.
 :::
 
-## Prix plafond de TotalEnergies : un prix maintenu sous l'équilibre
+## Prix plafond de TotalEnergies : pénurie si le plafond est sous l'équilibre
 
 :::: {.columns}
 ::: {.column width="60%"}
@@ -668,8 +670,8 @@ graphe_choc_offre(base_size = 24, etape = 2)
 
 ::: {.fragment}
 
-- Un **plafond** (prix maximal) fixé par une entreprise, non par l'État.
-- Sous l'équilibre, la pénurie réapparaît.
+- Plafond fixé par une entreprise, non par l'État.
+- Pénurie seulement sous l'équilibre : pour le gazole, en moyenne, dès la semaine du 7 septembre.
 :::
 :::
 ::::
@@ -706,11 +708,11 @@ graphe_choc_offre(base_size = 24, etape = 2)
 ::: {.incremental}
 - **Producteurs épargnés** : comme X dans l'exemple, ils vendent plus cher sans que leurs coûts aient changé ; les raffineries intactes profitent de l'écart entre gazole et brut.
 - **Accise** (fixe par litre) : rapporte moins si l'on vend moins de litres. **TVA** (en % du prix) : rapporte plus par litre.
-- Au 30/09/2026, recettes de carburant de l'État : **−383 M€** sur un an (+798 M€ de TVA, −1,18 Md€ d'accises) ([*The Conversation*, 13/10/2026](https://theconversation.com/ruee-anticipative-debut-mars-puis-effondrement-en-septembre-comment-expliquer-la-consommation-de-carburant-en-france-en-2026-293608)).
+- Au 30/09/2026, recettes de carburant de l'État : **−383 M€** sur un an (+798 M€ de TVA, −1,18 Md€ d'accises) ([*The Conversation*, 13/10/2026](https://theconversation.com/ruee-anticipative-debut-mars-puis-effondrement-en-septembre-comment-expliquer-la-consommation-de-carburant-en-france-en-2026-293608)). Une partie de la baisse des volumes précède la guerre.
 :::
 
 ::: {.notes}
-2 h 15 – 2 h 17. En 2026, la perte d'accise l'emporte. Le CM 2 dira qui paie vraiment un impôt. Question : l'État s'enrichit-il de la crise ? (Non, au total : −383 M€.) Transition : du côté des ménages, qui paie le plus ?
+2 h 15 – 2 h 17. Sur un an, la perte d'accise l'emporte ; ce n'est pas tout entier l'effet du choc. Le CM 2 dira qui paie vraiment un impôt. Question : l'État s'enrichit-il ? (Sur un an, non : −383 M€.) Transition : du côté des ménages, qui paie le plus ?
 :::
 
 ## Ménages captifs de la voiture : près de deux fois plus exposés à la campagne
@@ -740,7 +742,7 @@ graphe_menages_exposes(base_size = 24)
 [Source : [Insee Première n° 2125, 08/09/2026](https://www.insee.fr/fr/statistiques/9037833), tableau complémentaire 3.]{.wp-source}
 
 ::: {.notes}
-2 h 17 – 2 h 20. Point gris : prix de 2021 ; point rouge : 2,0 € et 2,2 € le litre, niveaux que l'Insee présente comme ceux du printemps 2026. Simulation à revenus et kilomètres de 2021 inchangés, litre à 2,0 € (essence) et 2,2 € (gazole). La part double environ partout ; c'est le niveau qui est près de deux fois plus haut à la campagne. Les ruraux ne sont pas moins sensibles au prix, ils consomment plus de litres. Génération : aucune source consultée ne chiffre l'effet par âge. Par usage (diapo suivante) : e = −0,32 pour le quart qui consomme le plus, −1,06 pour le quart qui consomme le moins (Insee Analyses n° 86). Question : qui, dans l'amphi, ne peut pas se passer de sa voiture ? Puis : pourquoi les ruraux sont-ils plus exposés, s'ils ne sont pas moins sensibles au prix ? (Ils consomment plus de litres.) Transition : qui réagit le moins au prix ?
+2 h 17 – 2 h 20. Point gris : prix de 2021 ; point rouge : 2,0 € et 2,2 € le litre, niveaux que l'Insee présente comme ceux du printemps 2026. Simulation à revenus et kilomètres de 2021 inchangés, litre à 2,0 € (essence) et 2,2 € (gazole). La part double environ partout ; c'est le niveau qui est près de deux fois plus haut à la campagne. Les ruraux ne sont pas moins sensibles au prix, ils consomment plus de litres. Génération : aucune source consultée ne chiffre l'effet par âge. Par usage (diapo suivante) : e = −0,32 pour le quart qui consomme le plus, −1,06 pour le quart qui consomme le moins (Insee Analyses n° 86). Élasticité selon le lieu de vie : −0,47 en zone rurale, −0,37 en zone périurbaine, −0,41 en zone urbaine. Question : qui, dans l'amphi, ne peut pas se passer de sa voiture ? Puis : pourquoi les ruraux sont-ils plus exposés, s'ils ne sont pas moins sensibles au prix ? (Ils consomment plus de litres.) Transition : qui réagit le moins au prix ?
 :::
 
 ## Élasticité selon l'usage : les gros rouleurs réagissent trois fois moins
@@ -756,7 +758,7 @@ graphe_elasticite_usage(base_size = 24)
 :::
 
 ::: {.column width="40%"}
-- 1er quart, les plus petits consommateurs : e = −1,06, demande élastique.
+- 1er quart, les plus petits consommateurs : e estimée à −1,06, proche de −1.
 - 4e quart, les plus gros : e = −0,32.
 
 ::: {.fragment}
@@ -769,7 +771,7 @@ graphe_elasticite_usage(base_size = 24)
 [Source : [Insee Analyses n° 86, 06/07/2023](https://www.insee.fr/fr/statistiques/7645853), figure 3c ; paiements par carte, septembre 2021 à janvier 2023.]{.wp-source}
 
 ::: {.notes}
-2 h 20 – 2 h 22. Tirets : ensemble des consommateurs, −0,40, même méthode. L'intervalle de confiance est la marge d'incertitude de l'estimation : ne pas départager les quarts voisins. Données d'avant 2026. Question : pourquoi les gros rouleurs réduisent-ils si peu ? (Ils dépendent de la voiture, par exemple pour aller travailler.) Transition : au-delà des ménages, quels secteurs gagnent ou perdent ?
+2 h 20 – 2 h 22. Tirets : ensemble des consommateurs, −0,40, même méthode. L'intervalle de confiance est la marge d'incertitude de l'estimation : ne pas départager les quarts voisins. Données d'avant 2026. Question : pourquoi les gros rouleurs réduisent-ils si peu ? (Une explication possible : ils peuvent difficilement supprimer leurs trajets, par exemple pour aller travailler.) Transition : au-delà des ménages, quels secteurs gagnent ou perdent ?
 :::
 
 ## Par secteur : les vendeurs de pétrole gagnent, les gros consommateurs perdent {.smaller}
@@ -784,12 +786,12 @@ graphe_elasticite_usage(base_size = 24)
 
 . . .
 
-- Septembre 2026 : aide au gazole non routier reconduite (15 c€/L agriculture, 20 c€/L BTP) ; pas pour le transport routier.
+- **Levier politique** : aider les perdants ou taxer les gains des vendeurs. Un secteur organisé se fait entendre ; les contribuables se mobilisent peu.
 
-[Sources : [ministère de la Transition écologique, 22/09/2026](https://www.ecologie.gouv.fr/presse/carburants-extension-dispositifs-soutien-letat-aux-professionnels-aux-francais-cout-450meur) ; [*Le Journal des Entreprises*, 29/09/2026](https://www.lejournaldesentreprises.com/article/la-fntr-reclame-une-baisse-temporaire-des-taxes-sur-le-carburant-professionnel-et-fixe-une-echeance-2147739).]{.wp-source}
+[Source : [*Le Journal des Entreprises*, 29/09/2026](https://www.lejournaldesentreprises.com/article/la-fntr-reclame-une-baisse-temporaire-des-taxes-sur-le-carburant-professionnel-et-fixe-une-echeance-2147739).]{.wp-source}
 
 ::: {.notes}
-2 h 22 – 2 h 25. Tableau complet dans la page (8 lignes, avec ménages et État). Gazole professionnel : +46 % d'août 2025 à août 2026, selon le Comité national routier. Le transport routier perd d'abord, puis répercute : le ministre de l'Économie invoque l'indexation gazole, prévue par la loi, qui permet de répercuter la hausse sur les donneurs d'ordre ; la FNTR réclame une baisse des taxes sur le carburant professionnel. Kérosène : son prix « a plus que doublé » en trois semaines, selon le PDG de United (Euronews, mi-mars 2026). Raffineries : le raffinage devient le goulot, l'écart entre gazole et brut s'ouvre. Voitures électriques : +48,9 % d'immatriculations dans l'UE en mars 2026 sur un an, avec l'aide des primes (ACEA). Levier politique : aider les perdants (payé par les contribuables) ou taxer les gains des vendeurs ; un secteur organisé se fait entendre, les contribuables, nombreux et dispersés, se mobilisent peu. Royaume-Uni, 26/05/2022 : taxe de 25 % sur les profits pétroliers et gaziers, en plus de 40 % (65 % au total), environ 5 milliards de livres attendus en douze mois. Question : pourquoi l'État aide-t-il les pêcheurs, mais plus les transporteurs ? (Les transporteurs peuvent répercuter la hausse sur leurs clients.) Transition : faut-il alors bloquer les prix ou aider les automobilistes ?
+2 h 22 – 2 h 25. Tableau complet dans la page (8 lignes, avec ménages et État). Gazole professionnel : +46 % d'août 2025 à août 2026, selon le Comité national routier. Le transport routier perd d'abord, puis répercute : la loi permet d'ajouter la hausse à la facture du client. Kérosène : son prix « a plus que doublé » en trois semaines, selon le PDG de United (Euronews, mi-mars 2026). Raffineries : le raffinage devient le goulot, l'écart entre gazole et brut s'ouvre. Question : quel secteur peut répercuter la hausse sur ses clients ? (Le transport routier.) Transition : faut-il alors bloquer les prix ou aider les automobilistes ?
 :::
 
 ## [Analyse positive]{.positif} : remise générale et aide ciblée
@@ -819,9 +821,9 @@ graphe_elasticite_usage(base_size = 24)
 ::: {.incremental}
 - **Efficacité** : le prix doit-il signaler la rareté ?
 - **Équité** : faut-il d'abord protéger les ménages captifs de la voiture ?
-- **Climat** : un prix élevé pousse à la sobriété, au risque de la colère sociale (gel de la hausse de la contribution climat-énergie, décembre 2018).
+- **Climat** : faut-il accepter un prix élevé pour la sobriété, au risque de la colère sociale (gel de la hausse de la contribution climat-énergie, décembre 2018) ?
 - **Coût budgétaire** : qui finance l'aide ?
-- **Concurrence** : le plafond de TotalEnergies protège-t-il les automobilistes, ou sert-il une stratégie commerciale ?
+- **Concurrence** : faut-il laisser une grande entreprise plafonner ses prix, au détriment de ses concurrents ?
 :::
 
 ::: {.notes}
@@ -834,11 +836,15 @@ graphe_elasticite_usage(base_size = 24)
 
 . . .
 
-- **Post-keynésiens** : en situation d'urgence, de grandes entreprises peuvent relever leurs prix au-delà de leurs coûts ([Weber et Wasner, 2023](https://doi.org/10.4337/roke.2023.02.05)) ; ils préfèrent contenir dès le départ quelques prix clés, comme ceux de l'énergie.
+- **Post-keynésiens** : en urgence, de grandes entreprises peuvent relever leurs prix au-delà de leurs coûts ([Weber et Wasner, 2023](https://doi.org/10.4337/roke.2023.02.05)) ; ils préfèrent contenir quelques prix clés (énergie).
 
 . . .
 
-Le débat porte moins sur le mécanisme que sur ce qu'on accepte de payer, en pénurie ou en argent public.
+- **Pour un plafond** : capacités saturées, la production recule peu à court terme ; reste à rationner.
+
+. . .
+
+Le débat porte sur ce qu'on accepte de payer : pénurie ou argent public.
 
 ::: {.notes}
 2 h 32 – 2 h 34. Les deux écoles acceptent le mécanisme du choc d'offre. Question : à quelle école correspond le plafond de TotalEnergies, à quelle école l'aide aux grands rouleurs ? Transition : la synthèse de la controverse, et le débat.
@@ -880,12 +886,12 @@ Bloquer les prix à la pompe est donc juridiquement possible, mais encadré et p
 ## À retenir
 
 ::: {.retenir}
-- Expliquer une hausse de prix : dire quelle courbe s'est déplacée, et pourquoi.
-- L'offre reflète le coût marginal : le prix est fixé par le dernier producteur nécessaire.
-- Ormuz : choc d'offre négatif, O → O′ ; le prix monte, la quantité baisse.
-- Prix du bien : glissement le long d'une courbe ; autre cause : déplacement.
-- Demande peu élastique (e entre −0,40 et −0,21) : le choc passe surtout dans le prix.
-- Bloquer ou aider : un jugement [normatif]{.normatif}.
+- Prix du bien : on glisse le long d'une courbe ; autre cause : elle se déplace.
+- Le dernier producteur fixe le prix ; capacités saturées : le prix rationne.
+- Demande peu élastique (e entre −0,40 et −0,21) : les ménages captifs paient.
+- Gazole : second choc, sur le raffinage.
+- Essence : brut +87 %, hors taxes +57 %, pompe +29 % (accise fixe).
+- **Réponse** : offre réduite (O → O′), peu d'ajustement à court terme ; baisse si l'offre revient. Bloquer sous l'équilibre ou aider : jugement [normatif]{.normatif}.
 :::
 
 ::: {.notes}
@@ -901,7 +907,7 @@ Bloquer les prix à la pompe est donc juridiquement possible, mais encadré et p
 [**I. Ce que dit l'outil (positif)**]{.positif}
 
 - A. Choc d'offre et demande peu élastique : le prix monte fort, la quantité baisse peu.
-- B. Bloquer recrée la pénurie ; la remise coûte ; l'aide ciblée garde le signal-prix.
+- B. Bloquer sous l'équilibre recrée la pénurie ; la remise coûte ; l'aide ciblée garde le signal-prix.
 
 . . .
 

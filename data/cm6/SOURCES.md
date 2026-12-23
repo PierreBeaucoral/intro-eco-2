@@ -85,3 +85,12 @@ Données téléchargées le **21/10/2026**, sauf les quatre dernières fiches (*
 - **Traitement** : fusion femmes / hommes, zone `LMY`, années 2021 et 2024, arrondi à 0,1.
 - **Contrôle** : écart relatif 2021 = 1 − 10,5 / 15,0 = 30 %, repris sur la page. Écart relatif 2024 = 1 − 14,6 / 22,1 = 33,9 %, arrondi à 34 % sur la page et les diapos (seule source citée dans le texte courant depuis le 22/10/2026). La GSMA (2026) donne **36 %** pour 2024 : champ ou pondération différents, non vérifié ; mentionné seulement dans la légende et les notes.
 - **Utilisé par** : `graphe_findex_genre()` (figure `fig-findex-genre`).
+
+## Faits cités dans le texte, ajoutés le 23/12/2026 (aucune donnée nouvelle)
+
+- BCE, *Bulletin économique* n° 7, 2023 (causes du recul de M3) : https://www.ecb.europa.eu/press/economic-bulletin/html/eb202307.en.html
+- BCE, « What is a lender of last resort? », 26/08/2019 : https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what-is-a-lender-of-last-resort.en.html
+- Inspection générale de la Réserve fédérale, *Material Loss Review of Silicon Valley Bank*, 25/09/2023 (fonds propres de SVB, 15,5 Md$ fin 2022) : https://oig.federalreserve.gov/reports/board-material-loss-review-silicon-valley-bank-sep2023.pdf
+- Bank of Cyprus, sortie de résolution (47,5 %, 30/07/2013), consulté le 23/12/2026 : https://www.bankofcyprus.com/en-gb/group/news-archive/Recapitalisation-through-Bail-in-and-Resolution-Exit-Bank-of-Cyprus-Announcement
+- FGDR, rapport annuel 2016 (7 jours ouvrables depuis le 1er juin 2016) : https://www.garantiedesdepots.fr/sites/default/files/fgdr_-_rapport_annuel_2016.pdf
+- « Monnaie pleine », vote du 10/06/2018 : https://www.admin.ch/fr/pour-une-monnaie-a-labri-des-crises ; brochure officielle : https://www.bk.admin.ch/dam/de/sd-web/XYB0qQIc--BA/Volksabstimmung_Erlaeuterung_10_06_2018%20BRF.pdf

@@ -568,6 +568,21 @@ stopifnot(
                           part_exposes_prix_2026 / part_exposes_prix_2021 < 2.2))
 )
 
+# Chiffres ajoutés le 23/12/2026 (audit)
+stopifnot(
+  # Taxe : conducteurs −14, État +12, riverains +4 ; société = perte sèche supprimée = +2
+  with(ex_cm5, proche(c(-(recette + perte_cond), recette, evite), c(-14, 12, 4))),
+  with(ex_cm5, proche(-(recette + perte_cond) + recette + evite, perte)),
+  # Subvention : conducteurs 4 reçus − 2 de surplus = +2 ; contribuable −4 ; société +2
+  with(ex_cm5, proche(c(subvention - perte_cond, (subvention - perte_cond) - subvention + evite), c(2, 2))),
+  # Effet NOx d'après l'intervalle du contrefactuel : entre 1,1 et 8,3 points
+  with(effets_zfe_cm5[effets_zfe_cm5$polluant == "NOx", ],
+       proche(c(variation_observee - ic_bas, variation_observee - ic_haut), c(-1.1, -8.3))),
+  # Palier des NOx : indice 35,5 en 2011 et 35,6 en 2016
+  proche(emissions_cm5$indice_1990[emissions_cm5$polluant == "NOX" & emissions_cm5$annee %in% c(2011, 2016)],
+         c(35.5, 35.6))
+)
+
 # Graphiques de données ajoutés le 22/10/2026 (sections 4 ter à 4 sexies)
 stopifnot(
   # Eurostat, sdg_11_52 : 38 447 décès en 2005, 14 741 en 2023 ; pas de valeur pour 2006

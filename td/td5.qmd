@@ -77,9 +77,9 @@ Supprimer les ZFE ne réglerait donc pas ces inégalités : « Enterrer encore
 ::: {.wp-document data-label="Document 4"}
 **Le leasing social : une aide pour passer à l'électrique**
 
-En 2025, le leasing social propose 50 000 aides pour louer une voiture électrique à bas prix ; « l'aide peut atteindre jusqu'à 5 700 euros pour les ménages aux revenus très modestes ». Au 30 décembre 2025, environ 49 600 aides sont utilisées, selon le ministère de la Transition écologique. L'enveloppe, 350 millions d'euros, est « financée par les certificats d'économies d'énergie (CEE) ». Ce n'est donc pas l'impôt qui finance l'aide. Les CEE sont une obligation imposée aux vendeurs d'énergie, carburants compris, qui peuvent en répercuter le coût sur leurs prix.
+En 2025, le leasing social propose 50 000 aides pour louer une voiture électrique à bas prix ; « l'aide peut atteindre jusqu'à 5 700 euros pour les ménages aux revenus très modestes ». Le maximum officiel est plus élevé : l'aide va jusqu'à 7 000 € par véhicule, dans la limite de 27 % du prix, pour des ménages modestes qui roulent beaucoup pour travailler ([Justice.fr, mise à jour du 01/01/2026](https://www.justice.fr/fiche/location-sociale-voitures-electriques-2e-edition-leasing-social)). Au 30 décembre 2025, environ 49 600 aides sont utilisées, selon le ministère de la Transition écologique. L'enveloppe, 350 millions d'euros, est « financée par les certificats d'économies d'énergie (CEE) ». Ce n'est donc pas l'impôt qui finance l'aide. Les CEE sont une obligation imposée aux vendeurs d'énergie, carburants compris, qui peuvent en répercuter le coût sur leurs prix.
 
-[Source : texte rédigé par l'enseignant d'après « Voitures électriques : à quelques heures de la fin 2025, le leasing social n'a pas fait le plein », *L'Info durable* (avec l'AFP), 30/12/2025, <https://www.linfodurable.fr/voitures-electriques-quelques-heures-de-la-fin-2025-le-leasing-social-na-pas-fait-le-plein-53945> ; les guillemets signalent des extraits ; deux dernières phrases : enseignant.]{.wp-source}
+[Source : texte rédigé par l'enseignant d'après « Voitures électriques : à quelques heures de la fin 2025, le leasing social n'a pas fait le plein », *L'Info durable* (avec l'AFP), 30/12/2025, <https://www.linfodurable.fr/voitures-electriques-quelques-heures-de-la-fin-2025-le-leasing-social-na-pas-fait-le-plein-53945> ; les guillemets signalent des extraits ; maximum officiel de l'aide : Justice.fr, mise à jour du 01/01/2026, <https://www.justice.fr/fiche/location-sociale-voitures-electriques-2e-edition-leasing-social> ; deux dernières phrases : enseignant.]{.wp-source}
 :::
 
 ## Questions sur les documents
@@ -141,4 +141,4 @@ Chiffres fictifs. Dans les villes qui créent une ZFE, les émissions des voitur
 On reprend Cm = 2 € et Dm = 3 €. La ville ignore en réalité la demande : elle est basse (P = 9 − Q) ou haute (P = 11 − Q), avec une chance sur deux. Elle hésite entre la taxe de 3 € et une norme de 5 000 trajets.
 
 1. Combien de trajets fait-on avec la taxe, selon la demande ? Que vaut le dernier trajet permis par la norme, selon la demande ?
-2. Le dommage marginal est le même pour chaque trajet. Quel instrument tombe juste ? Et si dépasser 5 000 trajets entraînait une lourde sanction ?
+2. Le dommage marginal est le même pour chaque trajet. Quel instrument tombe juste ? Et si, au-delà de 5 000 trajets, le dommage pour la santé grimpait très vite ?

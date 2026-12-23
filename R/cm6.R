@@ -499,8 +499,16 @@ stopifnot(
   valeur_mois("credits_snf", "2023-10") < 0,
   proche(round(valeur_mois("credits_menages", "2026-08"), 1), 3.1),
   proche(round(valeur_mois("credits_snf", "2026-08"), 1), 4.2),
-  proche(round(min(m3_cm6$credits_menages), 1), 0.2)
+  proche(round(min(m3_cm6$credits_menages), 1), 0.2),
+  # août 2023 : M3 recule alors que les crédits augmentent encore
+  proche(round(valeur_mois("credits_menages", "2023-08"), 1), 1.1),
+  proche(round(valeur_mois("credits_snf", "2023-08"), 1), 0.7)
 )
+# Exemple 2 : la banque n'a pas de fonds propres (actif = dépôts ; 9 900 € reçus, 9 900 € dus)
+stopifnot(with(panique_cm6, reserves + prets == deposants * depot &&
+                 proche(prets * (1 + interet), (deposants - impatients) * promesse_attente)))
+# Mini-exemple d'obligation : 101 € dans un an, taux de 4 %, prix ≈ 97 €
+stopifnot(round(101 / 1.04) == 97)
 # Encours d'août 2026 : 17 646 Md€ de M3, dont 1 617 Md€ de billets et pièces (≈ 9 %)
 stopifnot(encours("m3") == 17646, encours("billets_pieces") == 1617, encours("m1") == 11293,
           proche(round(part_billets_m3), 9))
@@ -536,7 +544,9 @@ stopifnot(nrow(depots_us_cm6) == 26,
           proche(round(min(depots_us_cm6$indice_petites), 1), 96.3),
           proche(valeur_depots_us("indice_petites", "2023-03-29"), min(depots_us_cm6$indice_petites)),
           proche(round(valeur_depots_us("indice_petites", "2023-06-28"), 1), 97.5),
-          proche(round(valeur_depots_us("indice_grandes", "2023-01-04"), 1), 101.9))
+          proche(round(valeur_depots_us("indice_grandes", "2023-01-04"), 1), 101.9),
+          proche(round(valeur_depots_us("indice_grandes", "2023-03-22"), 1), 99.9),
+          proche(round(valeur_depots_us("indice_grandes", "2023-06-28"), 1), 99.3))
 # Findex (fig-findex-regions) : Afrique subsaharienne 11,4 → 40,0 %, monde 2,1 → 16,0 %,
 # soit 2,5 fois plus en 2024.
 # Légende : portefeuilles numériques hors d'Afrique, Corée 60 % et Brésil 58 % en 2024.

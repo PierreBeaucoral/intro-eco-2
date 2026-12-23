@@ -38,7 +38,7 @@ source(here::here("R/cm3.R"))   # même fichier que la page de cours
 :::
 
 ::: {.column width="45%"}
-Prix fixé par l'État, taux de remboursement de base de 30 % ([Base de données publique des médicaments, 21/10/2026](https://base-donnees-publique.medicaments.gouv.fr/medicament/63210923/extrait)). Trois faits intriguent :
+Prix fixé par l'État, taux de remboursement de base de 30 % ([Base de données publique des médicaments, 21/10/2026](https://base-donnees-publique.medicaments.gouv.fr/medicament/63210923/extrait)). Deux faits et une hypothèse :
 
 ::: {.incremental}
 1. Le prix n'a pas servi à répartir le médicament.
@@ -49,7 +49,7 @@ Prix fixé par l'État, taux de remboursement de base de 30 % ([Base de données
 ::::
 
 ::: {.notes}
-0 h 04 – 0 h 08. 76,58 € hors honoraire du pharmacien. Un stylo injectable à usage hebdomadaire, fabriqué par un seul laboratoire pour le monde entier. Fait 3 : la France en aurait peut-être attiré davantage, au détriment d'autres pays. Question : sur un marché ordinaire, que ferait le prix ? Transition : la question de la séance.
+0 h 04 – 0 h 08. 76,58 € hors honoraire du pharmacien. Un stylo injectable à usage hebdomadaire, fabriqué par un seul laboratoire pour le monde entier. Hypothèse : la France en aurait peut-être attiré davantage, au détriment d'autres pays. Question : sur un marché ordinaire, que ferait le prix ? Transition : la question de la séance.
 :::
 
 ## Question de la séance et trois outils pour y répondre
@@ -144,7 +144,7 @@ graphe_patients_fr_us(base_size = 24)
 
 ::: {.fragment}
 
-- Le même fabricant devait servir les deux marchés : le choc de demande est mondial.
+- On compte des patients servis, pas la demande : l'usage monte partout, pour un seul fabricant.
 :::
 :::
 ::::
@@ -207,7 +207,7 @@ L'offre est **rigide** quand la quantité offerte varie très peu avec le prix. 
 
 . . .
 
-D'où le troisième fait : même en payant plus cher, le monde n'aurait pas eu tout de suite plus de stylos.
+D'où l'hypothèse du départ : même en payant plus cher, le monde n'aurait pas eu tout de suite plus de stylos.
 
 ::: {.notes}
 0 h 35 – 0 h 39. Question : pourquoi payer plus cher ne fait-il pas apparaître des stylos demain ? (Usines, autorisations.) Transition : un économiste a expliqué pourquoi la santé n'est pas un marché ordinaire.
@@ -261,7 +261,7 @@ graphe_part_remboursee(base_size = 24)
 
 ::: {.fragment}
 
-- Le patient et sa complémentaire n'en paient que quelques pour cent.
+- Écart avec le taux de 30 % : probablement l'**affection de longue durée**, diabète soigné à 100 % du tarif ([Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F34068)).
 :::
 :::
 ::::
@@ -269,7 +269,7 @@ graphe_part_remboursee(base_size = 24)
 [Source : [Assurance Maladie, Medic'AM mensuel](https://www.assurance-maladie.ameli.fr/etudes-et-donnees/medicaments-type-prescripteur-medicam), année 2025, pharmacies de ville ; part = montant remboursé ÷ base de remboursement (téléchargé le 22/10/2026).]{.wp-source}
 
 ::: {.notes}
-0 h 48 – 0 h 50. Part payée = montant remboursé ÷ base de remboursement, somme des douze mois de 2025. Attention : le taux de remboursement d'Ozempic est de 30 % (BDPM) ; le taux observé est bien plus élevé et la source ne dit pas pourquoi : ne pas avancer d'explication. La documentation ne définit pas le « montant remboursé » ; on le lit comme la part de l'Assurance maladie obligatoire. Question : qui paie les 4,3 % restants ? (Le patient ou sa complémentaire.) Transition : on construit le graphique pas à pas.
+0 h 48 – 0 h 50. Part payée = montant remboursé ÷ base de remboursement, somme des douze mois de 2025. Le taux de remboursement d'Ozempic est de 30 % (BDPM) ; le taux observé est bien plus élevé et Medic'AM ne dit pas pourquoi. Explication probable : l'affection de longue durée (ALD) ; les soins liés au diabète sont pris en charge à 100 % du tarif, sauf notamment les médicaments à service médical rendu faible (Service-Public, vérifié le 15/10/2026) ; celui d'Ozempic est « modéré ». La documentation ne définit pas le « montant remboursé » ; on le lit comme la part de l'Assurance maladie obligatoire. Question : qui paie les 4,3 % restants ? (Le patient ou sa complémentaire.) Transition : on construit le graphique pas à pas.
 :::
 
 ## Choc de demande sous prix fixé (1/4) : l'équilibre initial E
@@ -486,7 +486,7 @@ On suppose ici que le patient paie tout le prix (médicament non remboursé).
 ::: {.incremental}
 1. Recette au prix fixé : 100 000 boîtes × 75 € = **7,5 millions d'euros** par mois.
 2. Recette à prix libre : 120 000 × 275 € = **33 millions d'euros**.
-3. La hausse paie surtout la pénurie, pas un effort de production.
+3. Sur 25,5 millions de plus, **20 millions** viennent de la hausse du prix sur les 100 000 boîtes déjà produites.
 :::
 
 . . .
@@ -494,7 +494,7 @@ On suppose ici que le patient paie tout le prix (médicament non remboursé).
 S'il restait remboursé, l'Assurance maladie paierait l'essentiel de la hausse : la demande reculerait encore moins, et le prix devrait monter plus haut (déduction du modèle).
 
 ::: {.notes}
-1 h 22 – 1 h 25. Pour 20 % de boîtes en plus, la recette est multipliée par plus de quatre. On retrouvera ce gain dans les effets de répartition (rente de pénurie). Transition : et à long terme, quand de nouvelles usines sont construites ?
+1 h 22 – 1 h 25. Pour 20 % de boîtes en plus, la recette est multipliée par plus de quatre ; les 20 000 boîtes supplémentaires ne rapportent que 5,5 des 25,5 millions de plus. On retrouvera les 20 millions dans les effets de répartition (rente de pénurie). Transition : et si le prix restait élevé assez longtemps pour construire des usines ?
 :::
 
 ## Exemple chiffré (6/6) : à long terme, l'offre devient plus élastique
@@ -510,7 +510,7 @@ graphe_rigidite(base_size = 24, etape = 3)
 :::
 
 ::: {.column width="40%"}
-- Nouvelles usines : l'offre vaut toujours 100 à 75 €, mais 145 à 150 € (panneau B).
+- **Réponse au prix** : un prix durablement plus élevé rentabilise de nouvelles usines. L'offre vaut 100 à 75 €, mais 145 à 150 € (panneau B).
 - Prix libre **+100 %**, quantité **+45 %** ; 15 000 demandes abandonnées.
 
 ::: {.fragment}
@@ -521,7 +521,7 @@ graphe_rigidite(base_size = 24, etape = 3)
 ::::
 
 ::: {.notes}
-1 h 25 – 1 h 29. Sur les 60 000 demandes non servies, 45 000 seraient servies et 15 000 abandonnées, faute de payer 150 € (même hypothèse : patient payant tout le prix). Lecture : plus l'offre est rigide, plus un prix libre rationne par le prix au lieu de faire produire. Transition : ce qui referme vraiment la pénurie.
+1 h 25 – 1 h 29. Sur les 60 000 demandes non servies, 45 000 seraient servies et 15 000 abandonnées, faute de payer 150 € (même hypothèse : patient payant tout le prix). Lecture : plus l'offre est rigide, plus un prix libre rationne par le prix au lieu de faire produire. Sans hausse de prix, ces usines ne sont pas construites. Transition : ce qui referme la pénurie à prix fixé.
 :::
 
 ## Offre rigide : libérer le prix change surtout qui est servi
@@ -530,14 +530,14 @@ graphe_rigidite(base_size = 24, etape = 3)
 
 . . .
 
-- À prix fixé, seul le **déplacement d'une courbe** referme la pénurie : une offre qui augmente (O → O′) ou une demande qui recule.
+- À prix fixé, seul le **déplacement d'une courbe** referme la pénurie : des capacités ajoutées à prix inchangé (O → O′) ou une demande qui recule.
 
 . . .
 
-- La pénurie française a pris fin alors que le prix restait administré. Le ministère signale « des investissements importants » des laboratoires, notamment à Chartres et à Fegersheim ([réponse du 21/05/2024](https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE15498.pdf)).
+- La pénurie française a pris fin à prix administré. Le ministère cite des investissements à Chartres et à Fegersheim ([21/05/2024](https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE15498.pdf)) ; leur rôle pour Ozempic n'est pas établi.
 
 ::: {.notes}
-1 h 29 – 1 h 32. Insister sur la différence entre glisser le long de l'offre (prix libre) et déplacer l'offre (nouvelles usines). Question : quelles sont les deux façons de refermer la pénurie sans toucher au prix ? Transition : en attendant, qui reçoit les boîtes ?
+1 h 29 – 1 h 32. Insister sur la différence entre glisser le long de l'offre (réponse au prix, même à long terme) et déplacer l'offre (capacités ajoutées à prix inchangé). Question : quelles sont les deux façons de refermer la pénurie sans toucher au prix ? Transition : en attendant, qui reçoit les boîtes ?
 :::
 
 ## Exemple chiffré 2 (1/3) : 100 000 boîtes pour 160 000 demandes
@@ -578,7 +578,7 @@ Première règle : premier arrivé, premier servi ; les patients arrivent au has
 ## Exemple chiffré 2 (3/3) : le critère médical n'interrompt aucun traitement
 
 ::: {.incremental}
-1. **Critère de l'ANSM** : d'abord les patients déjà traités (80 000), puis les nouveaux diabétiques avec une maladie des artères (20 000) : 80 000 + 20 000 = **100 000**.
+1. **Critère de l'ANSM** : d'abord les déjà traités (80 000), puis les nouveaux avec une maladie des artères (20 000) : 80 000 + 20 000 = **100 000**.
 2. Les demandes hors indication n'obtiennent rien.
 3. **Prix libre** : à 275 €, 120 000 boîtes vont à ceux qui acceptent ce prix ; rien ne garantit que ce soient les plus malades.
 :::
@@ -591,10 +591,10 @@ Première règle : premier arrivé, premier servi ; les patients arrivent au has
 
 . . .
 
-Il manque toujours 60 000 boîtes ; la règle décide seulement **qui** subit la pénurie.
+Par rapport aux demandes d'avant la règle, il manque toujours 60 000 boîtes ; la règle décide surtout **qui** subit la pénurie.
 
 ::: {.notes}
-1 h 39 – 1 h 44. Les 30 000 autres nouveaux diabétiques reçoivent un autre antidiabétique. Bilan : la même pénurie interrompt le traitement de 30 000 patients avec la file d'attente, d'aucun avec le critère médical. Question : quelle règle choisiriez-vous, et au nom de quoi ? (Jugement normatif, on y reviendra.) Puis une erreur d'interprétation, le point d'attention : sur le graphique de la pénurie (choc de demande sous prix fixé, 3/4), le trait rouge ne raccourcit pas ; la règle répartit le manque, elle ne le comble pas. Le quota par pharmacie, lui, limite les livraisons sans dire qui sera servi au comptoir : il doit être combiné avec une autre règle. Transition : ce qui s'est réellement passé, de 2022 à 2025.
+1 h 39 – 1 h 44. Les 30 000 autres nouveaux diabétiques reçoivent un autre antidiabétique. Bilan : la même pénurie interrompt le traitement de 30 000 patients avec la file d'attente, d'aucun avec le critère médical. Question : quelle règle choisiriez-vous, et au nom de quoi ? (Jugement normatif, on y reviendra.) Puis une erreur d'interprétation, le point d'attention : sur le graphique de la pénurie (choc de demande sous prix fixé, 3/4), le trait rouge ne raccourcit pas ; la règle répartit le manque, elle ne le comble pas. Adressée aux prescripteurs, la règle peut aussi réduire les ordonnances, donc la demande enregistrée. Le quota par pharmacie, lui, limite les livraisons sans dire qui sera servi au comptoir : il doit être combiné avec une autre règle. Transition : ce qui s'est réellement passé, de 2022 à 2025.
 :::
 
 ## Chronologie (1/2) : du gel des nouveaux traitements au contingentement
@@ -621,12 +621,16 @@ Il manque toujours 60 000 boîtes ; la règle décide seulement **qui** subit la
 
 . . .
 
-Fin « des tensions d'approvisionnement » sans que le prix ait servi : **compatible** avec un déplacement de l'offre (O → O′), sans que les sources séparent offre et demande.
+Fin « des tensions d'approvisionnement » à prix inchangé : **compatible** avec O → O′ ou un recul de la demande, sans les séparer.
+
+. . .
+
+Fegersheim est un site de Lilly, pas de Novo Nordisk, avec des lignes annoncées pour 2026 ([*Le Journal des entreprises*](https://www.lejournaldesentreprises.com/article/lilly-france-investit-160-millions-deuros-sur-son-site-de-fegersheim-2072239)) ; l'extension de Chartres est annoncée d'ici 2028 ([Reuters](https://www.boursorama.com/bourse/actualites-amp/a-chartres-macron-salue-un-investissement-de-2-1-mds-de-novo-nordisk-d47437c6a33dc9b10c0e9fec84118b57)).
 
 [Sources : [Vidal, 16/01/2025](https://www.vidal.fr/actualites/31144-ozempic-victoza-trulicity-un-nouveau-dispositif-de-prescription-a-partir-du-1er-fevrier-2025.html) et [03/06/2025](https://www.vidal.fr/actualites/31409-diabete-des-dispositions-transitoires-concernant-la-delivrance-des-analogues-du-glp-1.html) ; [ANSM, 05/06/2025](https://ansm.sante.fr/actualites/analogues-du-glp-1-et-diabete-de-type-2-reprise-progressive-des-initiations-de-traitement-pour-ozempic-et-victoza).]{.wp-source}
 
 ::: {.notes}
-1 h 47 – 1 h 50. Toléré jusqu'au 1er septembre 2025, le formulaire n'explique pas la fin de la pénurie en juin. L'État a rationné par critère et par quota, puis encadré la demande remboursée. Investissements de Chartres et de Fegersheim. Transition : que montrent les données de remboursement ?
+1 h 47 – 1 h 50. Toléré jusqu'au 1er septembre 2025, le formulaire n'explique pas la fin de la pénurie en juin. L'État a rationné par critère et par quota, puis encadré la demande remboursée. La réponse ministérielle de mai 2024 dit que les investissements « ont été réalisés » par « les laboratoires concernés » : leur rôle dans la fin de la pénurie d'Ozempic n'est pourtant pas établi. Transition : que montrent les données de remboursement ?
 :::
 
 ## Boîtes d'analogues du GLP-1 remboursées : un plateau en 2024
@@ -647,13 +651,14 @@ graphe_boites_aglp1(base_size = 24)
 
 ::: {.fragment}
 
-- En 2024 : Ozempic **+24,6 %**, Trulicity **−7,7 %**, Victoza **−49,8 %**.
+- En 2024 : Ozempic **+24,6 %**, Trulicity **−7,7 %**, Victoza **−49,8 %**.
+- Janvier-août 2024 : Ozempic **+30,2 %** sur un an, hausse acquise surtout en 2023 ([Medic'AM mensuel](https://www.assurance-maladie.ameli.fr/etudes-et-donnees/medicaments-type-prescripteur-medicam)).
 :::
 :::
 ::::
 
 ::: {.notes}
-1 h 50 – 1 h 54. La source ne dit pas pourquoi les produits divergent. L'ANSM a laissé reprendre les nouveaux traitements par Ozempic en septembre 2024, quand Trulicity restait « en forte tension » (ANSM, 10/09/2024) : compatible avec la hausse d'Ozempic et le recul de Trulicity, sans les prouver. Victoza a repris en même temps qu'Ozempic : sa chute a d'autres causes, que la source ne donne pas. Une boîte d'Ozempic 1 mg contient quatre doses hebdomadaires, environ un mois de traitement. Transition : la même série, mois par mois, jusqu'en 2026.
+1 h 50 – 1 h 54. La hausse d'Ozempic date surtout de 2023. Pendant le rationnement, les boîtes plafonnent (858 000 au quatrième trimestre 2023, 877 000 au troisième trimestre 2024), puis remontent après la reprise de septembre (980 000 au quatrième). On ne vend jamais plus que ce qui est offert : l'offre avait donc augmenté avant la reprise. Trulicity restait alors « en forte tension » (ANSM, 10/09/2024). Une boîte d'Ozempic 1 mg contient quatre doses hebdomadaires, environ un mois de traitement. Transition : la même série, mois par mois, jusqu'en 2026.
 :::
 
 ## Boîtes remboursées par mois : plateau pendant le rationnement, reprise ensuite
@@ -711,7 +716,24 @@ Pendant une pénurie, on observe la quantité *vendue* : la plus petite des deux
 ::::
 
 ::: {.notes}
-1 h 57 – 2 h 00. Sur le graphique, la quantité vendue est Q\* (l'offre), pas la quantité demandée sur D′. Les boîtes non remboursées n'y figurent pas. Question : quelle donnée faudrait-il pour mesurer la demande ? Transition : et le prix, pendant ce temps ?
+1 h 57 – 2 h 00. Sur le graphique, la quantité vendue est Q\* (l'offre), pas la quantité demandée sur D′. Les boîtes non remboursées n'y figurent pas. Question : quelle donnée faudrait-il pour mesurer la demande ? Transition : si Ozempic augmente, où est la pénurie ?
+:::
+
+## Ozempic : offre en hausse sur un an, stable pendant le rationnement
+
+- En 2024, **80 704** patients remboursés d'Ozempic en plus (+22 %, [Open Medic](https://www.data.gouv.fr/datasets/566e964188ee3875beaf0bf5)).
+
+. . .
+
+- Sur un an (octobre 2023 à septembre 2024) : Ozempic **+33 %**, Trulicity **−5 %**, Victoza **−46 %** ; mais, sur ces douze mois, Ozempic plafonne aussi ([Medic'AM](https://www.assurance-maladie.ameli.fr/etudes-et-donnees/medicaments-type-prescripteur-medicam)).
+
+. . .
+
+- Pénurie : il suffit que l'offre augmente **moins vite** que la demande.
+- Le modèle le déduit ; les boîtes ne le mesurent pas.
+
+::: {.notes}
+2 h 00 – 2 h 04. Question avant le premier clic : comment parler de pénurie quand les ventes montent sur un an ? En 2024, année des restrictions, les nouveaux traitements n'étaient pas tous interdits : le critère médical en servait une partie. La hausse de l'offre sur un an se lit dans les boîtes ; la hausse plus rapide de la demande est une déduction, non une mesure. Transition : et le prix, pendant ce temps ?
 :::
 
 ## Prix moyen d'Ozempic : stable alors que les boîtes sont multipliées par 4,9
@@ -732,13 +754,14 @@ graphe_prix_ozempic(base_size = 24)
 
 ::: {.fragment}
 
-- Le prix administré n'a pas répondu au choc de demande, comme P\* sur le graphique théorique.
+- Le prix n'a pas répondu, comme P\*.
+- La quantité, elle, a dépassé Q\* : O → O′, pas assez pour rejoindre D′ selon le modèle.
 :::
 :::
 ::::
 
 ::: {.notes}
-2 h 00 – 2 h 03. Prix moyen : base de remboursement (le tarif sur lequel l'Assurance maladie calcule son remboursement) divisée par le nombre de boîtes, toutes doses confondues ; entre 77 et 81 € chaque année. Les points ne tracent ni une offre ni une demande : ce sont les couples quantité-prix observés chaque année. Transition : un modèle voisin, le prix plafond.
+2 h 04 – 2 h 07. Prix moyen : base de remboursement (le tarif sur lequel l'Assurance maladie calcule son remboursement) divisée par le nombre de boîtes, toutes doses confondues ; entre 77 et 81 € chaque année. Les points ne tracent ni une offre ni une demande : ce sont les couples quantité-prix observés chaque année. Transition : un modèle voisin, le prix plafond.
 :::
 
 ## Prix plafond (1/2) : un modèle proche, dont Ozempic s'écarte
@@ -751,7 +774,7 @@ graphe_prix_ozempic(base_size = 24)
 :::
 
 ::: {.notes}
-2 h 03 – 2 h 06. Point 1 : médicament récent protégé par un brevet (BDPM). Avec un seul vendeur, il n'y a pas de courbe d'offre au sens du modèle : E′ est le repère d'un marché à nombreux vendeurs ; un laboratoire libre de son prix le fixerait lui-même, probablement plus haut. Point 2 : la pénurie se serait déplacée sans disparaître (déduction du modèle, non fait observé). Transition : deux autres écarts.
+2 h 07 – 2 h 11. Point 1 : médicament récent protégé par un brevet (BDPM). Avec un seul vendeur, il n'y a pas de courbe d'offre au sens du modèle : E′ est le repère d'un marché à nombreux vendeurs ; un laboratoire libre de son prix le fixerait lui-même, probablement plus haut. Point 2 : la pénurie se serait déplacée sans disparaître (déduction du modèle, non fait observé). Transition : deux autres écarts.
 :::
 
 ## Prix plafond (2/2) : le modèle éclaire le mécanisme, pas la cause
@@ -770,80 +793,7 @@ Le modèle explique **pourquoi** une pénurie dure à prix fixe, et pourquoi il 
 Il ne permet pas de conclure qu'un prix plus élevé aurait évité la pénurie d'Ozempic.
 
 ::: {.notes}
-2 h 06 – 2 h 10. Point 3 : le formulaire de 2025 agit sur la demande sans toucher au prix. Point 4 : le député auteur de la question écrite y voyait aussi un médicament « vendu en France à un prix d'achat très bas » ([JO du 20/02/2024](https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE15498.pdf)) ; sa question visait surtout le Trulicity. Pour les médicaments en général, des prix plus élevés n'évitent pas toujours les pénuries (Sénat, voir la controverse). Question : qui a intérêt à attribuer la pénurie au prix, qui à la demande ? Conclusion en deux temps, ce que le modèle permet de conclure ; la figure complète est celle du choc de demande sous prix fixé (4/4). Avec un seul vendeur, E′ n'est que le repère d'un marché à nombreux vendeurs. Question : quelle information manque pour trancher ? (Ce qu'aurait fait l'offre mondiale à un prix français plus élevé.) Transition : à vous de refaire le raisonnement sur un cas de 2026 ; d'abord, le prix.
-:::
-
-## Wegovy depuis le 15/06/2026 : prix fixé par l'État, 146,91 à 195,10 €
-
-:::: {.columns}
-::: {.column width="60%"}
-```{r}
-#| fig-width: 8
-#| fig-height: 5.4
-#| fig-alt: "Barres horizontales, prix d'une boîte en euros : Wegovy en accès précoce, prix du laboratoire, 431,41 euros en rouge ; Wegovy 2,4 mg, prix fixé par l'État, 195,10 euros, et Wegovy 0,25 à 1 mg, 146,91 euros, en bleu ; Ozempic 1 mg, rappel, 76,58 euros en gris."
-graphe_prix_wegovy(base_size = 24)
-```
-:::
-
-::: {.column width="40%"}
-- Avant : vendu sans remboursement depuis l'automne 2024, à un prix non publié.
-- Accès précoce (2022-2023) : **431,41 €** par stylo, demandés par le laboratoire.
-
-::: {.fragment}
-
-- Le prix fixé par l'État est 2,2 à 2,9 fois plus bas.
-:::
-:::
-::::
-
-[Sources : [avis relatif aux prix, JO du 28/05/2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054144866) ; [BDPM](https://base-donnees-publique.medicaments.gouv.fr/telechargement) ; [HAS, avis CEESP du 15/07/2025](https://www.has-sante.fr/upload/docs/application/pdf/2025-10/wegovy_15072025_avis_economique_ceesp_881.pdf) (consultés le 22/10/2026).]{.wp-source}
-
-::: {.notes}
-2 h 10 – 2 h 12. Le prix n'est négocié avec le CEPS que pour les médicaments remboursables (Code de la sécurité sociale, art. L. 162-16-4). L'indemnité d'accès précoce était payée par l'Assurance maladie : ce n'est pas le prix payé en pharmacie juste avant juin 2026, qu'aucune source officielle ne publie. Mounjaro : de 176,10 à 433,80 € la boîte. Ozempic 1 mg, même molécule : 76,58 €. Question : le remboursement change-t-il le prix public ou le prix payé par le patient ? Transition : combien de boîtes sont remboursées depuis ?
-:::
-
-## Wegovy et Mounjaro : aucune boîte remboursée avant juin, puis une hausse rapide
-
-:::: {.columns}
-::: {.column width="60%"}
-```{r}
-#| fig-width: 8
-#| fig-height: 5.4
-#| fig-alt: "Deux lignes de janvier à août 2026, en milliers de boîtes remboursées par mois : toutes deux à zéro jusqu'en mai ; après le trait vertical du 15 juin, Mounjaro, en ambre, monte à 71,0 en août et Wegovy, en bleu, à 20,4."
-graphe_boites_wegovy(base_size = 24)
-```
-:::
-
-::: {.column width="40%"}
-- Août 2026 : 20 416 boîtes de Wegovy et 70 996 de Mounjaro, contre 483 620 d'Ozempic.
-
-::: {.fragment}
-
-- Mounjaro mêle obésité et diabète de type 2.
-:::
-:::
-::::
-
-[Source : [Assurance Maladie, Medic'AM mensuel](https://www.assurance-maladie.ameli.fr/etudes-et-donnees/medicaments-type-prescripteur-medicam), janvier à août 2026, pharmacies de ville ; juin : 15 jours de remboursement (téléchargé le 22/10/2026).]{.wp-source}
-
-::: {.notes}
-2 h 12 – 2 h 15. Juin ne compte que 15 jours de remboursement. Ne pas dire encore que zéro boîte remboursée n'est pas zéro vente : c'est la réponse à la question 1 de la diapo suivante. Après l'exercice : les ventes sans remboursement, possibles depuis 2024, sont invisibles dans Medic'AM ; même piège que « les boîtes délivrées ne mesurent pas la demande ». Mounjaro est remboursé dans l'obésité et dans le diabète de type 2 depuis le 15/06/2026 ; la source ne sépare pas les indications. Population qui remplit les critères : 1 à 2,1 millions de patients selon la HAS (avis du 18/12/2025). Question : ces boîtes mesurent-elles la demande ? Transition : à vous de refaire le raisonnement.
-:::
-
-## Méthode : refaire le raisonnement sur Wegovy et Mounjaro (2026)
-
-::: {.methode}
-Depuis le 15/06/2026, Wegovy et Mounjaro sont remboursés à 65 % aux adultes dont l'IMC est d'au moins 40, ou 35 avec une maladie associée ; Mounjaro aussi dans le diabète de type 2 ([arrêtés du 10/06/2026, JO du 12/06/2026](https://www.legifrance.gouv.fr/jorf/jo/2026/06/12/0136)).
-
-::: {.incremental}
-1. *Le choc.* Le remboursement baisse le prix payé, pas le prix public : la demande se déplace-t-elle vers la droite ? Le zéro d'avant juin mesure-t-il la demande ?
-2. *L'offre.* Peut-elle suivre ? Que faudrait-il observer ?
-3. *Le rationnement.* Si la demande dépasse l'offre au prix fixé, quelle règle décide ? La règle de première ordonnance en est-elle une ?
-:::
-:::
-
-::: {.notes}
-2 h 15 – 2 h 21. Wegovy : même molécule qu'Ozempic ; Mounjaro : molécule voisine. Critères complets : après échec d'une prise en charge nutritionnelle. Les deux arrêtés du 10/06/2026 (JO du 12/06/2026) abrogent, avant leur entrée en vigueur, ceux publiés au JO du 28/05/2026, avec la même date d'effet. Première ordonnance remboursée réservée à des médecins spécialisés de l'obésité exerçant en CSO, en CHU ou en structure de soins médicaux et de réadaptation (SMR) spécialisée, ou liés à un CSO ; le généraliste peut seulement renouveler. Population : 1 à 2,1 millions de patients selon la HAS (18/12/2025), environ un million selon la ministre chargée de la Santé (Vidal, 28/05/2026). Offre : ni rupture ni tension signalée au 22/10/2026 (BDPM). Laisser deux minutes de réflexion avant chaque clic. Transition : qui gagne et qui perd à la pénurie d'Ozempic ?
+2 h 11 – 2 h 16. Point 3 : le formulaire de 2025 agit sur la demande sans toucher au prix. Point 4 : le député auteur de la question écrite y voyait aussi un médicament « vendu en France à un prix d'achat très bas » ([JO du 20/02/2024](https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE15498.pdf)) ; sa question visait surtout le Trulicity. Pour les médicaments en général, des prix plus élevés n'évitent pas toujours les pénuries (Sénat, voir la controverse). Question : qui a intérêt à attribuer la pénurie au prix, qui à la demande ? Conclusion en deux temps, ce que le modèle permet de conclure ; la figure complète est celle du choc de demande sous prix fixé (4/4). Avec un seul vendeur, E′ n'est que le repère d'un marché à nombreux vendeurs. Question : quelle information manque pour trancher ? (Ce qu'aurait fait l'offre mondiale à un prix français plus élevé.) Transition : qui gagne et qui perd à la pénurie d'Ozempic ?
 :::
 
 ## Effets de répartition (1/3) : santé, revenu, territoire, génération
@@ -851,12 +801,12 @@ Depuis le 15/06/2026, Wegovy et Mounjaro sont remboursés à 65 % aux adultes do
 ::: {.incremental}
 - **Par état de santé** : avec la règle de l'ANSM, les patients déjà traités gardent leur traitement. Perdent : les **nouveaux** patients sans maladie des artères et les demandes hors indication.
 - **Par revenu** : à 275 € la boîte payés par le patient, un patient modeste renonce avant un patient aisé. Prix administré et critère médical rendent l'accès indépendant du revenu pour les ayants droit.
-- **Par territoire** : écarts entre pharmacies non chiffrés ; Chartres et Fegersheim gagnent des investissements.
-- **Par génération** : non chiffré ; par déduction, le critère protège les patients malades depuis plus longtemps.
+- **Par territoire** : écarts non chiffrés ; investissements à Chartres et à Fegersheim, effet sur Ozempic non établi.
+- **Par génération** : non chiffré ; le critère ne retient pas l'âge.
 :::
 
 ::: {.notes}
-2 h 21 – 2 h 24. Les nouveaux patients sans maladie des artères sont orientés vers une autre classe d'antidiabétiques. Une file d'attente aurait interrompu des traitements en cours (exemple 2). Revenu : à besoin égal ; le reste à charge dépend toutefois de la complémentaire santé et des exonérations de chacun. Question : qui, dans l'amphi, a une complémentaire santé ? Territoire : le contingentement répartit les boîtes entre pharmacies ; un patient peut trouver son traitement dans une officine et pas dans une autre. Les investissements à Chartres et à Fegersheim augmentent l'offre et l'activité de ces territoires. Génération : insister sur la prudence, « aucune source ouverte pour cette séance ne chiffre l'effet par âge » ; la déduction est non chiffrée. Transition : le vendeur et l'Assurance maladie.
+2 h 16 – 2 h 20. Les nouveaux patients sans maladie des artères sont orientés vers une autre classe d'antidiabétiques. Une file d'attente aurait interrompu des traitements en cours (exemple 2). Revenu : à besoin égal ; le reste à charge dépend toutefois de la complémentaire santé et des exonérations de chacun. Question : qui, dans l'amphi, a une complémentaire santé ? Territoire : le contingentement répartit les boîtes entre pharmacies ; un patient peut trouver son traitement dans une officine et pas dans une autre. Les investissements cités à Chartres et à Fegersheim profitent à l'activité de ces territoires. Génération : « aucune source ouverte pour cette séance ne chiffre l'effet par âge » ; le critère retient le traitement en cours et l'état des artères, on ne peut rien conclure sur les générations. Transition : le vendeur et l'Assurance maladie.
 :::
 
 ## Effets de répartition (2/3) : le vendeur privé de la rente de pénurie
@@ -872,18 +822,18 @@ graphe_rigidite(base_size = 24, etape = 2)
 :::
 
 ::: {.column width="40%"}
-- **Le fabricant** vend toute sa production au prix fixé, sans profiter de la pénurie.
+- **Le fabricant** vend tout au prix fixé, sans profiter de la pénurie.
 - Prix libre : recette de 7,5 à 33 millions d'euros par mois, pour 20 % de boîtes en plus.
 
 ::: {.fragment}
 
-- Ce gain dû au seul manque, la **rente de pénurie**, reste aux acheteurs.
+- **20 millions** dus à la seule hausse du prix : la **rente de pénurie**, qui reste aux acheteurs.
 :::
 :::
 ::::
 
 ::: {.notes}
-2 h 24 – 2 h 26. Acheteurs : patients servis, Assurance maladie et complémentaires. L'Assurance maladie rembourse un pourcentage du prix : un prix fixe contient sa dépense par boîte. En contrepartie, il faut organiser le rationnement, avec l'ANSM et les médecins. Transition : au-delà des patients, quels agents et quels secteurs gagnent ou perdent ?
+2 h 20 – 2 h 23. Acheteurs : patients servis, Assurance maladie et complémentaires. L'Assurance maladie rembourse un pourcentage du prix : un prix fixe contient sa dépense par boîte. En contrepartie, il faut organiser le rationnement, avec l'ANSM et les médecins. Transition : au-delà des patients, quels agents et quels secteurs gagnent ou perdent ?
 :::
 
 ## Effets de répartition (3/3) : par agent et par secteur {.smaller}
@@ -892,8 +842,7 @@ graphe_rigidite(base_size = 24, etape = 2)
 |---|---|
 | Nouveaux patients sans maladie des artères | Perd : orientés vers un autre antidiabétique |
 | Novo Nordisk | Ambigu : ventes d'Ozempic +60 % en 2023, pas de rente en France |
-| Économie danoise | Gagne : l'industrie pharmaceutique apporte 1,2 point des 2,5 % de croissance de 2023 |
-| Préparateurs de copies aux États-Unis | Gagne tant que dure la pénurie |
+| Économie danoise | Gagne : l'industrie pharmaceutique apporte 1,2 point des 2,5 % de croissance de 2023 (estimation de juin 2024) |
 | Assurance maladie | Ambigu : dépense contenue, rationnement à gérer |
 
 : Sources : [Novo Nordisk, 31/01/2024](https://www.sec.gov/Archives/edgar/data/353278/000162828024002639/caq42023.htm) ; [Danmarks Statistik, 28/06/2024](https://www.dst.dk/da/Statistik/nyheder-analyser-publ/nyt/NytHtml?cid=47502).
@@ -903,12 +852,12 @@ graphe_rigidite(base_size = 24, etape = 2)
 **Levier** : hausse ciblée du prix. Amoxicilline : +10 % le 1^er^ octobre 2023, prix initial rétabli le 1^er^ mai 2024 ([*Le Quotidien du pharmacien*, 30/04/2024](https://www.lequotidiendupharmacien.fr/medicament-parapharmacie/medicament/baisse-du-prix-de-lamoxicilline-cest-officiel)).
 
 ::: {.notes}
-2 h 26 – 2 h 29. Tableau de la page, réduit. Novo Nordisk vend davantage dans le monde (ventes d'Ozempic en hausse de 60 % en 2023, en couronnes), mais le prix fixé le prive en France de la rente de pénurie. Danemark : 1,2 point des 2,5 % de croissance de 2023 viennent de l'industrie pharmaceutique (Danmarks Statistik). Aux États-Unis aussi, pénurie de 2022 au 21/02/2025 : des pharmacies peuvent alors vendre des copies, droit que la fin de la pénurie leur retire (FDA). Levier : hausse ciblée du prix, stocks de sécurité obligatoires (deux mois depuis le 1er septembre 2021 pour les médicaments d'intérêt thérapeutique majeur), nouvelles usines. Le gain d'une hausse revient à quelques laboratoires, son coût se dilue entre des millions d'assurés. Question : qui, dans ce tableau, a intérêt à réclamer une hausse du prix, et qui la paierait ? Transition : faut-il payer les médicaments plus cher ?
+2 h 23 – 2 h 27. Tableau de la page, réduit. Novo Nordisk vend davantage dans le monde (ventes d'Ozempic en hausse de 60 % en 2023, en couronnes), mais le prix fixé le prive en France de la rente de pénurie. Danemark : 1,2 point des 2,5 % de croissance de 2023 viennent de l'industrie pharmaceutique (Danmarks Statistik). Levier : hausse ciblée du prix, stocks de sécurité obligatoires (deux mois depuis le 1er septembre 2021 pour les médicaments d'intérêt thérapeutique majeur), capacités ajoutées à prix inchangé. Le gain d'une hausse revient à quelques laboratoires, son coût se dilue entre des millions d'assurés. Question : qui, dans ce tableau, a intérêt à réclamer une hausse du prix, et qui la paierait ? Transition : faut-il payer les médicaments plus cher ?
 :::
 
 ## Controverse (1/2) : payer les médicaments plus cher contre les pénuries
 
-[**Analyse positive**]{.positif} (ce qui est : mécanismes et effets, vérifiables)
+[**Analyse positive**]{.positif} (ce qui est : mécanismes et effets, vérifiables). Le débat sur les prix porte surtout sur les médicaments anciens.
 
 ::: {.incremental}
 - **À court terme**, avec une offre rigide, un prix plus élevé fait peu produire : il rationne surtout par la capacité à payer.
@@ -917,25 +866,26 @@ graphe_rigidite(base_size = 24, etape = 2)
 :::
 
 ::: {.notes}
-2 h 29 – 2 h 32. Coris et Bégaud : le prix bas pousse à produire dans des pays à bas coûts auprès de fournisseurs moins nombreux ; l'article ne porte pas sur Ozempic, médicament récent. Les industriels imputent les pénuries à la faiblesse des prix français sur ces médicaments anciens ; la rapporteure veut « démonter cet argument ». La commission (présidente centriste, rapporteure communiste) appelle à un « pilotage public », tout en envisageant des hausses de prix « sous certaines conditions », ciblées sur les médicaments matures (Public Sénat). Test-Achats (association belge) : pénurie « principalement la faute » de Novo Nordisk, qui n'aurait pas anticipé la demande liée à sa promotion de Wegovy (14/11/2023). Transition : ce que l'analyse ne tranche pas.
+2 h 27 – 2 h 31. Coris et Bégaud : le prix bas pousse à produire dans des pays à bas coûts auprès de fournisseurs moins nombreux ; l'article ne porte pas sur Ozempic, médicament récent. Les industriels imputent les pénuries à la faiblesse des prix français sur ces médicaments anciens ; la rapporteure veut « démonter cet argument ». La commission (présidente centriste, rapporteure communiste) appelle à un « pilotage public », tout en envisageant des hausses de prix « sous certaines conditions », ciblées sur les médicaments matures (Public Sénat). Transition : ce que l'analyse ne tranche pas.
 :::
 
 ## Controverse (2/2) : qui servir, combien payer, quelle liberté de prescrire
 
-[**Analyse positive**]{.positif} (ce qui est : mécanismes et effets, vérifiables) : le mécanisme de la pénurie à prix fixé est admis par tous.
+[**Analyse positive**]{.positif} : le mécanisme de la pénurie est admis.
 
 . . .
 
 [**Analyse normative**]{.normatif} (ce qui devrait être : dépend de jugements de valeur)
 
 ::: {.incremental}
-- **Qui servir d'abord ?** Les plus malades, les premiers arrivés, ou ceux qui paient le plus ?
+- **Qui servir d'abord ?** Les plus malades (besoin), les premiers arrivés (attente) ou ceux qui paient le plus (revenu) ?
 - **Combien payer ?** Un prix plus élevé coûte à l'Assurance maladie et aux patients, pour un effet incertain à court terme.
-- **Quelle liberté pour le médecin ?** Encadrer la prescription, au risque de limiter la liberté de prescrire ?
+- **Quelle liberté pour le médecin ?** Encadrer, au risque de limiter la prescription libre ?
+- **Qui est responsable ?** Pour [Test-Achats](https://www.test-achats.be/sante/maladies-et-medicaments/medicaments/presse/penurie-ozempic), « principalement la faute » de Novo Nordisk : parler de faute, c'est juger.
 :::
 
 ::: {.notes}
-2 h 32 – 2 h 37. Débat en amphi, deux minutes, après le clic. Vote à main levée : qui servir d'abord ? Le formulaire de 2025 est un encadrement au nom du bon usage. Transition : les écoles en présence.
+2 h 31 – 2 h 36. Débat en amphi, deux minutes, après le clic. Test-Achats est une association de consommateurs belge : selon elle, Novo Nordisk n'aurait pas anticipé la demande liée à sa promotion de Wegovy (14/11/2023). Vote à main levée : qui servir d'abord ? Le formulaire de 2025 est un encadrement au nom du bon usage. Transition : les écoles en présence.
 :::
 
 ## Écoles en présence : l'offre de demain contre l'accès aux soins
@@ -947,7 +897,7 @@ graphe_rigidite(base_size = 24, etape = 2)
 :::
 
 ::: {.notes}
-2 h 37 – 2 h 40. Économie de la santé : un patient moins informé que son médecin, une assurance qui paie. Le débat porte moins sur le mécanisme, admis par tous, que sur le poids donné à l'offre de demain et à l'accès de chacun aux soins aujourd'hui. Transition : un mot pour les juristes.
+2 h 36 – 2 h 39. Économie de la santé : un patient moins informé que son médecin, une assurance qui paie. Le débat porte moins sur le mécanisme, admis par tous, que sur le poids donné à l'offre de demain et à l'accès de chacun aux soins aujourd'hui. Transition : un mot pour les juristes.
 :::
 
 ## Droit : un remboursement subordonné aux indications de la prescription
@@ -961,18 +911,18 @@ Le remboursement d'Ozempic, de Victoza et de Trulicity est « subordonné au ren
 Le droit agit ici sur la demande remboursée, non sur le prix.
 
 ::: {.notes}
-2 h 40 – 2 h 41. Loi de financement de la sécurité sociale pour 2024, art. 73, qui modifie cet article : formulaire joint à l'ordonnance (décret n° 2024-968 du 30 octobre 2024, selon l'Ordre national des pharmaciens, 14/11/2024) ; arrêtés publiés au JO du 15 janvier 2025. Transition : ce qu'il faut retenir.
+2 h 39 – 2 h 41. Loi de financement de la sécurité sociale pour 2024, art. 73, qui modifie cet article : formulaire joint à l'ordonnance (décret n° 2024-968 du 30 octobre 2024, selon l'Ordre national des pharmaciens, 14/11/2024) ; arrêtés publiés au JO du 15 janvier 2025. Transition : ce qu'il faut retenir.
 :::
 
 ## À retenir
 
 ::: {.retenir}
-- Un prix administré ne s'ajuste pas : si D → D′, la pénurie demeure.
-- Quand le prix ne départage plus les acheteurs, il faut rationner : file, critère médical ou quota.
-- La règle décide **qui** subit la pénurie : l'ANSM a protégé les patients déjà traités.
-- Offre rigide : libérer le prix change surtout qui est servi ; seul un déplacement de courbe referme la pénurie.
+- Prix administré : si D → D′, la pénurie demeure.
+- Sans prix pour départager, on rationne ; la règle décide **qui** subit : l'ANSM a protégé les déjà traités.
+- À prix fixé, seul un déplacement de courbe referme la pénurie.
 - Les soins médicaux ne sont pas un marché ordinaire ([Arrow, 1963](https://www.jstor.org/stable/1812044)).
 - Le modèle du prix plafond a des limites pour Ozempic.
+- **Réponse** : demande plus forte qu'une offre pourtant croissante, à prix fixé ; libre (offre rigide), le prix aurait surtout écarté ceux qui ne peuvent payer (modèle). [normatif]{.normatif} Préférer la règle médicale est un jugement.
 :::
 
 ::: {.notes}

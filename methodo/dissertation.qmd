@@ -129,7 +129,7 @@ Le plan répond à la problématique en deux temps : ce que le calcul établit, 
   - *Exemple* : avec une impatience presque nulle, Stern retient un taux de 1,4 % et conclut qu'il faut agir tôt et fort.
 - **B. Un taux plus élevé se défend aussi, parfois au nom des générations futures.**
   - *Argument* : pour Nordhaus, le taux se lit dans les rendements du capital (environ 7 %). L'argent non dépensé pour le climat pourrait être placé et leur laisser davantage, *s'il leur est vraiment transmis*. Selon la règle de Ramsey, si le futur est plus riche, on peut compter moins un euro futur.
-  - *Exemple* : avec une impatience de 1,5 %, une aversion à l'inégalité de 2 et une croissance attendue de 2 % par an, la règle de Ramsey donne 1,5 + 2 × 2 = 5,5 % (réglage « à la Nordhaus », paramètres d'illustration du CM 10). Les 4 points au-delà de l'impatience viennent de la croissance attendue, pondérée par l'aversion à l'inégalité, elle-même un jugement de valeur. Les 7 % sont un rendement observé sur les marchés ; les 5,5 % sortent de la règle de Ramsey : deux façons d'arriver à un taux élevé.
+  - *Exemple* : avec une impatience de 1,5 %, une aversion à l'inégalité de 2 et une croissance attendue de 2 % par an, la règle de Ramsey donne 1,5 + 2 × 2 = 5,5 % (les paramètres de Nordhaus, modèle DICE-2007, CM 10). Les 4 points au-delà de l'impatience viennent de la croissance attendue, pondérée par l'aversion à l'inégalité, elle-même un jugement de valeur. Les 7 % sont un rendement observé sur les marchés ; les 5,5 % sortent de la règle de Ramsey : deux façons d'arriver à un taux élevé.
 :::
 
 ## L'introduction : quatre temps liés

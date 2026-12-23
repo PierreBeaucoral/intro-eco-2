@@ -520,6 +520,7 @@ fumeurs_annee <- function(serie, annee) fumeurs_cm2[[serie]][fumeurs_cm2$annee =
 
 #' Deux séries de points d'enquête ; segment 1953-1980 en tirets (aucune enquête) ;
 #' repère vertical en 2017 : début de la série de Santé publique France (tabagisme quotidien des 18-75 ans).
+#' Le point 2023 vient de l'enquête EROPP de l'OFDT, pas du Baromètre.
 graphe_fumeurs_sexe <- function(base_size = 16) {
   s <- fumeurs_cm2
   d <- rbind(data.frame(annee = s$annee, serie = "Hommes", pct = s$hommes_pct),
@@ -544,8 +545,8 @@ graphe_fumeurs_sexe <- function(base_size = 16) {
     scale_y_continuous(breaks = seq(0, 80, 20), labels = function(x) paste0(x, " %")) +
     coord_cartesian(xlim = c(1953, if (base_size > 16) 2060 else 2046), ylim = c(0, 80), clip = "off") +
     labs(x = NULL, y = "Fumeurs réguliers (% des adultes)",
-         caption = if (base_size > 16) "Source : sondages SEITA, Insee, Inpes puis Santé\npublique France, compilés par C. Hill (2026),\ntableau 2.1 (consulté le 22/10/2026)." else
-           "Source : sondages SEITA, Insee, Inpes puis Santé publique France,\ncompilés par C. Hill (2026), tableau 2.1 (consulté le 22/10/2026).") +
+         caption = if (base_size > 16) "Source : sondages SEITA, Insee, Inpes puis Santé\npublique France (2023 : OFDT), compilés par\nC. Hill (2026), tableau 2.1 (consulté le 22/10/2026)." else
+           "Source : sondages SEITA, Insee, Inpes puis Santé publique France (2023 : OFDT),\ncompilés par C. Hill (2026), tableau 2.1 (consulté le 22/10/2026).") +
     theme_cours(base_size = base_size, donnees = TRUE) +
     theme(legend.position = "none", plot.caption = element_text(margin = margin(t = 10)))
 }
@@ -701,7 +702,8 @@ stopifnot(
 )
 # Données : fumeurs réguliers par sexe (Hill, 2026, tableau 2.1).
 # 1953 : 72 % et 17 % (écart 55 points) ; 2024 : 20,4 % et 16,2 % (écart 4,2 points) ;
-# femmes : 26,4 % en 2000 et 26,6 % en 2010 (sommet) ; 2023 -> 2024 : 25,4 -> 20,4 et 20,9 -> 16,2.
+# femmes : 26,4 % en 2000 et 26,6 % en 2010 (sommet) ; plateau 2000-2016 (hommes 33,7 -> 33,0,
+# femmes 26,4 -> 26,0) ; 2021 -> 2024 (Baromètre) : 27,8 -> 20,4 et 23,0 -> 16,2.
 stopifnot(
   nrow(fumeurs_cm2) == 19, !anyNA(fumeurs_cm2),
   proche(fumeurs_annee("hommes_pct", 1953) - fumeurs_annee("femmes_pct", 1953), 55),
@@ -709,5 +711,26 @@ stopifnot(
   proche(fumeurs_annee("hommes_pct", 2024), 20.4), proche(fumeurs_annee("femmes_pct", 2024), 16.2),
   proche(max(fumeurs_cm2$femmes_pct), fumeurs_annee("femmes_pct", 2010)), proche(fumeurs_annee("femmes_pct", 2010), 26.6),
   proche(fumeurs_annee("femmes_pct", 2000), 26.4),
-  proche(fumeurs_annee("hommes_pct", 2023), 25.4), proche(fumeurs_annee("femmes_pct", 2023), 20.9)
+  proche(fumeurs_annee("hommes_pct", 2000), 33.7), proche(fumeurs_annee("hommes_pct", 2016), 33.0),
+  proche(fumeurs_annee("femmes_pct", 2016), 26.0),
+  proche(fumeurs_annee("hommes_pct", 2021), 27.8), proche(fumeurs_annee("femmes_pct", 2021), 23.0)
+)
+# Du modèle aux données : prix réel et quantités (Insee, IPCH), report vers le tabac à rouler.
+reel_cm2 <- function(a0, a1) {
+  conso_rapport("prix_indice_2020", a0, a1) / conso_rapport("ihpc_ensemble_2015", a0, a1)
+}
+var_q_cm2 <- function(a0, a1) 100 * (conso_rapport("volume_meur2020", a0, a1) - 1)
+ventes_kt <- function(serie) diff(rouler_cm2[[serie]][rouler_cm2$annee %in% c(2000, 2016)])
+stopifnot(
+  # 2000-2016 : prix réel +85 %, quantités -40 %
+  round(100 * (reel_cm2(2000, 2016) - 1)) == 85, round(var_q_cm2(2000, 2016)) == -40,
+  # 2019-2025 : prix réel +26 %, quantités -31 %, rapport -1,2
+  round(100 * (reel_cm2(2019, 2025) - 1)) == 26, round(var_q_cm2(2019, 2025)) == -31,
+  proche(round(var_q_cm2(2019, 2025) / (100 * (reel_cm2(2019, 2025) - 1)), 1), -1.2),
+  # 2000-2025 : -64 % / +188 % = -0,34 (formule des petites variations, trompeuse ici)
+  round(100 * (reel_cm2(2000, 2025) - 1)) == 188,
+  proche(round(var_q_cm2(2000, 2025) / (100 * (reel_cm2(2000, 2025) - 1)), 2), -0.34),
+  # tonnages 2000-2016 : -30,9 kt de cigarettes, +3,4 kt à rouler, soit 11 % de la baisse
+  proche(round(ventes_kt("cigarettes_kt"), 1), -30.9), proche(round(ventes_kt("tabac_rouler_kt"), 1), 3.4),
+  round(-100 * ventes_kt("tabac_rouler_kt") / ventes_kt("cigarettes_kt")) == 11
 )
