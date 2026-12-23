@@ -12,14 +12,14 @@
 # et leur date sont données dans la page, là où ils apparaissent.
 
 # ---------------------------------------------------------------------------
-# 1. Données (provenance : data/cm7/SOURCES.md, téléchargées le 21/10/2026)
+# 1. Données (provenance : data/cm7/SOURCES.md, mises à jour le 23/12/2026)
 # ---------------------------------------------------------------------------
 taux_bce_cm7 <- utils::read.csv(here::here("data/cm7/taux_bce_2019_2026.csv"))
 taux_bce_cm7$date <- as.Date(taux_bce_cm7$date)
 ipch_cm7 <- utils::read.csv(here::here("data/cm7/ipch_2021_2026.csv"))
 # Coût des nouveaux crédits à l'habitat des ménages, France, mensuel (BCE, MIR)
 credit_habitat_cm7 <- utils::read.csv(here::here("data/cm7/taux_credit_habitat_fr_2021_2026.csv"))
-date_arret_cm7 <- as.Date("2026-10-21")   # faits arrêtés au 21/10/2026
+date_arret_cm7 <- as.Date("2026-12-23")   # faits arrêtés au 23/12/2026
 
 #' Taux de dépôt (ou de refinancement, ou de prêt marginal) en vigueur à une date donnée.
 #' La série BCE ne donne que les dates de changement : on prend le dernier
@@ -56,9 +56,9 @@ taux_taylor <- function(infl, ecart = 0, cible = 2, neutre = 2) {
 # ---------------------------------------------------------------------------
 
 #' Taux de dépôt (escalier) et inflation de la zone euro (ligne), de janvier
-#' 2021 au 21/10/2026. Deux segments rouges matérialisent le taux réel ex post
+#' 2021 au 23/12/2026. Deux segments rouges matérialisent le taux réel ex post
 #' (écart entre les deux courbes) en octobre 2022 (son point le plus bas) et en
-#' septembre 2026.
+#' novembre 2026 (dernier mois d'inflation connu).
 #' @param etape construction pas à pas pour les diapos : 1 = les deux séries seules ;
 #'   2 (défaut, figure de la page) = avec les traits rouges du taux réel ex post.
 graphe_taux_inflation <- function(base_size = 16, etape = 2) {
@@ -71,14 +71,14 @@ graphe_taux_inflation <- function(base_size = 16, etape = 2) {
   couleurs <- stats::setNames(unname(couleurs_eco[c("demande", "offre")]), c(serie_taux, serie_infl))
   # écarts commentés dans le texte (taux réel ex post)
   ecarts <- data.frame(
-    date = as.Date(c("2022-10-15", "2026-09-15")),
-    bas  = c(taux_en_vigueur("2022-10-31"), taux_en_vigueur("2026-09-30")),
-    haut = c(inflation_mois("2022-10"), inflation_mois("2026-09"))
+    date = as.Date(c("2022-10-15", "2026-11-15")),
+    bas  = c(taux_en_vigueur("2022-10-31"), taux_en_vigueur("2026-11-30")),
+    haut = c(inflation_mois("2022-10"), inflation_mois("2026-11"))
   )
   reel <- sub("-", "−", format(arrondi1(taux_reel(ecarts$bas, ecarts$haut)), decimal.mark = ",",
                                drop0trailing = TRUE), fixed = TRUE)
-  ecarts$lab <- paste0("taux réel\n", c("oct. 2022", "sept. 2026"), " :\n≈ ", reel, " %")
-  ecarts$x_lab <- as.Date(c("2021-01-15", "2026-09-30")); ecarts$y_lab <- c(10.8, 10.2)
+  ecarts$lab <- paste0("taux réel\n", c("oct. 2022", "nov. 2026"), " :\n≈ ", reel, " %")
+  ecarts$x_lab <- as.Date(c("2021-01-15", "2026-11-30")); ecarts$y_lab <- c(10.8, 10.2)
   taille <- base_size / 3.4
   ggplot() +
     annotate("segment", x = debut, xend = date_arret_cm7, y = 2, yend = 2,
@@ -98,7 +98,7 @@ graphe_taux_inflation <- function(base_size = 16, etape = 2) {
     scale_y_continuous(breaks = seq(0, 10, 2), labels = function(x) paste0(x, " %")) +
     coord_cartesian(ylim = c(-1, 11)) +
     labs(x = NULL, y = NULL,
-         caption = "Sources : BCE (taux de dépôt) ; Eurostat (inflation).\nConsultés le 21/10/2026.") +
+         caption = "Sources : BCE (taux de dépôt) ; Eurostat (inflation).\nConsultés le 23/12/2026.") +
     theme_cours(base_size = base_size, donnees = TRUE) +
     theme(plot.caption = element_text(margin = margin(t = 10)),
           legend.direction = "vertical")
@@ -106,11 +106,11 @@ graphe_taux_inflation <- function(base_size = 16, etape = 2) {
 
 #' Escalier du taux de dépôt de janvier 2021 au jour d'arrêt (partagé par les
 #' graphiques de données) : valeur au 01/01/2021, chaque changement, puis
-#' prolongement jusqu'au 21/10/2026.
+#' prolongement jusqu'au 31/12/2026 (le palier en vigueur depuis le 23/12 reste visible).
 escalier_depot <- function(debut = as.Date("2021-01-01")) {
   chg <- taux_bce_cm7[taux_bce_cm7$date > debut, c("date", "depot")]
   rbind(data.frame(date = debut, depot = taux_en_vigueur(debut)), chg,
-        data.frame(date = date_arret_cm7, depot = utils::tail(chg$depot, 1)))
+        data.frame(date = as.Date("2026-12-31"), depot = utils::tail(chg$depot, 1)))
 }
 
 # ---------------------------------------------------------------------------
@@ -136,7 +136,7 @@ graphe_credit_habitat <- function(base_size = 16) {
     scale_y_continuous(breaks = 0:4, labels = function(x) paste0(x, " %")) +
     coord_cartesian(ylim = c(-0.8, 4.3)) +
     labs(x = NULL, y = NULL,
-         caption = "Sources : BCE (taux de dépôt ; statistiques des taux d'intérêt bancaires, MIR).\nConsultés le 21/10/2026.") +
+         caption = "Sources : BCE (taux de dépôt ; statistiques des taux d'intérêt bancaires, MIR).\nConsultés le 23/12/2026.") +
     theme_cours(base_size = base_size, donnees = TRUE) +
     theme(plot.caption = element_text(margin = margin(t = 10)),
           legend.direction = "vertical")
@@ -172,7 +172,7 @@ graphe_inflation_diffusion <- function(base_size = 16, etape = 2) {
     scale_y_continuous(breaks = seq(0, 10, 2), labels = function(x) paste0(x, " %")) +
     coord_cartesian(ylim = c(0, 11)) +
     labs(x = NULL, y = NULL,
-         caption = "Source : Eurostat, IPCH (prc_hicp_minr), zone euro.\nConsulté le 21/10/2026.") +
+         caption = "Source : Eurostat, IPCH (prc_hicp_minr), zone euro.\nConsulté le 23/12/2026.") +
     theme_cours(base_size = base_size, donnees = TRUE) +
     theme(plot.caption = element_text(margin = margin(t = 10)),
           legend.direction = "vertical")
@@ -180,7 +180,7 @@ graphe_inflation_diffusion <- function(base_size = 16, etape = 2) {
 
 # ---------------------------------------------------------------------------
 # 2 quater. Graphique de données : prix du pétrole et du gaz, 2021-2026
-#    Banque mondiale, Pink Sheet (mise à jour du 02/10/2026) : Brent ($/baril) et
+#    Banque mondiale, Pink Sheet (mise à jour du 02/12/2026) : Brent ($/baril) et
 #    gaz naturel Europe, TTF ($/MMBtu) ; convertis en euros avec le taux de change
 #    euro-dollar de la BCE (moyenne du mois). Moyennes mensuelles.
 #    Fichier et provenance : data/cm7/prix_petrole_gaz_2021_2026.csv et data/cm7/SOURCES.md.
@@ -192,7 +192,7 @@ petrole_gaz_cm7$date <- as.Date(paste0(petrole_gaz_cm7$mois, "-15"))   # point a
 virgule_cm7 <- function(x, chiffres = 1) formatC(x, format = "f", digits = chiffres, decimal.mark = ",")
 
 #' Deux panneaux côte à côte, chacun avec sa propre échelle : Brent en € par baril,
-#' gaz européen (TTF) en € par MWh, de janvier 2021 à septembre 2026. Pointillés
+#' gaz européen (TTF) en € par MWh, de janvier 2021 à novembre 2026. Pointillés
 #' au 24/02/2022 (invasion de l'Ukraine) et au 28/02/2026 (guerre au Moyen-Orient) ;
 #' points rouges au pic de 2022 et au dernier mois connu.
 graphe_petrole_gaz <- function(base_size = 16) {
@@ -208,6 +208,9 @@ graphe_petrole_gaz <- function(base_size = 16) {
     prix = c(max(p$brent_eur_baril), p$brent_eur_baril[dernier], max(p$gaz_eur_mwh), p$gaz_eur_mwh[dernier]),
     panneau = factor(unname(panneaux[c("brent", "brent", "gaz", "gaz")]), levels = unname(panneaux)))
   reperes$lab <- virgule_cm7(reperes$prix, 0)
+  # Brent : étiquettes à droite du point (au-dessus, elles touchaient le pointillé ou la courbe)
+  reperes$hj <- c(-0.3, -0.35, 0.5, 0.5)
+  reperes$vj <- c(0, 0.5, -0.8, -0.8)
   taille <- base_size / 3.4
   note_x <- if (base_size > 16) "Pointillés : 24/02/2022 et 28/02/2026" else
     "Pointillés : invasion de l'Ukraine (24/02/2022) et guerre au Moyen-Orient (28/02/2026)"
@@ -216,14 +219,15 @@ graphe_petrole_gaz <- function(base_size = 16) {
                colour = couleurs_eco[["neutre"]]) +
     geom_line(colour = couleurs_eco[["offre"]], linewidth = 1.1) +
     geom_point(data = reperes, colour = couleurs_eco[["alerte"]], size = base_size / 6.5) +
-    geom_text(data = reperes, aes(label = lab), vjust = -0.8, family = police_cours, size = taille * 0.85,
+    geom_text(data = reperes, aes(label = lab, hjust = hj, vjust = vj), family = police_cours, size = taille * 0.85,
               colour = couleurs_eco[["alerte"]]) +
     facet_wrap(~panneau, ncol = 2, scales = "free_y") +
-    scale_x_date(breaks = as.Date(paste0(c(2021, 2023, 2025), "-01-01")), date_labels = "%Y") +
+    scale_x_date(breaks = as.Date(paste0(c(2021, 2023, 2025), "-01-01")), date_labels = "%Y",
+                 expand = expansion(mult = c(0.05, 0.14))) +   # place pour « 86 »
     scale_y_continuous(limits = c(0, NA), expand = expansion(mult = c(0, 0.15))) +
     labs(x = note_x, y = if (base_size > 16) NULL else "Prix moyen du mois (en euros)",
          caption = paste0("Sources : Banque mondiale, Pink Sheet (Brent, gaz TTF) ;\n",
-                          "BCE (taux de change euro-dollar). Consultés le 22/10/2026.")) +
+                          "BCE (taux de change euro-dollar). Consultés le 23/12/2026.")) +
     theme_cours(base_size = base_size, donnees = TRUE) +
     theme(plot.caption = element_text(margin = margin(t = 10)),
           strip.text = element_text(family = police_cours, size = rel(0.85), hjust = 0),
@@ -244,7 +248,7 @@ salaires_cm7$date <- as.Date(paste0(substr(salaires_cm7$trimestre, 1, 4), "-",
                                     c(Q1 = "02", Q2 = "05", Q3 = "08", Q4 = "11")[substr(salaires_cm7$trimestre, 6, 7)], "-15"))
 
 #' Croissance sur un an des salaires négociés (azur) et inflation (ambre), par
-#' trimestre, de 2021-T1 à 2026-T2 ; étiquettes en bout de trait, cible de 2 % en pointillé.
+#' trimestre, de 2021-T1 à 2026-T3 ; étiquettes en bout de trait, cible de 2 % en pointillé.
 graphe_salaires_inflation <- function(base_size = 16) {
   s <- salaires_cm7
   noms <- c(inflation = "Prix (inflation)", salaires_negocies = "Salaires négociés")
@@ -252,8 +256,8 @@ graphe_salaires_inflation <- function(base_size = 16) {
              data.frame(date = s$date, val = s$salaires_negocies, serie = noms[["salaires_negocies"]]))
   couleurs <- stats::setNames(unname(couleurs_eco[c("offre", "demande")]), unname(noms))
   fin <- d[d$date == max(d$date), ]
-  # étiquettes écartées (3,0 et 2,4) ; en diapo, celle des salaires passe sous le pointillé de 2 %
-  fin$y_lab <- ifelse(fin$serie == noms[["inflation"]], 3.9, if (base_size > 16) 1.1 else 1.4)
+  # étiquettes écartées (3,3 et 2,6) ; en diapo, celle des salaires passe sous le pointillé de 2 %
+  fin$y_lab <- ifelse(fin$serie == noms[["inflation"]], 4.2, if (base_size > 16) 1.1 else 1.4)
   taille <- base_size / 3.4
   ggplot(d, aes(date, val, colour = serie)) +
     geom_hline(yintercept = 2, linetype = "22", colour = couleurs_eco[["neutre"]]) +
@@ -270,7 +274,7 @@ graphe_salaires_inflation <- function(base_size = 16) {
     coord_cartesian(ylim = c(0, 10.5), clip = "off") +
     labs(x = NULL, y = "Variation sur un an",
          caption = paste0("Sources : BCE, salaires négociés (INW) ; Eurostat, IPCH\n",
-                          "(moyenne des trois mois du trimestre). Zone euro.\nConsultés le 22/10/2026.")) +
+                          "(moyenne des trois mois du trimestre). Zone euro.\nConsultés le 23/12/2026.")) +
     theme_cours(base_size = base_size, donnees = TRUE) +
     theme(plot.caption = element_text(margin = margin(t = 10)), legend.position = "none")
 }
@@ -303,7 +307,7 @@ graphe_anticipations <- function(base_size = 16) {
   d$serie <- factor(noms[d$serie], levels = unname(noms))
   couleurs <- stats::setNames(unname(couleurs_eco[c("offre", "demande", "equilibre")]), unname(noms))
   fin <- do.call(rbind, lapply(split(d, d$serie), function(x) x[which.max(x$date), ]))
-  fin$y_lab <- c(3.85, 2.85, 1.45)   # écarte les étiquettes (3,0 ; 2,9 ; 2,0)
+  fin$y_lab <- c(4.1, 2.9, 1.45)   # écarte les étiquettes (3,5 ; 3,0 ; 2,0)
   taille <- base_size / 3.4
   ggplot(d, aes(date, valeur, colour = serie)) +
     geom_hline(yintercept = 2, linetype = "22", colour = couleurs_eco[["neutre"]]) +
@@ -321,20 +325,20 @@ graphe_anticipations <- function(base_size = 16) {
     labs(x = NULL, y = "Inflation attendue",
          caption = paste0("Sources : BCE, enquête sur les anticipations des consommateurs\n",
                           "(CES, médiane, 11 pays) et enquête auprès des prévisionnistes\n",
-                          "professionnels (SPF, moyenne). Consultées le 22/10/2026.")) +
+                          "professionnels (SPF, moyenne). Consultées le 23/12/2026.")) +
     theme_cours(base_size = base_size, donnees = TRUE) +
     theme(plot.caption = element_text(margin = margin(t = 10)), legend.position = "none")
 }
 
 # ---------------------------------------------------------------------------
-# 2 septies. Graphique de données : inflation des 21 pays, septembre 2026
-#    Eurostat, prc_hicp_minr (IPCH, variation sur un an), mis à jour le 16/10/2026 ;
-#    taux de dépôt de la BCE (2,50 % depuis le 16/09/2026, data/cm7/taux_bce_2019_2026.csv).
-#    Fichier et provenance : data/cm7/inflation_pays_2026-09.csv et data/cm7/SOURCES.md.
+# 2 septies. Graphique de données : inflation des 21 pays, novembre 2026
+#    Eurostat, prc_hicp_minr (IPCH, variation sur un an), mis à jour le 17/12/2026 ;
+#    taux de dépôt de la BCE (2,50 % en novembre 2026, data/cm7/taux_bce_2019_2026.csv).
+#    Fichier et provenance : data/cm7/inflation_pays_2026-11.csv et data/cm7/SOURCES.md.
 # ---------------------------------------------------------------------------
-inflation_pays_cm7 <- utils::read.csv(here::here("data/cm7/inflation_pays_2026-09.csv"))   # trié par inflation croissante
+inflation_pays_cm7 <- utils::read.csv(here::here("data/cm7/inflation_pays_2026-11.csv"))   # trié par inflation croissante
 
-#' Barres horizontales triées : inflation de septembre 2026 dans chaque pays
+#' Barres horizontales triées : inflation de novembre 2026 dans chaque pays
 #' (ambre) et dans la zone euro (encre) ; trait vertical bleu au taux de dépôt.
 #' À droite du trait, le taux réel ex post est négatif.
 graphe_inflation_pays <- function(base_size = 16) {
@@ -356,8 +360,8 @@ graphe_inflation_pays <- function(base_size = 16) {
     scale_y_discrete(expand = expansion(add = c(0.6, 1.8))) +
     scale_fill_identity() +
     scale_x_continuous(breaks = 0:6, labels = function(x) paste0(x, " %"), expand = expansion(mult = c(0, 0.08))) +
-    labs(x = if (base_size > 16) NULL else "Inflation sur un an, septembre 2026 (IPCH)", y = NULL,   # diapos : titre de la diapo
-         caption = "Sources : Eurostat, IPCH (prc_hicp_minr) ;\nBCE, taux directeurs. Consultés le 22/10/2026.") +
+    labs(x = if (base_size > 16) NULL else "Inflation sur un an, novembre 2026 (IPCH)", y = NULL,   # diapos : titre de la diapo
+         caption = "Sources : Eurostat, IPCH (prc_hicp_minr) ;\nBCE, taux directeurs. Consultés le 23/12/2026.") +
     theme_cours(base_size = base_size, donnees = TRUE) +
     theme(plot.caption = element_text(margin = margin(t = 10)),
           panel.grid.major.y = element_blank(),
@@ -437,9 +441,9 @@ graphe_taylor <- function(base_size = 16, etape = 3) {
   infl <- seq(0, 11, length.out = 50)
   d <- data.frame(infl = infl, taylor = taux_taylor(infl), nul = infl)
   exemple <- data.frame(infl = c(2, 4), i = taux_taylor(c(2, 4)))
-  bce <- data.frame(infl = c(inflation_mois("2022-10"), inflation_mois("2026-09")),
-                    i  = c(taux_en_vigueur("2022-10-31"), taux_en_vigueur("2026-09-30")),
-                    lab = c("BCE, oct. 2022", "BCE, sept. 2026"))
+  bce <- data.frame(infl = c(inflation_mois("2022-10"), inflation_mois("2026-11")),
+                    i  = c(taux_en_vigueur("2022-10-31"), taux_en_vigueur("2026-11-30")),
+                    lab = c("BCE, oct. 2022", "BCE, nov. 2026"))
   taille <- base_size / 3.4
   ggplot(d, aes(infl)) +
     geom_line(aes(y = nul), colour = couleurs_eco[["neutre"]], linewidth = 1, linetype = "22") +
@@ -452,7 +456,7 @@ graphe_taylor <- function(base_size = 16, etape = 3) {
       annotate("point", x = exemple$infl, y = exemple$i, size = 3, colour = couleurs_eco[["equilibre"]]))) +
     (if (etape >= 3) list(
       geom_point(data = bce, aes(infl, i), shape = 17, size = 3.2, colour = couleurs_eco[["alerte"]]),
-      geom_text(data = bce, aes(infl + c(-0.3, 0.35), i, label = lab), hjust = c(1, 0),   # oct. 2022 à gauche de son point : au-dessus, il touchait sept. 2026 en diapo
+      geom_text(data = bce, aes(infl + c(-0.3, 0.35), i, label = lab), hjust = c(1, 0),   # oct. 2022 à gauche de son point : au-dessus, il touchait le point de 2026 en diapo
                 family = police_cours, size = taille, colour = couleurs_eco[["alerte"]]))) +
     annotate("text", x = c(6.3, 10.8), y = c(12.5, 5.2), hjust = 1,   # i = π sous sa droite, sans la croiser
              label = c("règle de Taylor", "taux réel nul (i = π)"),
@@ -472,7 +476,7 @@ proche <- function(x, y, tol = 1e-6) abs(x - y) < tol
 
 # Taux de dépôt de la BCE (BCE, Data Portal)
 stopifnot(
-  nrow(taux_bce_cm7) == 21, !anyNA(taux_bce_cm7),
+  nrow(taux_bce_cm7) == 22, !anyNA(taux_bce_cm7),
   proche(taux_en_vigueur("2022-07-26"), -0.50),                 # −0,50 % depuis le 18/09/2019
   proche(taux_en_vigueur("2022-07-27"), 0),
   proche(taux_en_vigueur("2023-09-20"), 4), proche(taux_en_vigueur("2023-09-20", "refinancement"), 4.5),
@@ -480,7 +484,10 @@ stopifnot(
   proche(taux_en_vigueur("2026-06-17"), 2.25), proche(taux_en_vigueur("2026-09-16"), 2.5),
   proche(taux_en_vigueur("2026-09-16", "refinancement"), 2.65),
   proche(taux_en_vigueur("2026-09-16", "pret_marginal"), 2.9),
-  proche(taux_en_vigueur("2026-09-16") - taux_en_vigueur("2026-06-16"), 0.5),   # +0,50 point en 2026
+  proche(taux_en_vigueur("2026-12-22"), 2.5), proche(taux_en_vigueur("2026-12-23"), 2.75),
+  proche(taux_en_vigueur("2026-12-23", "refinancement"), 2.9),
+  proche(taux_en_vigueur("2026-12-23", "pret_marginal"), 3.15),
+  proche(taux_en_vigueur("2026-12-23") - taux_en_vigueur("2026-06-16"), 0.75),  # +0,75 point en 2026
   proche(taux_en_vigueur("2022-10-31"), 0.75), proche(taux_en_vigueur("2022-11-02"), 1.5)
 )
 # Deux hausses avant fin octobre 2022 (27/07 et 14/09)
@@ -491,7 +498,8 @@ stopifnot(nrow(hausses_2022_2023) == 10, all(diff(c(-0.5, hausses_2022_2023$depo
           proche((taux_en_vigueur("2023-09-20") - taux_en_vigueur("2022-07-26")) * 100, 450))
 # Inflation IPCH (Eurostat, prc_hicp_minr)
 stopifnot(
-  proche(inflation_mois("2026-09"), 3.8), proche(inflation_mois("2025-09"), 2.2),
+  proche(inflation_mois("2026-09"), 3.8), proche(inflation_mois("2025-11"), 2.1),
+  proche(inflation_mois("2026-10"), 4.0), proche(inflation_mois("2026-11"), 3.7),
   proche(inflation_mois("2026-08"), 3.2),
   proche(inflation_mois("2026-05"), 3.2), proche(inflation_mois("2022-06"), 8.6),
   proche(inflation_mois("2022-10"), 10.6), proche(inflation_mois("2022-11"), 10.1),
@@ -502,19 +510,23 @@ stopifnot(
   proche(inflation_mois("2022-10", "FR"), 7.1),
   proche(max(subset(ipch_cm7, zone == "FR" & serie == "ensemble")$inflation), 7.3),
   proche(inflation_mois("2023-02", "FR"), 7.3),
-  proche(inflation_mois("2026-09", "DE"), 3.3), proche(inflation_mois("2026-09", "FR"), 3.4),
-  proche(inflation_mois("2026-09", "ES"), 5.0), proche(inflation_mois("2026-09", "IT"), 4.2),
+  proche(inflation_mois("2026-11", "DE"), 2.7), proche(inflation_mois("2026-11", "FR"), 3.1),
+  proche(inflation_mois("2026-11", "ES"), 4.1), proche(inflation_mois("2026-11", "IT"), 5.6),
   proche(inflation_mois("2022-10", "EA", "energie"), 41.5),
   proche(inflation_mois("2022-10", "EA", "hors_energie"), 6.9),
-  proche(inflation_mois("2026-09", "EA", "energie"), 18.9),
+  proche(inflation_mois("2026-09", "EA", "energie"), 19.0),   # révisé (18,9 au 16/10)
   proche(inflation_mois("2026-09", "EA", "hors_energie"), 2.3),
+  proche(inflation_mois("2026-10", "EA", "energie"), 21.0),
+  proche(inflation_mois("2026-11", "EA", "energie"), 17.9),
+  proche(inflation_mois("2026-11", "EA", "hors_energie"), 2.2),
   proche(inflation_mois("2022-10", "EA", "alimentation"), 13.1),
-  proche(inflation_mois("2026-09", "EA", "alimentation"), 1.3),
+  proche(inflation_mois("2026-11", "EA", "alimentation"), 1.6),
   proche(inflation_mois("2022-10", "EA", "hors_energie_alimentation"), 5.0),
-  proche(inflation_mois("2026-09", "EA", "hors_energie_alimentation"), 2.5)
+  proche(inflation_mois("2026-11", "EA", "hors_energie_alimentation"), 2.4)
 )
 # Diffusion (@fig-inflation-diffusion) : pic de l'ensemble en octobre 2022, des
-# indices « hors » en mars 2023 ; en 2026, hors énergie et alimentation entre 2,2 et 2,6 %
+# indices « hors » en mars 2023 ; en 2026, hors énergie et alimentation entre 2,2 et 2,6 %,
+# hors énergie entre 2,1 et 2,4 %
 ea_serie <- function(s) subset(ipch_cm7, zone == "EA" & serie == s)
 stopifnot(
   ea_serie("ensemble")$mois[which.max(ea_serie("ensemble")$inflation)] == "2022-10",
@@ -523,20 +535,21 @@ stopifnot(
   ea_serie("hors_energie_alimentation")$mois[which.max(ea_serie("hors_energie_alimentation")$inflation)] == "2023-03",
   proche(max(ea_serie("hors_energie_alimentation")$inflation), 5.7),
   proche(range(subset(ea_serie("hors_energie_alimentation"), mois >= "2026-01")$inflation), c(2.2, 2.6)),
-  nrow(subset(ea_serie("hors_energie_alimentation"), mois >= "2026-01")) == 9
+  nrow(subset(ea_serie("hors_energie_alimentation"), mois >= "2026-01")) == 11,
+  proche(range(subset(ea_serie("hors_energie"), mois >= "2026-01")$inflation), c(2.1, 2.4))
 )
 # Crédits à l'habitat, France (@fig-credit-habitat) : 1,1 % en décembre 2021,
 # point haut 3,6 % en décembre 2023 (trois mois après la dernière hausse du 20/09/2023),
-# 3,0 % en décembre 2025 (taux de dépôt à 2 %), 3,2 % en août 2026 (dernier mois connu)
+# 3,0 % en décembre 2025 (taux de dépôt à 2 %), 3,2 % en octobre 2026 (dernier mois connu)
 credit_mois <- function(m) credit_habitat_cm7$taux[credit_habitat_cm7$mois == m]
 stopifnot(
-  nrow(credit_habitat_cm7) == 68, !anyNA(credit_habitat_cm7),
-  utils::tail(credit_habitat_cm7$mois, 1) == "2026-08",
+  nrow(credit_habitat_cm7) == 70, !anyNA(credit_habitat_cm7),
+  utils::tail(credit_habitat_cm7$mois, 1) == "2026-10",
   proche(round(credit_mois("2021-12"), 1), 1.1),
   credit_habitat_cm7$mois[which.max(credit_habitat_cm7$taux)] == "2023-12",
   proche(credit_mois("2023-12"), 3.6),
   proche(round(credit_mois("2025-12"), 1), 3.0), proche(taux_en_vigueur("2025-12-31"), 2),
-  proche(round(credit_mois("2026-08"), 1), 3.2)
+  proche(round(credit_mois("2026-10"), 1), 3.2)
 )
 # fig-alt : crédit sous le taux de dépôt (fin de mois) de février 2023 à fin 2024 seulement
 fin_mois_cred <- seq(as.Date("2021-02-01"), by = "month", length.out = nrow(credit_habitat_cm7)) - 1
@@ -550,13 +563,15 @@ stopifnot(
   proche(round((1.04 / 1.10 - 1) * 100, 1), -5.5),               # valeur exacte, proche de −6
   proche(taux_reel(taux_en_vigueur("2022-10-31"), inflation_mois("2022-10")), -9.85),
   proche(arrondi1(taux_reel(taux_en_vigueur("2022-10-31"), inflation_mois("2022-10"))), -9.9),   # « environ −9,9 % »
-  proche(arrondi1(taux_reel(taux_en_vigueur("2026-09-30"), inflation_mois("2026-09"))), -1.3),
+  proche(arrondi1(taux_reel(taux_en_vigueur("2026-11-30"), inflation_mois("2026-11"))), -1.2),
+  # taux en vigueur depuis le 23/12, dernière inflation connue (novembre) : « environ −1 % »
+  proche(taux_reel(taux_en_vigueur("2026-12-23"), inflation_mois("2026-11")), -0.95),
   proche(taux_reel(taux_en_vigueur("2023-10-15"), inflation_mois("2023-10")), 1.1),
-  proche(taux_reel(taux_en_vigueur("2026-09-30"), inflation_mois("2026-09")), -1.3),
-  proche(taux_reel(2.5, inflation_mois("2026-09", "ES")), -2.5),
-  proche(taux_reel(2.5, inflation_mois("2026-09", "DE")), -0.8),
-  proche(taux_reel(2.5, inflation_mois("2026-09", "FR")), -0.9),
-  proche(taux_reel(2.5, inflation_mois("2026-09", "IT")), -1.7),
+  proche(taux_reel(taux_en_vigueur("2026-11-30"), inflation_mois("2026-11")), -1.2),
+  proche(taux_reel(2.5, inflation_mois("2026-11", "ES")), -1.6),
+  proche(taux_reel(2.5, inflation_mois("2026-11", "DE")), -0.2),
+  proche(taux_reel(2.5, inflation_mois("2026-11", "FR")), -0.6),
+  proche(taux_reel(2.5, inflation_mois("2026-11", "IT")), -3.1),
   proche(1.7 - 3.1, -1.4)    # calcul seul : livret A (Service-public.fr) et IPC France (Insee), hors données
 )
 # Taux réel ex post mensuel (taux de dépôt en fin de mois − inflation du mois) :
@@ -573,7 +588,8 @@ stopifnot(
   proche(taux_taylor(4, ecart = -2), 6),
   proche(taux_taylor(7), 11.5), proche(round(taux_taylor(10.6), 1), 16.9),
   proche(taux_taylor(4) - taux_taylor(2), 3),
-  proche(round(taux_taylor(3.8), 1), 6.7), proche(taux_taylor(2.3), 4.45)
+  proche(taux_taylor(3.7), 6.55), proche(taux_taylor(2.2), 4.3),
+  proche(taux_taylor(2.2) - taux_en_vigueur("2026-12-23"), 1.55)   # « 1,55 point »
 )
 # Théorie quantitative en taux de croissance (approximation), nombres fictifs : 10 % de monnaie, 2 % de production
 stopifnot(proche(10 + 0 - 2, 8))
@@ -585,18 +601,19 @@ stopifnot(
   eq_cm7$E2[["p"]] < eq_cm7$E1[["p"]], eq_cm7$E2[["q"]] < eq_cm7$E1[["q"]]
 )
 # Prix du pétrole et du gaz (@fig-petrole-gaz), en euros : Brent 60,1 €/baril en
-# février 2026, 102,8 en avril, 101,4 en septembre ; pic de 2022 : 113,7 en juin.
-# Gaz TTF : pic de 236,0 €/MWh en août 2022, 75,3 en septembre 2026 (environ trois fois moins).
+# février 2026, 102,8 en avril, 111,6 en octobre, 86,1 en novembre ; pic de 2022 : 113,7 en juin.
+# Gaz TTF : pic de 236,0 €/MWh en août 2022, 87,5 en novembre 2026 (près de trois fois moins).
 pg_mois <- function(m, col) petrole_gaz_cm7[[col]][petrole_gaz_cm7$mois == m]
 stopifnot(
-  nrow(petrole_gaz_cm7) == 69, !anyNA(petrole_gaz_cm7), utils::tail(petrole_gaz_cm7$mois, 1) == "2026-09",
+  nrow(petrole_gaz_cm7) == 71, !anyNA(petrole_gaz_cm7), utils::tail(petrole_gaz_cm7$mois, 1) == "2026-11",
   petrole_gaz_cm7$mois[which.max(petrole_gaz_cm7$brent_eur_baril)] == "2022-06",
   proche(max(petrole_gaz_cm7$brent_eur_baril), 113.7),
   proche(pg_mois("2026-02", "brent_eur_baril"), 60.1), proche(pg_mois("2026-04", "brent_eur_baril"), 102.8),
-  proche(pg_mois("2026-09", "brent_eur_baril"), 101.4),
+  proche(pg_mois("2026-07", "brent_eur_baril"), 73.0), proche(pg_mois("2026-09", "brent_eur_baril"), 101.4),
+  proche(pg_mois("2026-10", "brent_eur_baril"), 111.6), proche(pg_mois("2026-11", "brent_eur_baril"), 86.1),
   petrole_gaz_cm7$mois[which.max(petrole_gaz_cm7$gaz_eur_mwh)] == "2022-08",
-  proche(max(petrole_gaz_cm7$gaz_eur_mwh), 236), proche(pg_mois("2026-09", "gaz_eur_mwh"), 75.3),
-  proche(round(236 / 75.3), 3),
+  proche(max(petrole_gaz_cm7$gaz_eur_mwh), 236), proche(pg_mois("2026-11", "gaz_eur_mwh"), 87.5),
+  proche(round(236 / 87.5, 1), 2.7),
   # conversion recalculée : $/baril ÷ dollars par euro ; $/MMBtu ÷ 0,293071 MWh ÷ dollars par euro
   # (tolérance 0,1 : les colonnes du fichier sont arrondies, celles en dollars comprises)
   all(abs(petrole_gaz_cm7$brent_eur_baril - petrole_gaz_cm7$brent_usd_baril / petrole_gaz_cm7$usd_par_eur) < 0.1),
@@ -608,31 +625,34 @@ infl_trim <- tapply(infl_ea$inflation,
                     paste0(substr(infl_ea$mois, 1, 4), "-Q", (as.integer(substr(infl_ea$mois, 6, 7)) + 2) %/% 3), mean)
 sal_trim <- function(t, col = "salaires_negocies") salaires_cm7[[col]][salaires_cm7$trimestre == t]
 stopifnot(
-  nrow(salaires_cm7) == 22, !anyNA(salaires_cm7), utils::tail(salaires_cm7$trimestre, 1) == "2026-Q2",
+  nrow(salaires_cm7) == 23, !anyNA(salaires_cm7), utils::tail(salaires_cm7$trimestre, 1) == "2026-Q3",
   all(abs(salaires_cm7$inflation - infl_trim[salaires_cm7$trimestre]) < 0.006),
-  proche(sal_trim("2022-Q4"), 3.16), proche(round(sal_trim("2022-Q4", "inflation")), 10),
+  proche(sal_trim("2022-Q4"), 3.15), proche(round(sal_trim("2022-Q4", "inflation")), 10),
   # salaires au-dessus des prix de 2023-T4 à 2026-T1, sauf en 2025-T3 ; au-dessous avant 2023-T4
-  # (depuis 2021-T3) et en 2026-T2
+  # (depuis 2021-T3) et en 2026-T2 et T3
   all(with(subset(salaires_cm7, trimestre >= "2023-Q4" & trimestre <= "2026-Q1" & trimestre != "2025-Q3"),
            salaires_negocies > inflation)),
   sal_trim("2025-Q3") < sal_trim("2025-Q3", "inflation"), sal_trim("2026-Q2") < sal_trim("2026-Q2", "inflation"),
-  # pas d'accélération en 2026 : 2,6 % puis 2,4 %, contre 2,9 % en 2025-T4
+  # pas d'accélération en 2026 : 2,6 %, 2,5 % puis 2,6 %, contre 2,9 % en 2025-T4
   proche(round(sal_trim("2025-Q4"), 1), 2.9), sal_trim("2026-Q1") < sal_trim("2025-Q4"),
-  sal_trim("2026-Q2") < sal_trim("2026-Q1"),
+  sal_trim("2026-Q2") < sal_trim("2026-Q1"), sal_trim("2026-Q3") < sal_trim("2025-Q4"),
+  sal_trim("2026-Q3") < sal_trim("2026-Q3", "inflation"),
   all(with(subset(salaires_cm7, trimestre >= "2021-Q3" & trimestre <= "2023-Q3"), salaires_negocies < inflation)),
-  proche(round(sal_trim("2026-Q1"), 1), 2.6), proche(round(sal_trim("2026-Q2"), 1), 2.4),
+  proche(round(sal_trim("2026-Q1"), 1), 2.6), proche(round(sal_trim("2026-Q2"), 1), 2.5),
+  proche(round(sal_trim("2026-Q3"), 1), 2.6), proche(sal_trim("2026-Q3", "inflation"), 3.3),
   proche(sal_trim("2026-Q2", "inflation"), 3.0), proche(round(sal_trim("2026-Q1", "inflation"), 1), 2.1)
 )
 # Anticipations (@fig-anticipations) : ménages à 12 mois 2,5 % (févr. 2026), 4,0 % (mars),
-# 3,0 % (août) ; à 3 ans 2,5 % puis 2,9 % ; prévisionnistes à cinq ans 2,04 % (2026-T3),
+# 3,0 % (août), 3,5 % (octobre) ; à 3 ans 2,5 % puis 3,0 % ; prévisionnistes à cinq ans 2,02 % (2026-T4),
 # entre 2,00 et 2,05 % depuis 2024-T1.
 stopifnot(
   length(unique(anticipations_cm7$serie)) == 3, !anyNA(anticipations_cm7),
   proche(anticipation_mois("menages_12_mois", "2026-02"), 2.5), proche(anticipation_mois("menages_12_mois", "2026-03"), 4.0),
   proche(anticipation_mois("menages_12_mois", "2026-08"), 3.0),
-  proche(anticipation_mois("menages_3_ans", "2026-02"), 2.5), proche(anticipation_mois("menages_3_ans", "2026-08"), 2.9),
-  proche(anticipation_mois("previsionnistes_long_terme", "2026-07"), 2.04),
-  max(anticipations_cm7$date[anticipations_cm7$serie == "menages_12_mois"]) == as.Date("2026-08-15"),
+  proche(anticipation_mois("menages_12_mois", "2026-10"), 3.5),
+  proche(anticipation_mois("menages_3_ans", "2026-02"), 2.5), proche(anticipation_mois("menages_3_ans", "2026-10"), 3.0),
+  proche(anticipation_mois("previsionnistes_long_terme", "2026-10"), 2.02),
+  max(anticipations_cm7$date[anticipations_cm7$serie == "menages_12_mois"]) == as.Date("2026-10-15"),
   all(range(subset(anticipations_cm7, serie == "previsionnistes_long_terme" & date >= as.Date("2024-01-01"))$valeur) >= 2.0),
   all(range(subset(anticipations_cm7, serie == "previsionnistes_long_terme" & date >= as.Date("2024-01-01"))$valeur) <= 2.05)
 )
@@ -641,7 +661,7 @@ stopifnot(
   # avant l'invasion (février 2022) et avant la guerre de 2026 (février)
   proche(inflation_mois("2022-02", "EA", "energie"), 32),
   proche(inflation_mois("2022-02", "EA", "hors_energie_alimentation"), 2.7),
-  proche(inflation_mois("2026-02"), 1.9), proche(inflation_mois("2026-09") - inflation_mois("2026-02"), 1.9),
+  proche(inflation_mois("2026-02"), 1.9), proche(inflation_mois("2026-11") - inflation_mois("2026-02"), 1.8),
   proche(taux_reel(taux_en_vigueur("2026-02-28"), inflation_mois("2026-02")), 0.1),
   # mois précédant chaque première hausse, hors énergie et alimentation
   proche(inflation_mois("2022-06", "EA", "hors_energie_alimentation"), 3.7),
@@ -657,15 +677,17 @@ stopifnot(
   proche(taux_en_vigueur("2026-06-16") - taux_en_vigueur("2022-07-26"), 2.5)
 )
 # Inflation des 21 pays (@fig-inflation-pays) : mêmes chiffres que ipch_cm7 pour la zone
-# euro et les quatre grands pays ; taux de dépôt en vigueur fin septembre 2026 ; taux réel
-# ex post négatif partout sauf à Malte (+0,1 %) ; extrême : Lituanie (6,1 %, −3,6 %).
+# euro et les quatre grands pays ; taux de dépôt en vigueur fin novembre 2026 ; taux réel
+# ex post positif en Slovaquie (+0,3 %) et à Malte (+0,1 %) seulement ; extrêmes : Bulgarie et Lituanie (6,0 %, −3,5 %).
 ip <- inflation_pays_cm7
 stopifnot(
   nrow(ip) == 22, sum(ip$geo != "EA") == 21, !anyNA(ip), !is.unsorted(ip$inflation),
-  all(proche(ip$taux_depot, taux_en_vigueur("2026-09-30"))),
+  all(proche(ip$taux_depot, taux_en_vigueur("2026-11-30"))),
   all(proche(ip$taux_reel, arrondi1(taux_reel(ip$taux_depot, ip$inflation)))),
-  all(vapply(c("EA", "DE", "FR", "ES", "IT"), function(z) proche(ip$inflation[ip$geo == z], inflation_mois("2026-09", z)), logical(1))),
-  sum(ip$geo != "EA" & ip$inflation > ip$taux_depot) == 20,
-  ip$pays[ip$taux_reel > 0] == "Malte", proche(ip$taux_reel[ip$geo == "MT"], 0.1), proche(ip$inflation[ip$geo == "MT"], 2.4),
-  ip$pays[which.max(ip$inflation)] == "Lituanie", proche(max(ip$inflation), 6.1), proche(min(ip$taux_reel), -3.6)
+  all(vapply(c("EA", "DE", "FR", "ES", "IT"), function(z) proche(ip$inflation[ip$geo == z], inflation_mois("2026-11", z)), logical(1))),
+  sum(ip$geo != "EA" & ip$inflation > ip$taux_depot) == 19,
+  identical(ip$pays[ip$taux_reel > 0], c("Slovaquie", "Malte")),
+  proche(ip$taux_reel[ip$geo == "SK"], 0.3), proche(ip$taux_reel[ip$geo == "MT"], 0.1),
+  setequal(ip$pays[ip$inflation == max(ip$inflation)], c("Bulgarie", "Lituanie")),
+  proche(max(ip$inflation), 6.0), proche(min(ip$taux_reel), -3.5)
 )

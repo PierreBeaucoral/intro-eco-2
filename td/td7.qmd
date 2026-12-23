@@ -15,7 +15,7 @@ Porte sur : CM 8
 ## Objectifs
 
 - **Calculer** l'effet d'une variation de la dépense publique sur le PIB avec le multiplicateur, et l'effet d'une coupe sur le ratio dette / PIB.
-- **Expliquer** pourquoi le ratio dette / PIB de la Grèce a monté de 2010 à 2013, et dire ce que montre la règle k × d (compatible avec cette hausse, sans le prouver) ; comprendre, avec l'effet boule de neige, pourquoi il peut ensuite baisser.
+- **Expliquer** pourquoi le ratio dette / PIB de la Grèce a monté de 2010 à 2013, et dire ce que la règle k × d permet d'en conclure, et ce qu'elle ne permet pas ; comprendre, avec l'effet boule de neige, pourquoi il peut ensuite baisser.
 - **Argumenter** sur le bilan de l'austérité en séparant ce que l'analyse établit ([positif]{.positif}) de ce qui relève d'un jugement ([normatif]{.normatif}).
 
 ## À préparer avant la séance
@@ -51,13 +51,13 @@ En 2013, le taux de chômage de la zone euro est de 12,2 %. En euros, la dette 
 ::: {.wp-document data-label="Document 2"}
 **Les prévisions de 2010 ont sous-estimé le multiplicateur**
 
-Au printemps 2010, le FMI publie, pour 26 pays européens, une prévision de croissance et une prévision d'austérité. Deux économistes du FMI, Olivier Blanchard et Daniel Leigh, comparent ensuite la croissance réalisée en 2010 et 2011 à la croissance prévue. Résultat : plus un pays prévoyait une austérité forte, plus sa croissance a été inférieure aux prévisions. Pour chaque point de PIB d'austérité prévue en plus, le PIB a été inférieur d'environ 1 % à la prévision. Si les prévisions supposaient un multiplicateur d'environ 0,5, le vrai multiplicateur était de l'ordre de 1,5 au début de la crise.
+Au printemps 2010, le FMI publie, pour 26 pays européens, une prévision de croissance et une prévision d'austérité. Deux économistes du FMI, Olivier Blanchard et Daniel Leigh, comparent ensuite la croissance réalisée en 2010 et 2011 à la croissance prévue. Résultat : plus un pays prévoyait une austérité forte, plus sa croissance a été inférieure aux prévisions. Chaque point de PIB d'austérité prévue en plus est associé à environ 1 point de croissance de moins que prévu sur les deux ans. Les auteurs en déduisent que le multiplicateur était probablement « nettement supérieur à 1 » au début de la crise. Si l'on retient un multiplicateur de 0,5 dans les prévisions, le calcul de l'enseignant donne environ 1,5 (0,5 + 1).
 
-Pourquoi si élevé ? Les auteurs rappellent trois raisons. Les banques centrales ne pouvaient guère compenser. Le système financier fonctionnait mal : ménages et entreprises dépensaient selon leur revenu du moment, sans pouvoir emprunter. Enfin, l'économie avait beaucoup de capacités de production inutilisées. Pour la Grèce s'ajoute un point : membre de la zone euro, elle ne pouvait pas dévaluer sa monnaie pour vendre moins cher à l'étranger, et la BCE ne fixe pas son taux pour ce seul pays (1 % en 2010, puis relevé deux fois en 2011, [BCE, taux directeurs](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html)).
+Pourquoi si élevé ? Les auteurs avancent trois raisons. Les taux directeurs de nombreuses banques centrales étaient déjà proches de zéro. Elles avaient peu de marge pour les baisser et soutenir l'activité. Le système financier fonctionnait mal : ménages et entreprises dépensaient selon leur revenu du moment, sans pouvoir emprunter. Enfin, l'économie avait beaucoup de capacités de production inutilisées. Pour la Grèce s'ajoute un point : membre de la zone euro, elle ne pouvait pas dévaluer sa monnaie pour vendre moins cher à l'étranger, et la BCE ne fixe pas son taux pour ce seul pays (1 % en 2010, puis relevé deux fois en 2011, [BCE, taux directeurs](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html)).
 
 Les auteurs ajoutent qu'il n'existe pas de multiplicateur unique, valable partout et toujours, et que leurs résultats « n'impliquent pas que la consolidation budgétaire soit indésirable » : ils mesurent le coût de l'austérité à court terme, pas son bien-fondé.
 
-[Source : texte rédigé par l'enseignant d'après O. Blanchard et D. Leigh, « Growth Forecast Errors and Fiscal Multipliers », *American Economic Review*, 103(3), 117-120, 2013, <https://www.aeaweb.org/articles?id=10.1257/aer.103.3.117> ; version longue : NBER *Working Paper* n° 18779, février 2013, <https://www.nber.org/papers/w18779> ; citation traduite par l'enseignant ; précision sur le taux de la BCE : enseignant.]{.wp-source}
+[Source : texte rédigé par l'enseignant d'après O. Blanchard et D. Leigh, « Growth Forecast Errors and Fiscal Multipliers », *American Economic Review*, 103(3), 117-120, 2013, <https://www.aeaweb.org/articles?id=10.1257/aer.103.3.117> ; version longue : NBER *Working Paper* n° 18779, février 2013, <https://www.nber.org/papers/w18779> ; citations traduites par l'enseignant ; somme 0,5 + 1 et précision sur le taux de la BCE : enseignant.]{.wp-source}
 :::
 
 ::: {.wp-document data-label="Document 3"}
@@ -104,14 +104,14 @@ La part de la population en risque de pauvreté ou d'exclusion sociale passe de 
 
 ### Comprendre les documents
 
-1. **(Document 1)** De combien, en pourcentage, le PIB réel a-t-il baissé entre 2008 et 2013 ? Entre 2008 et 2025 ? Le taux de chômage de 2013 représente environ combien de fois celui de 2009 ?
+1. **(Document 1)** De combien, en pourcentage, le PIB réel a-t-il baissé entre 2008 et 2013 ? Entre 2008 et 2025 ? Le taux de chômage des 15-74 ans en 2013 représente environ combien de fois celui de 2009 ?
 2. **(Document 1)** Entre 2010 et 2013, la dette publique en euros a-t-elle augmenté ou baissé ? Et le ratio dette / PIB ? Calculez les deux variations (environ, en % pour la dette en euros, en points pour le ratio).
 3. **(Document 2)** Décrivez en quelques lignes la méthode de Blanchard et Leigh et leur résultat. Que signifie un multiplicateur de 0,5 ? Un multiplicateur de 1,5 ?
 
 ### Mobiliser le cours
 
 4. **(Document 2)** Expliquez, avec le mécanisme des vagues de dépense, pourquoi une baisse de la dépense publique peut réduire le PIB de plus que son montant. Pourquoi le multiplicateur était-il élevé en 2010, en particulier en Grèce ?
-5. **(Documents 1 et 2)** Expliquez pourquoi le ratio dette / PIB a monté entre 2010 et 2013 alors que la dette en euros baissait. Appliquez ensuite la règle k × d au cas grec de 2010 (d ≈ 1,5), avec le multiplicateur supposé par les prévisions, puis avec celui que trouvent Blanchard et Leigh. Que concluez-vous ?
+5. **(Documents 1 et 2)** Expliquez pourquoi le ratio dette / PIB a monté entre 2010 et 2013 alors que la dette en euros baissait. Appliquez ensuite la règle k × d au cas grec de 2010 (d ≈ 1,5), avec le multiplicateur supposé par les prévisions, puis avec environ 1,5 (document 2). Que concluez-vous ?
 6. **(Documents 1 et 3)** La DG Trésor écrit que le PIB reste « légèrement inférieur » à son niveau d'avant la crise, sans préciser s'il s'agit du PIB en valeur ou du PIB en volume. Que dit le document 1 du PIB en volume ? Pourquoi faut-il savoir de quel PIB on parle avant de reprendre la formule ? Expliquez ensuite pourquoi une croissance de « 3,9 % en moyenne par an (hors récession de 2020 […]) » et une hausse totale de 11 % de 2018 à 2024 ne racontent pas la même histoire.
 
 ### Argumenter
@@ -129,7 +129,7 @@ L'État d'un pays fictif supprime 10 Md€ de commandes de travaux publics. Les
 
 1. Calculez la baisse du PIB lors des trois premières vagues, puis la baisse cumulée après ces trois vagues. Calculez le multiplicateur k = 1 / (1 − c) et la baisse totale du PIB.
 2. Même question (multiplicateur et baisse totale seulement) si c = 0,75. Si l'État avait au contraire **augmenté** sa dépense de 10 Md€, avec c = 0,6, que serait-il arrivé au PIB ?
-3. Les multiplicateurs estimés sont bien plus petits que ce multiplicateur simple : proches de 0,5 en temps normal. Pourquoi ?
+3. Les multiplicateurs estimés sont souvent proches de 0,5 en temps normal. À propension à consommer donnée, quels mécanismes peuvent expliquer qu'ils soient plus petits que le multiplicateur simple ?
 
 ### B. Couper la dépense quand la dette est lourde
 

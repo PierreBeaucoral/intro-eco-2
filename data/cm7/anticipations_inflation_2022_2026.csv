@@ -52,6 +52,8 @@
 "2026-06-15","menages_12_mois",3
 "2026-07-15","menages_12_mois",2.9
 "2026-08-15","menages_12_mois",3
+"2026-09-15","menages_12_mois",3.1
+"2026-10-15","menages_12_mois",3.5
 "2022-04-15","menages_3_ans",3
 "2022-05-15","menages_3_ans",2.8
 "2022-06-15","menages_3_ans",2.9
@@ -105,6 +107,8 @@
 "2026-06-15","menages_3_ans",2.8
 "2026-07-15","menages_3_ans",2.7
 "2026-08-15","menages_3_ans",2.9
+"2026-09-15","menages_3_ans",2.9
+"2026-10-15","menages_3_ans",3
 "2022-04-15","previsionnistes_long_terme",2.05
 "2022-07-15","previsionnistes_long_terme",2.15
 "2022-10-15","previsionnistes_long_terme",2.18
@@ -123,3 +127,4 @@
 "2026-01-15","previsionnistes_long_terme",2.02
 "2026-04-15","previsionnistes_long_terme",2.03
 "2026-07-15","previsionnistes_long_terme",2.04
+"2026-10-15","previsionnistes_long_terme",2.02

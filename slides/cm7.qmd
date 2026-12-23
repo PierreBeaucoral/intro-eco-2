@@ -20,18 +20,18 @@ source(here::here("R/cm7.R"))   # même fichier que la page de cours
 
 . . .
 
-- Conséquence sur les prix : inflation de la zone euro à **3,8 %** en septembre 2026, contre 2,2 % un an plus tôt ; l'énergie en apporte 1,7 point ([Eurostat, 16/10/2026](https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-16102026-ap)).
+- Conséquence sur les prix : inflation de la zone euro à **3,7 %** en novembre 2026, contre 2,1 % un an plus tôt ; l'énergie en apporte 1,6 point ([Eurostat, 17/12/2026](https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-17122026-ap)).
 
 . . .
 
-- Réaction de la BCE : taux de dépôt de 2,00 % à **2,25 %** (17/06/2026), puis **2,50 %** (16/09/2026) ([BCE](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html)).
+- Réaction de la BCE : taux de dépôt de 2,00 % à **2,75 %** en trois hausses (17/06, 16/09 et 23/12/2026) ([BCE](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html)).
 
 . . .
 
 **Question de la séance** : pourquoi la BCE relève-t-elle ses taux face à un choc d'énergie ?
 
 ::: {.notes}
-0 h 00 – 0 h 04. Faits et figures arrêtés au 21/10/2026. Depuis, la BCE a maintenu ses taux le 29/10, puis les a relevés de 0,25 point le 17/12 : taux de dépôt à 2,75 % depuis le 23/12, soit 0,75 point en 2026. Le dire à l'oral : le raisonnement reste valable. Dans les heures suivant le 28/02, le détroit est fermé de fait. Énergie : +18,9 % sur un an ; hors énergie : +2,3 % (Eurostat, communiqué du 16/10/2026). Décisions des 11/06 et 10/09, en vigueur quelques jours plus tard ; ce sont les premières hausses depuis 2023 ; le taux était à 2,00 % depuis le 11/06/2025. Question à l'amphi : qui a remarqué la hausse des prix de l'énergie ces derniers mois ? Transition : où se trouve ce détroit ?
+0 h 00 – 0 h 04. Faits et figures arrêtés au 23/12/2026 ; dernière inflation connue : novembre. Dans les heures suivant le 28/02, le détroit est fermé de fait. Énergie : +17,9 % sur un an ; hors énergie : +2,2 % (Eurostat, communiqué du 17/12/2026). Décisions des 11/06, 10/09 et 17/12, en vigueur quelques jours plus tard ; ce sont les premières hausses depuis 2023 ; le taux était à 2,00 % depuis le 11/06/2025. Question à l'amphi : qui a remarqué la hausse des prix de l'énergie ces derniers mois ? Transition : où se trouve ce détroit ?
 :::
 
 ## Le détroit d'Ormuz : un obstacle physique, et non monétaire
@@ -65,19 +65,19 @@ source(here::here("R/cm7.R"))   # même fichier que la page de cours
 ```{r}
 #| fig-width: 8
 #| fig-height: 5.4
-#| fig-alt: "Deux graphiques en lignes côte à côte, de 2021 à septembre 2026, avec des pointillés fin février 2022 et fin février 2026. À gauche, le baril de Brent en euros : pic à 114 € en juin 2022, puis 101 € en septembre 2026, après une remontée brutale en mars et avril 2026. À droite, le gaz européen en euros par mégawattheure : pic à 236 € en août 2022, puis 75 € en septembre 2026."
+#| fig-alt: "Deux graphiques en lignes côte à côte, de 2021 à novembre 2026, avec des pointillés fin février 2022 et fin février 2026. À gauche, le baril de Brent en euros : pic à 114 € en juin 2022, puis 112 € en octobre et 86 € en novembre 2026, après une remontée brutale en mars et avril 2026. À droite, le gaz européen en euros par mégawattheure : pic à 236 € en août 2022, puis 88 € en novembre 2026."
 graphe_petrole_gaz(base_size = 24)
 ```
 
-[Sources : [Banque mondiale, Pink Sheet](https://www.worldbank.org/en/research/commodity-markets) ; [BCE, taux de change](https://data.ecb.europa.eu/data/datasets/EXR/EXR.M.USD.EUR.SP00.A) (consultés le 22/10/2026).]{.wp-source}
+[Sources : [Banque mondiale, Pink Sheet](https://www.worldbank.org/en/research/commodity-markets) ; [BCE, taux de change](https://data.ecb.europa.eu/data/datasets/EXR/EXR.M.USD.EUR.SP00.A) (consultés le 23/12/2026).]{.wp-source}
 :::
 
 ::: {.column width="40%"}
-- Brent : 60 € (févr. 2026), **103 €** (avril), 101 € (sept.) ; pic de 2022 : 114 €.
+- Brent : 60 € (févr. 2026), 103 € (avril), **112 €** (oct.), 86 € (nov.) ; pic de 2022 : 114 €.
 
 ::: {.fragment}
 
-- Gaz : **75 €** le MWh (sept. 2026), environ trois fois moins qu'en août 2022 (236 €).
+- Gaz : **88 €** le MWh (nov. 2026), près de trois fois moins qu'en août 2022 (236 €).
 - C'est surtout le gaz qui distingue les deux chocs.
 :::
 :::
@@ -94,7 +94,7 @@ graphe_petrole_gaz(base_size = 24)
 ```{r}
 #| fig-width: 8
 #| fig-height: 5.4
-#| fig-alt: "Graphique en lignes de 2021 à fin 2026. Le taux de dépôt de la BCE, en bleu et en escalier, reste à moins 0,5 % jusqu'en juillet 2022, monte par marches jusqu'à 4 % en septembre 2023, redescend à 2 % en juin 2025, puis remonte à 2,5 % en septembre 2026. L'inflation de la zone euro, en ambre, culmine à 10,6 % en octobre 2022, oscille autour de 2 % en 2024 et 2025, puis remonte à 3,8 % en septembre 2026. Une ligne pointillée marque la cible de 2 %."
+#| fig-alt: "Graphique en lignes de 2021 à fin 2026. Le taux de dépôt de la BCE, en bleu et en escalier, reste à moins 0,5 % jusqu'en juillet 2022, monte par marches jusqu'à 4 % en septembre 2023, redescend à 2 % en juin 2025, puis remonte à 2,75 % en décembre 2026. L'inflation de la zone euro, en ambre, culmine à 10,6 % en octobre 2022, oscille autour de 2 % en 2024 et 2025, puis remonte à 4,0 % en octobre et vaut 3,7 % en novembre 2026. Une ligne pointillée marque la cible de 2 %."
 graphe_taux_inflation(base_size = 24, etape = 1)
 ```
 :::
@@ -118,7 +118,7 @@ graphe_taux_inflation(base_size = 24, etape = 1)
 ::: {.incremental}
 1. La BCE ne produit pas de pétrole : relever un taux d'intérêt ne rouvre pas un détroit.
 2. En 2026, elle agit dès 3,2 % d'inflation (mai 2026) ; en 2022, à 8,6 % (juin 2022) ([Eurostat](https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table)).
-3. De juin à septembre 2026, elle relève son taux de 0,50 point ; en 2022-2023, de 4,50 points.
+3. De juin à décembre 2026, elle relève son taux de 0,75 point ; en 2022-2023, de 4,50 points.
 :::
 
 . . .
@@ -377,7 +377,7 @@ graphe_taux_inflation(base_size = 24, etape = 1)
 ```{r}
 #| fig-width: 8
 #| fig-height: 5.4
-#| fig-alt: "Même graphique, avec deux traits verticaux rouges entre le taux de dépôt et l'inflation : en octobre 2022, de 0,75 % à 10,6 %, soit un taux réel d'environ moins 9,9 %, le plus bas de la période ; en septembre 2026, de 2,5 % à 3,8 %, soit environ moins 1,3 %."
+#| fig-alt: "Même graphique, avec deux traits verticaux rouges entre le taux de dépôt et l'inflation : en octobre 2022, de 0,75 % à 10,6 %, soit un taux réel d'environ moins 9,9 %, le plus bas de la période ; en novembre 2026, de 2,5 % à 3,7 %, soit environ moins 1,2 %."
 graphe_taux_inflation(base_size = 24)
 ```
 :::
@@ -386,13 +386,13 @@ graphe_taux_inflation(base_size = 24)
 ::: {.incremental}
 - **Oct. 2022** : 0,75 − 10,6 ≈ **−9,9 %**, le plus bas. Avec l'inflation attendue par les ménages (5,8 %, [BCE, CES](https://data.ecb.europa.eu/data/datasets/CES)) : ≈ **−5 %**.
 - **Oct. 2023** : 4,00 − 2,9 ≈ **+1,1 %**, quinze mois après la première hausse.
-- **Sept. 2026** : 2,50 − 3,8 ≈ **−1,3 %**.
+- **Nov. 2026** : 2,50 − 3,7 ≈ **−1,2 %**.
 :::
 :::
 ::::
 
 ::: {.notes}
-1 h 11 – 1 h 15. Octobre 2022 : l'inflation observée remplace ici l'inflation anticipée ; avec celle que les ménages attendent à un an (5,8 %, BCE, enquête CES), 0,75 − 5,8 ≈ −5 %. Malgré deux hausses, le taux réel reste très négatif. Il faut attendre octobre 2023 pour que le taux réel devienne positif. En septembre 2026, il est redevenu négatif. Question : la politique de 2026 est-elle restrictive au sens de Fisher ? Transition : attention au taux dont on parle.
+1 h 11 – 1 h 15. Octobre 2022 : l'inflation observée remplace ici l'inflation anticipée ; avec celle que les ménages attendent à un an (5,8 %, BCE, enquête CES), 0,75 − 5,8 ≈ −5 %. Malgré deux hausses, le taux réel reste très négatif. Il faut attendre octobre 2023 pour que le taux réel devienne positif. En novembre 2026, il est redevenu négatif (environ −1 % avec le taux de 2,75 % en vigueur depuis le 23/12 et cette même inflation). Question : la politique de 2026 est-elle restrictive au sens de Fisher ? Transition : attention au taux dont on parle.
 :::
 
 ## Point d'attention : quel taux directeur, et quelle inflation
@@ -434,7 +434,7 @@ Quand la BCE relève ses taux :
 ```{r}
 #| fig-width: 8
 #| fig-height: 5.4
-#| fig-alt: "Taux de dépôt de la BCE, en bleu et en escalier, et taux des nouveaux crédits à l'habitat en France, en ambre, de 2021 à fin 2026. Le taux des crédits, environ 1,1 % en 2021, monte jusqu'à 3,6 % en décembre 2023, redescend lentement vers 3 % en 2025, puis remonte à 3,2 % en août 2026."
+#| fig-alt: "Taux de dépôt de la BCE, en bleu et en escalier, et taux des nouveaux crédits à l'habitat en France, en ambre, de 2021 à fin 2026. Le taux des crédits, environ 1,1 % en 2021, monte jusqu'à 3,6 % en décembre 2023, redescend lentement vers 3 % en 2025, puis remonte à 3,2 % en octobre 2026."
 graphe_credit_habitat(base_size = 24)
 ```
 :::
@@ -443,13 +443,13 @@ graphe_credit_habitat(base_size = 24)
 ::: {.incremental}
 - Crédits à l'habitat, France : 1,1 % (déc. 2021), **3,6 %** (déc. 2023), trois mois après la dernière hausse.
 - Ils montent dès avant la première : 1,12 % (janv. 2022), 1,35 % (juin).
-- Ils redescendent moins : 3,0 % (déc. 2025), avec un taux de dépôt à 2 % ; 3,2 % (août 2026).
+- Ils redescendent moins : 3,0 % (déc. 2025), avec un taux de dépôt à 2 % ; 3,2 % (oct. 2026).
 :::
 :::
 ::::
 
 ::: {.notes}
-1 h 22 – 1 h 26. Le taux des crédits est une moyenne mensuelle des crédits accordés dans le mois, connue jusqu'en août 2026. Les banques anticipent la première hausse ; la répercussion est partielle, et la baisse de 2024-2025 encore moins répercutée. Question : pourquoi les banques ne répercutent-elles pas tout, tout de suite ? Transition : cette chaîne agit sur la demande ; on le montre sur un graphique.
+1 h 22 – 1 h 26. Le taux des crédits est une moyenne mensuelle des crédits accordés dans le mois, connue jusqu'en octobre 2026. Les banques anticipent la première hausse ; la répercussion est partielle, et la baisse de 2024-2025 encore moins répercutée. Question : pourquoi les banques ne répercutent-elles pas tout, tout de suite ? Transition : cette chaîne agit sur la demande ; on le montre sur un graphique.
 :::
 
 ## Offre et demande agrégées (1/4) : l'équilibre initial E
@@ -560,7 +560,7 @@ On parle d'**effets de second tour** quand une hausse de prix initiale (ici l'é
 - Le choc devient alors une inflation durable : c'est ce que la hausse des taux cherche à empêcher.
 
 ::: {.notes}
-1 h 39 – 1 h 41. Lien avec la théorie quantitative : le départ vient de l'énergie, la durée vient de la diffusion. Question : quel indicateur montre une diffusion ? (L'inflation hors énergie.) Transition : la BCE juge, le 10/09/2026, que les salaires ne réagissent pas encore ; vérifions sur les données.
+1 h 39 – 1 h 41. Lien avec la théorie quantitative : le départ vient de l'énergie, la durée vient de la diffusion. Question : quel indicateur montre une diffusion ? (L'inflation hors énergie.) Transition : la BCE juge, le 17/12/2026, que l'effet sur les salaires reste limité ; vérifions sur les données.
 :::
 
 ## Salaires négociés : rattrapage de 2023 à 2025, pas d'accélération en 2026
@@ -570,26 +570,26 @@ On parle d'**effets de second tour** quand une hausse de prix initiale (ici l'é
 ```{r}
 #| fig-width: 8
 #| fig-height: 5.4
-#| fig-alt: "Graphique en lignes par trimestre, de 2021 au deuxième trimestre 2026, avec la cible de 2 % en pointillé. L'inflation, en ambre, culmine près de 10 % fin 2022 puis revient vers 2 % en 2024 et 2025 et remonte à 3,0 % en 2026. Les salaires négociés, en bleu, restent sous l'inflation en 2021 et 2022, la dépassent de la fin de 2023 à 2025, sauf au troisième trimestre 2025, puis valent 2,6 % en 2026 au premier trimestre, au-dessus de l'inflation (2,1 %), et 2,4 % au deuxième, au-dessous (3,0 %)."
+#| fig-alt: "Graphique en lignes par trimestre, de 2021 au troisième trimestre 2026, avec la cible de 2 % en pointillé. L'inflation, en ambre, culmine près de 10 % fin 2022 puis revient vers 2 % en 2024 et 2025 et remonte à 3,3 % en 2026. Les salaires négociés, en bleu, restent sous l'inflation en 2021 et 2022, la dépassent de la fin de 2023 à 2025, sauf au troisième trimestre 2025, puis valent 2,6 % en 2026 au premier trimestre, au-dessus de l'inflation (2,1 %), puis 2,5 % et 2,6 % aux deux suivants, au-dessous (3,0 % et 3,3 %)."
 graphe_salaires_inflation(base_size = 24)
 ```
 
-[Sources : [BCE, salaires négociés](https://data.ecb.europa.eu/data/datasets/INW/INW.Q.U2.N.INWR.000000.4F0.GY.IX) ; [Eurostat, IPCH](https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table) (consultés le 22/10/2026).]{.wp-source}
+[Sources : [BCE, salaires négociés](https://data.ecb.europa.eu/data/datasets/INW/INW.Q.U2.N.INWR.000000.4F0.GY.IX) ; [Eurostat, IPCH](https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table) (consultés le 23/12/2026).]{.wp-source}
 :::
 
 ::: {.column width="40%"}
-- Salaires : **3,2 %** fin 2022, puis **4,7 %** (3^e^ trimestre 2023).
+- Salaires : **3,15 %** fin 2022, puis **4,7 %** (3^e^ trimestre 2023).
 - Fin 2023 à 2025 (sauf 3^e^ trimestre 2025), au-dessus des prix : le rattrapage.
 
 ::: {.fragment}
 
-- 2026 : **2,6 %** puis **2,4 %**, contre 2,9 % fin 2025 : pas d'accélération ([BCE](https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is260910~6a45359cfc.en.html) : « à ce stade », pas de réaction notable).
+- 2026 : **2,6 %**, **2,5 %** puis **2,6 %**, contre 2,9 % fin 2025 : pas d'accélération jusqu'en septembre ([BCE, 17/12/2026](https://www.banque-france.fr/system/files/2026-12/ecb-press-release_2026-12-17_monetary-policy-statement.pdf) : effet limité jusqu'ici).
 :::
 :::
 ::::
 
 ::: {.notes}
-1 h 41 – 1 h 45. Déclaration de politique monétaire de la BCE du 10/09/2026 (notre traduction) : « plus les prix de l'énergie restent élevés, plus ils risquent de faire monter l'inflation au-delà » de l'énergie ; « à ce stade », les salaires ne réagissent pas de façon notable au choc (étape 4 de la transmission). Salaires négociés : hausses prévues par les accords collectifs ; zone euro, variation sur un an, par trimestre. La série est heurtée en 2024-2025 (primes ponctuelles, notamment en Allemagne). Un effet de second tour se voit à une accélération des salaires après le choc (comme en 2023) ; or ils ralentissent en 2026 (2,6 % puis 2,4 %, contre 2,9 % fin 2025). Deux trimestres seulement ont suivi le choc : les salaires n'ont pas encore réagi. Question : pourquoi les salaires suivent-ils les prix avec retard ? Transition : et les anticipations d'inflation ?
+1 h 41 – 1 h 45. BCE, déclaration du 17/12/2026 : l'effet du choc sur l'inflation sous-jacente et les salaires est resté limité jusqu'ici, mais tous ses effets ne se sont pas encore produits (étape 4 de la transmission) ; beaucoup d'accords se renégocient au tournant de l'année. Salaires négociés : hausses prévues par les accords collectifs ; zone euro, variation sur un an, par trimestre. La série est heurtée en 2024-2025 (primes ponctuelles, notamment en Allemagne). Un effet de second tour se voit à une accélération des salaires après le choc (comme en 2023) ; or ils n'accélèrent pas en 2026 (2,6 %, 2,5 % puis 2,6 %, contre 2,9 % fin 2025). Les données s'arrêtent au troisième trimestre. Question : pourquoi les salaires suivent-ils les prix avec retard ? Transition : et les anticipations d'inflation ?
 :::
 
 ## Anticipations d'inflation : hausse à un an, ancrage à cinq ans
@@ -599,26 +599,26 @@ graphe_salaires_inflation(base_size = 24)
 ```{r}
 #| fig-width: 8
 #| fig-height: 5.4
-#| fig-alt: "Graphique en lignes d'avril 2022 à août 2026, avec des pointillés à 2 % et au 28 février 2026. L'inflation attendue par les ménages dans 12 mois, en ambre, bondit de 2,5 % à 4,0 % en mars 2026 puis redescend à 3,0 % en août ; dans 3 ans, en bleu, elle vaut 2,9 % en août 2026. Celle des prévisionnistes dans cinq ans, en noir, reste à 2,0 %."
+#| fig-alt: "Graphique en lignes d'avril 2022 à octobre 2026, avec des pointillés à 2 % et au 28 février 2026. L'inflation attendue par les ménages dans 12 mois, en ambre, bondit de 2,5 % à 4,0 % en mars 2026, redescend à 2,9 % en juillet puis remonte à 3,5 % en octobre ; dans 3 ans, en bleu, elle vaut 3,0 % en octobre 2026. Celle des prévisionnistes dans cinq ans, en noir, reste à 2,0 %."
 graphe_anticipations(base_size = 24)
 ```
 
-[Source : BCE, enquêtes [CES](https://data.ecb.europa.eu/data/datasets/CES) et [SPF](https://data.ecb.europa.eu/data/datasets/SPF) (consultées le 22/10/2026).]{.wp-source}
+[Source : BCE, enquêtes [CES](https://data.ecb.europa.eu/data/datasets/CES) et [SPF](https://data.ecb.europa.eu/data/datasets/SPF) (consultées le 23/12/2026).]{.wp-source}
 :::
 
 ::: {.column width="40%"}
-- Ménages, à un an : 2,5 % (févr. 2026), **4,0 %** (mars), 3,0 % (août).
+- Ménages, à un an : 2,5 % (févr. 2026), **4,0 %** (mars), 3,5 % (oct.).
 - Prévisionnistes, à cinq ans : toujours **2,0 %**.
 
 ::: {.fragment}
 
-- Ménages, à trois ans : 2,9 % en août 2026, contre 2,5 % en février. La BCE voit pourtant la plupart des mesures à long terme « autour de 2 % ».
+- Ménages, à trois ans : 3,0 % en octobre 2026, contre 2,5 % en février. La BCE situe pourtant la plupart des mesures à long terme autour de 2 %.
 :::
 :::
 ::::
 
 ::: {.notes}
-1 h 45 – 1 h 49. BCE, 10/09/2026 : la plupart des mesures des anticipations d'inflation à long terme se situent « autour de 2 % », même si les anticipations à court terme restent élevées. Ménages : médiane des réponses à l'enquête de la BCE auprès des consommateurs de 11 pays (série commencée en avril 2022). Prévisionnistes professionnels : moyenne, 2,04 % au troisième trimestre 2026. L'ancrage « autour de 2 % » vaut pour la plupart des mesures, pas pour toutes : les ménages attendent plus de 2 % à trois ans. Lien avec l'étape 5 de la transmission. Question : si les anticipations à long terme restent à 2 %, faut-il monter fort ? Pourquoi la BCE regarde-t-elle surtout l'horizon de cinq ans ? Transition : la règle de Taylor donne un ordre de grandeur.
+1 h 45 – 1 h 49. BCE, 17/12/2026 : la plupart des mesures des anticipations d'inflation à long terme restent autour de 2 %. Ménages : médiane des réponses à l'enquête de la BCE auprès des consommateurs de 11 pays (série commencée en avril 2022). Prévisionnistes professionnels : moyenne, 2,02 % au quatrième trimestre 2026. L'ancrage « autour de 2 % » vaut pour la plupart des mesures, pas pour toutes : les ménages attendent plus de 2 % à trois ans. Lien avec l'étape 5 de la transmission. Question : si les anticipations à long terme restent à 2 %, faut-il monter fort ? Pourquoi la BCE regarde-t-elle surtout l'horizon de cinq ans ? Transition : la règle de Taylor donne un ordre de grandeur.
 :::
 
 ## Règle de Taylor : la formule et ses quatre termes
@@ -702,7 +702,7 @@ graphe_taylor(base_size = 24, etape = 2)
 ```{r}
 #| fig-width: 6.4
 #| fig-height: 4.6
-#| fig-alt: "Figure complète : règle de Taylor, droite du taux réel nul et deux points de l'exemple ; deux triangles rouges sous la droite pointillée, BCE en septembre 2026 à 3,8 % d'inflation et 2,5 % de taux, et BCE en octobre 2022 à 10,6 % d'inflation et 0,75 % de taux."
+#| fig-alt: "Figure complète : règle de Taylor, droite du taux réel nul et deux points de l'exemple ; deux triangles rouges sous la droite pointillée, BCE en novembre 2026 à 3,7 % d'inflation et 2,5 % de taux, et BCE en octobre 2022 à 10,6 % d'inflation et 0,75 % de taux."
 graphe_taylor(base_size = 24)
 ```
 :::
@@ -710,21 +710,21 @@ graphe_taylor(base_size = 24)
 ::: {.column width="40%"}
 ::: {.incremental}
 - **Oct. 2022** : inflation 10,6 %, dépôt 0,75 % ; la règle donne ≈ **17 %** (hors énergie : 11,5 %).
-- **Sept. 2026** : inflation 3,8 %, dépôt 2,50 % ; la règle donne ≈ **6,7 %** (hors énergie : 4,5 %).
+- **Nov. 2026** : inflation 3,7 %, dépôt 2,50 % ; la règle donne **6,55 %** (hors énergie : 4,3 %).
 - Deux points **au-dessous** de la droite pointillée : taux réel négatif.
 :::
 :::
 ::::
 
 ::: {.notes}
-2 h 00 – 2 h 05. Sources des points : BCE ; Eurostat (consultés le 21/10/2026). Règle : 1 + 1,5 × π. Inflation hors énergie d'octobre 2022 : 6,9 % (Eurostat), arrondie à 7 %. Le choix de l'inflation change beaucoup le résultat : la règle est un repère, pas une prescription. Question : lequel des deux points est le plus éloigné de la règle ? La BCE a-t-elle eu tort de rester si bas ? Transition : la règle repose sur des hypothèses fortes.
+2 h 00 – 2 h 05. Sources des points : BCE ; Eurostat (consultés le 23/12/2026). Règle : 1 + 1,5 × π. Inflation hors énergie d'octobre 2022 : 6,9 % (Eurostat), arrondie à 7 %. Le choix de l'inflation change beaucoup le résultat : la règle est un repère, pas une prescription. Question : lequel des deux points est le plus éloigné de la règle ? La BCE a-t-elle eu tort de rester si bas ? (Dépôt à 2,75 % depuis le 23/12.) Transition : la règle repose sur des hypothèses fortes.
 :::
 
 ## Les limites de la règle : trois hypothèses fortes
 
 ::: {.incremental}
 1. Un taux réel « normal » de 2 %, calculé par Taylor pour les États-Unis.
-2. Un écart de production nul, alors qu'une croissance faible (0,9 % prévus en 2026 par la [BCE, 10/09/2026](https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is260910~6a45359cfc.en.html)) peut creuser un écart négatif.
+2. Un écart de production nul, alors qu'une croissance faible (1,1 % prévus en 2026 par la [BCE, 17/12/2026](https://www.banque-france.fr/system/files/2026-12/ecb-press-release_2026-12-17_monetary-policy-statement.pdf)) peut creuser un écart négatif.
 3. Le choix de l'inflation : totale ou hors énergie.
 :::
 
@@ -738,20 +738,20 @@ graphe_taylor(base_size = 24)
 
 ## 2022-2023 et 2026 : deux chocs d'énergie, deux réponses
 
-| | 2022-2023 | 2026, au 21/10 |
+| | 2022-2023 | 2026, au 23/12 |
 |---|---|---|
 | Première décision de hausse | 21/07/2022 | 11/06/2026 |
 | Inflation du mois précédent | 8,6 % (juin) | 3,2 % (mai) |
-| Énergie, sur un an | 41,5 % (oct.) | 18,9 % (sept.) |
-| Hors énergie | 6,9 % (oct.) | 2,3 % (sept.) |
-| Hors énergie et alimentation | 5,0 % (oct.) | 2,5 % (sept.) |
+| Énergie, sur un an | 41,5 % (oct.) | 17,9 % (nov.) |
+| Hors énergie | 6,9 % (oct.) | 2,2 % (nov.) |
+| Hors énergie et alimentation | 5,0 % (oct.) | 2,4 % (nov.) |
 | Idem, avant la 1^re^ hausse | 3,7 % (juin 2022) | 2,6 % (mai 2026) |
-| Taux de dépôt | −0,50 % → 4,00 %, 10 hausses | 2,00 % → 2,50 %, 2 hausses |
+| Taux de dépôt | −0,50 % → 4,00 %, 10 hausses | 2,00 % → 2,75 %, 3 hausses |
 
-[Sources : [BCE (décisions et taux)](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html) ; [Eurostat, prc_hicp_minr](https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table) (consulté le 21/10/2026).]{.wp-source}
+[Sources : [BCE (décisions et taux)](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html) ; [Eurostat, prc_hicp_minr](https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table) (consulté le 23/12/2026).]{.wp-source}
 
 ::: {.notes}
-2 h 08 – 2 h 10. Lire le tableau ligne par ligne. En octobre 2022, les prix hors énergie montent de 6,9 %, dont une part vient de l'alimentation (13,1 %), autre choc d'offre. Même hors énergie et alimentation, ils montent de 5,0 %. Causes : l'énergie (+32 % dès février 2022, avec 2,7 % hors énergie et alimentation), les pénuries et la demande libérée par la réouverture après la crise sanitaire (C. Lagarde, BCE, 28/11/2022) ; les coûts sont répercutés dès 2022, les salaires rattrapent surtout en 2023-2024. En septembre 2026, 2,5 % hors énergie et alimentation, à peine au-dessus de la cible. Transition : le graphique de la diffusion.
+2 h 08 – 2 h 10. Lire le tableau ligne par ligne. En octobre 2022, les prix hors énergie montent de 6,9 %, dont une part vient de l'alimentation (13,1 %), autre choc d'offre. Même hors énergie et alimentation, ils montent de 5,0 %. Causes : l'énergie (+32 % dès février 2022, avec 2,7 % hors énergie et alimentation), les pénuries et la demande libérée par la réouverture après la crise sanitaire (C. Lagarde, BCE, 28/11/2022) ; les coûts sont répercutés dès 2022, les salaires rattrapent surtout en 2023-2024. En novembre 2026, 2,4 % hors énergie et alimentation, à peine au-dessus de la cible. Transition : le graphique de la diffusion.
 :::
 
 ## Diffusion de l'inflation (1/2) : l'inflation d'ensemble, 2021-2026
@@ -761,14 +761,14 @@ graphe_taylor(base_size = 24)
 ```{r}
 #| fig-width: 8
 #| fig-height: 5.4
-#| fig-alt: "Inflation d'ensemble de la zone euro, en ambre, de 2021 à septembre 2026, avec une ligne pointillée à la cible de 2 %. Elle culmine à 10,6 % en octobre 2022, revient autour de 2 % en 2024 et 2025, puis remonte à 3,8 % en septembre 2026."
+#| fig-alt: "Inflation d'ensemble de la zone euro, en ambre, de 2021 à novembre 2026, avec une ligne pointillée à la cible de 2 %. Elle culmine à 10,6 % en octobre 2022, revient autour de 2 % en 2024 et 2025, puis remonte à 4,0 % en octobre 2026, avant 3,7 % en novembre."
 graphe_inflation_diffusion(base_size = 24, etape = 1)
 ```
 :::
 
 ::: {.column width="40%"}
 - L'inflation d'ensemble culmine à **10,6 %** en octobre 2022.
-- Elle remonte à **3,8 %** en septembre 2026.
+- Elle remonte à **4,0 %** en octobre 2026, puis 3,7 % en novembre.
 
 ::: {.fragment}
 
@@ -805,11 +805,11 @@ graphe_inflation_diffusion(base_size = 24)
 2 h 12 – 2 h 15. Lecture : si les courbes « hors énergie » montent, le choc s'est diffusé ; c'est le cas en 2022-2023, pas en 2026 (Eurostat). Question : qu'en conclure pour la BCE de 2026 ? Transition : elle agit plus tôt, et moins fort.
 :::
 
-## En 2026, la BCE agit plus tôt et reste prudente
+## En 2026, la BCE agit plus tôt et juge le choc plus durable
 
 ::: {.incremental}
 - **Plus tôt** : sa réaction de 2022 avait été « jugée tardive » ([AFP, *La Libre*, 11/06/2026](https://www.lalibre.be/economie/2026/06/11/la-bce-releve-ses-taux-de-025-point-face-a-linflation-liee-a-la-guerre-en-iran-QEZSADHVDNBKFHIHL4PXHGVTGM/)). Agir tôt et peu vise les anticipations (étape 5) : montrer que la cible de 2 % tient avant que les salaires ne s'ajustent.
-- **Prudente** : le 10/09/2026, elle prévoit une inflation de 3,0 % (2026), 2,5 % (2027), 2,1 % (2028), et décide « réunion par réunion », sans s'engager sur une trajectoire de taux.
+- **Plus durable** (17/12) : elle prévoit 3,1 % d'inflation en 2026 et 2027, 2,3 % en 2028, 2,0 % en 2029, sans s'engager sur les taux ([BCE](https://www.banque-france.fr/system/files/2026-12/ecb-press-release_2026-12-17_monetary-policy-statement.pdf)).
 :::
 
 . . .
@@ -817,21 +817,21 @@ graphe_inflation_diffusion(base_size = 24)
 - Elle arbitre entre deux risques : plus d'inflation si elle attend, moins d'activité si elle monte fort.
 
 ::: {.notes}
-2 h 15 – 2 h 18. Croissance prévue : 0,9 %, 1,4 % et 1,5 % (BCE, 10/09/2026, notre traduction). Les deux risques sont ceux du graphique offre-demande agrégées : E′ ou E″. Question : quel risque jugez-vous le plus grave ? Transition : la règle de Taylor conseillait pourtant bien plus.
+2 h 15 – 2 h 18. Motif de la hausse du 17/12 : limiter la transmission de l'énergie aux autres prix, par un crédit plus cher et des anticipations ancrées ; le choc dure plus que prévu. Croissance prévue : 1,1 % en 2026, 1,4 % par an de 2027 à 2029 (BCE, 17/12/2026). Les deux risques sont ceux du graphique offre-demande agrégées : E′ ou E″. Question : quel risque jugez-vous le plus grave ? Transition : la règle de Taylor conseillait pourtant bien plus.
 :::
 
-## Septembre 2026 : une hausse bien inférieure à la règle
+## Fin 2026 : trois hausses, un taux toujours sous la règle
 
-De février à septembre : inflation **+1,9 point**, taux de dépôt **+0,50 point**. Deux éléments, et un troisième face à 2022 :
+De février à novembre : inflation **+1,8 point**, taux de dépôt **+0,50 point** ; **+0,75** avec le 23/12. Deux éléments, et un troisième face à 2022 :
 
 ::: {.incremental}
-- **Diffusion limitée** : hors énergie, la règle conseille 4,5 %, non 6,7 % ; salaires sans réaction notable ([BCE, 29/10](https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261029~5c5ffe99e5.fr.html)).
-- **Anticipations** à long terme : 2,0 % à cinq ans.
+- **Diffusion limitée** : hors énergie, la règle conseille 4,3 %, non 6,55 % ; la BCE vise la diffusion à venir ([BCE, 17/12](https://www.banque-france.fr/system/files/2026-12/ecb-press-release_2026-12-17_monetary-policy-statement.pdf)).
+- **Anticipations** à long terme : 2,0 % à cinq ans.
 - **Taux de départ** (face à 2022) : sur 4,50 points, 2,50 mènent de −0,50 % au départ de 2026, 2,00 % ([BCE, 21/07/2022](https://www.ecb.europa.eu/press/pr/date/2022/html/ecb.mp220721~53e5bdd317.fr.html)).
 :::
 
 ::: {.notes}
-2 h 18 – 2 h 21. Le taux réel observé passe de +0,1 % (février) à −1,3 % (septembre). BCE, 29/10/2026 : les salaires « n'ont pas encore réagi de manière significative ». Pour 2028, elle prévoyait 2,1 % d'inflation en septembre, 2,3 % en décembre. Le taux de départ explique l'écart avec 2022, pas l'écart avec la règle. Même hors énergie, il reste 2 points entre la règle et le taux de dépôt : la règle repose sur des hypothèses discutables. Question : la BCE fait-elle trop peu ? (Débat dans la controverse.) Transition : le taux est le même partout, l'inflation non.
+2 h 18 – 2 h 21. Le taux réel observé passe de +0,1 % (février) à −1,2 % (novembre). BCE, 17/12/2026 : effet sur les salaires limité jusqu'ici, mais tous les effets du choc ne se sont pas produits ; les ménages attendent 3,5 % à un an (octobre). Le taux de départ explique l'écart avec 2022, pas l'écart avec la règle. Même hors énergie, il reste 1,55 point entre la règle et le taux de dépôt (2,75 %) : la règle repose sur des hypothèses discutables. Question : la BCE fait-elle trop peu ? (Débat dans la controverse.) Transition : le taux est le même partout, l'inflation non.
 :::
 
 ## Territoires : un taux unique, des inflations différentes
@@ -839,19 +839,19 @@ De février à septembre : inflation **+1,9 point**, taux de dépôt **+0,50 poi
 ::: {.incremental}
 - **Octobre 2022** : inflation de 11,6 % en Allemagne, 7,1 % en France ([Eurostat](https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table)).
 - **Bouclier tarifaire** : de mi-2021 à mi-2022, 5,3 % au lieu de 8,4 % ([Insee](https://www.insee.fr/fr/statistiques/6524161)).
-- **Septembre 2026**, un seul taux pour 21 pays. Taux réel : 2,50 − 5,0 = **−2,5 %** en Espagne, −0,9 % en France (3,4 %), −0,8 % en Allemagne (3,3 %) ([Eurostat, 16/10/2026](https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-16102026-ap)).
+- **Novembre 2026**, un seul taux pour 21 pays. Taux réel : 2,50 − 5,6 = **−3,1 %** en Italie, −0,6 % en France (3,1 %), −0,2 % en Allemagne (2,7 %) ([Eurostat, 17/12/2026](https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-17122026-ap)).
 - Là où le taux réel est le plus bas, la dépense est moins freinée.
 :::
 
 ::: {.notes}
-2 h 21 – 2 h 24. Le bouclier tarifaire est une aide publique qui a divisé par deux l'effet de l'énergie (Insee Analyses n° 75) : il réapparaîtra dans la controverse. 21 pays depuis l'entrée de la Bulgarie (01/01/2026). Italie : −1,7 % (4,2 %). Une hausse de 0,25 point relève partout le taux réel d'autant, à inflation donnée ; c'est son niveau qui diffère : le prix d'une monnaie unique. Question : un bouclier fait-il disparaître le coût de l'énergie, ou le déplace-t-il ? (Il le déplace vers le contribuable.) Transition : qui paie l'inflation et la hausse des taux ?
+2 h 21 – 2 h 24. Le bouclier tarifaire est une aide publique qui a divisé par deux l'effet de l'énergie (Insee Analyses n° 75) : il réapparaîtra dans la controverse. 21 pays depuis l'entrée de la Bulgarie (01/01/2026). Espagne : −1,6 % (4,1 %). L'écart entre la France et l'Allemagne s'est inversé. Une hausse de 0,25 point, comme le 23/12, relève partout le taux réel d'autant, à inflation donnée ; c'est son niveau qui diffère : le prix d'une monnaie unique. Question : un bouclier fait-il disparaître le coût de l'énergie, ou le déplace-t-il ? (Il le déplace vers le contribuable.) Transition : qui paie l'inflation et la hausse des taux ?
 :::
 
 ## Effets de répartition : énergie, épargne et nouveaux emprunteurs
 
 ::: {.incremental}
 - **Énergie** : de mi-2021 à mi-2022, +3,3 points d'inflation pour les 10 % les plus modestes, +2,7 pour les 10 % les plus aisés ([Insee Analyses n° 75](https://www.insee.fr/fr/statistiques/6524161)).
-- **Épargne** : les 30 % les moins dotés ont moins de 40 000 € ([Picault et Burietz, *The Conversation*, 04/10/2026](https://theconversation.com/quel-est-limpact-des-decisions-de-la-banque-centrale-europeenne-sur-les-menages-modestes-284478)) ; livret A à 1,7 %, taux réel ≈ 1,7 − 3,1 = **−1,4 %** ([Service-public.fr](https://www.service-public.fr/particuliers/vosdroits/F2365) ; [IPC, Insee](https://www.insee.fr/fr/statistiques/9080209)).
+- **Épargne** : les 30 % les moins dotés ont moins de 40 000 € ([Picault et Burietz, *The Conversation*, 04/10/2026](https://theconversation.com/quel-est-limpact-des-decisions-de-la-banque-centrale-europeenne-sur-les-menages-modestes-284478)) ; livret A à 1,7 %, taux réel ≈ 1,7 − 3,1 = **−1,4 %** (inflation de sept. 2026) ([Service-public.fr](https://www.service-public.fr/particuliers/vosdroits/F2365) ; [IPC, Insee](https://www.insee.fr/fr/statistiques/9080209)).
 - **Emprunteurs** : l'inflation surprise profite à l'emprunteur à taux fixe ; la hausse des taux fait payer les **nouveaux** (entreprises : 1,08 % puis 4,42 %).
 :::
 
@@ -933,13 +933,13 @@ L'objectif principal de la BCE, la **stabilité des prix**, et son **indépendan
 - Inflation durable : la monnaie croît plus vite que la production.
 - Taux réel : r ≈ i − inflation anticipée.
 - Taylor : le taux monte plus que l'inflation ; la hausse freine la demande, pas l'offre.
-- BCE : +4,50 points en 2022-2023, après diffusion ; +0,50 point de juin à septembre 2026 (+0,75 avec décembre).
-- Elle relève ses taux pour empêcher la diffusion, d'autant plus que celle-ci avance, que les anticipations s'éloignent de 2 % et que le taux part de bas.
+- BCE : +4,50 points en 2022-2023, après diffusion ; +0,75 point de juin à décembre 2026.
+- Elle relève ses taux pour empêcher la diffusion, d'autant plus que celle-ci avance ou menace, que les anticipations s'éloignent de 2 % et que le taux part de bas.
 - Choisir entre inflation et activité relève d'un jugement [normatif]{.normatif}.
 :::
 
 ::: {.notes}
-2 h 39 – 2 h 42. Reprendre la question de départ : la BCE ne rouvre pas le détroit ; elle agit sur la demande et sur les anticipations pour empêcher la diffusion. En 2026, elle a agi tôt, en visant les anticipations ; confier ce choix à une banque centrale indépendante relève aussi d'un jugement normatif. Transition : le plan de dissertation.
+2 h 39 – 2 h 42. Reprendre la question de départ : la BCE ne rouvre pas le détroit ; elle agit sur la demande et sur les anticipations pour empêcher la diffusion. En 2026, elle a agi tôt, puis de nouveau en décembre contre la diffusion à venir ; confier ce choix à une banque centrale indépendante relève aussi d'un jugement normatif. Transition : le plan de dissertation.
 :::
 
 ## Plan de dissertation : ce que disent les outils, ce qu'ils ne tranchent pas

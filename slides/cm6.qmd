@@ -704,7 +704,7 @@ graphe_svb(base_size = 24, etape = 1)
 ::::
 
 ::: {.notes}
-1 h 56 – 1 h 58. Sources : Réserve fédérale, 28/04/2023 ; The Conversation, 13/03/2023. Quand les taux montent, les nouvelles obligations rapportent plus que les anciennes : celles-ci perdent de la valeur si on doit les vendre avant l'échéance. Environ 17 milliards de dollars de moins-values latentes. Grandes banques : moyenne pondérée des banques américaines de plus de 100 milliards de dollars d'actifs, hors les plus grandes. Transition : pourquoi une obligation perd-elle de la valeur ?
+1 h 56 – 1 h 58. Sources : Réserve fédérale, 28/04/2023 ; The Conversation, 13/03/2023. Quand les taux montent, les nouvelles obligations rapportent plus que les anciennes : celles-ci perdent de la valeur si on doit les vendre avant l'échéance. Environ 17 milliards de dollars de moins-values latentes sur l'ensemble des titres. Grandes banques : moyenne pondérée des banques américaines de plus de 100 milliards de dollars d'actifs, hors les plus grandes. Transition : pourquoi une obligation perd-elle de la valeur ?
 :::
 
 ## Obligations : quand les taux montent, leur prix baisse
@@ -718,7 +718,7 @@ graphe_svb(base_size = 24, etape = 1)
 
 . . .
 
-- SVB, fin 2022 : environ **17 Md$** de pertes latentes, du même ordre que les fonds propres de la banque (**15,5 Md$**).
+- SVB, fin 2022 : perte latente de **15 Md$** sur ce portefeuille (91 − 76), du même ordre que les fonds propres de la banque (**15,5 Md$**).
 
 [Sources : [*The Conversation*, 13/03/2023](https://theconversation.com/faillite-de-la-silicon-valley-bank-pourquoi-les-risques-dune-nouvelle-crise-financiere-restent-limites-201650) ; [Inspection générale de la Réserve fédérale, 25/09/2023](https://oig.federalreserve.gov/reports/board-material-loss-review-silicon-valley-bank-sep2023.pdf).]{.wp-source}
 
